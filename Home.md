@@ -8,3 +8,27 @@ for val in 0..<arraySequence.count { \
   } \
 } \
 print(max)\
+
+
+## Second Largest Number from array
+let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
+        var second = 0\
+        var largest = 0\
+        if arraySequence[0] > arraySequence[1] {\
+            largest = arraySequence[0]\
+            second = arraySequence[1]\
+        } else {\
+            largest = arraySequence[1]\
+            second = arraySequence[0]\
+        }\
+        
+        for ind in 2..<arraySequence.count {\
+            if arraySequence[ind] > largest {\
+                second = largest\
+                largest = arraySequence[ind]\
+            } else if ( arraySequence[ind] > second ) {\
+                second = arraySequence[ind]\
+            }\
+        }\
+        print(largest, second)\
+
