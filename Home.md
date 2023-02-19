@@ -35,23 +35,22 @@ let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
 ## Find missing number form an sorted Array
 
 
-        private func getMissingNumber(arry: [Int], n: Int ) -> Int {
-        let total = n * (n + 1) / 2
-        let fvar = arry.reduce(0) {$0 + $1 }
-        print(fvar)
-        var sum = 0
-        for index in 0..<n-1 {
-            sum += arry[index]
-            
-        }
-        return total - sum
-    }
+        private func getMissingNumber(arry: [Int], n: Int ) -> Int {\
+        let total = n * (n + 1) / 2\
+        let fvar = arry.reduce(0) {$0 + $1 }\
+        print(fvar)\
+        var sum = 0\
+        for index in 0..<n-1 {\
+            sum += arry[index]\
+        }\
+        return total - sum\
+    }\
 
- How it is calling
-let arry = [1,2,3,4,5,7]
-        let n = arry.count / arry[0] + 1
-        print(n)
-        let missing = getMissingNumber(arry: arry , n: n)
-        print(missing)
+ How it is calling\
+let arry = [1,2,3,4,5,7]\
+        let n = arry.count / arry[0] + 1\
+        print(n)\
+        let missing = getMissingNumber(arry: arry , n: n)\
+        print(missing)\
 
 
