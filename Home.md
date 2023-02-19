@@ -55,12 +55,12 @@ let arry = [1,2,3,4,5,7]\
 
 ## Power of given number
 
-Func powerofNumber(number: Int, power: int) -> number {
-var total = 1
-While (power !=0) {
-Total  *= number
---power
-}
-Return total
-}
+Func powerofNumber(number: Int, power: int) -> number {/
+var total = 1\
+While (power !=0) {\
+Total  *= number\
+--power\
+}\
+Return total\
+}\
 
