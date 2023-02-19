@@ -96,7 +96,7 @@ class DaysOfWeek {
 let monday = DaysOfWeek()
 print(monday.meals[.BreakFast])
 ```
-
+# Classes have designed initializer but Struct has inbuilt designed initilizer
 ```swift
 class Person {
     var name: String
