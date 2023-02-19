@@ -147,5 +147,14 @@ extension Dog {
 final class Employee {
    func canCode() -> Bool { } // Static dispatch
 }
+```
 
+# Visisble window
+```swift
+window = UIWindow.init(frame: UIScreen.main.bounds)
+let navigation = UINavigationController.init(rootViewController: ViewController())
+window?.rootViewController = navigation
+window?.backgroundColor = UIColor.white
+navigation.isNavigationBarHidden = true
+window?.makeKeyAndVisible()
 ```
