@@ -88,7 +88,7 @@ class DaysOfWeek { \
         case Dinner\
     } \
     var meals: [MealTime: String] = [.BreakFast : "Dosa", .Dinner : "Chapti", .Lunch : "Rice"]\
-} \
-# How to it subscript
+}
+### How to it subscript
 let monday = DaysOfWeek()\
         print(monday.meals[.BreakFast])\
