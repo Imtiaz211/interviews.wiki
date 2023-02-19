@@ -120,3 +120,32 @@ struct Employee {
 }
 
 ```
+
+# Static and Dynamic Dispatch
+```swift
+struct Person {
+   func isIrritating() -> Bool { } // Static dispatch
+}
+extension Person {
+   func canBeEasilyPissedOff() -> Bool { } // Static dispatch
+}
+protocol Animal {
+   func isCute() -> Bool { } // Table, Dynamic Dispatch
+}
+extension Animal {
+   func canGetAngry() -> Bool { } // Static dispatch
+}
+
+class Dog: Animal {
+   func isCute() -> Bool { } // Table, Dynamic Dispatch
+   @objc dynamic func hoursSleep() -> Int { } // Message Dispatch
+}
+extension Dog {
+   func canBite() -> Bool { } // Static dispatch
+   @objc func goWild() { } // Message
+}
+final class Employee {
+   func canCode() -> Bool { } // Static dispatch
+}
+
+```
