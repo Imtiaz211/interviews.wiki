@@ -1,5 +1,6 @@
 Welcome to the WikisAll wiki!
 ## Largest Number from Array
+```swift
 let arraySequence = [984,10,324,45,90,980] \
 var max = arraySequence[0] \
 for val in 0..<arraySequence.count { \
@@ -8,7 +9,7 @@ for val in 0..<arraySequence.count { \
   } \
 } \
 print(max)
-
+```
 
 ## Second Largest Number from array
 let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
