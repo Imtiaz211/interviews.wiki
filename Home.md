@@ -80,3 +80,14 @@ for (index,char) in charString.enumerated() { \
 } \
     }
 
+## Subscripts for class, Struct, Enum
+class DaysOfWeek {
+    enum MealTime {
+        case BreakFast
+        case Lunch
+        case Dinner
+    }
+    var meals: [MealTime: String] = [.BreakFast : "Dosa", .Dinner : "Chapti", .Lunch : "Rice"]
+}
+let monday = DaysOfWeek()
+        print(monday.meals[.BreakFast])
