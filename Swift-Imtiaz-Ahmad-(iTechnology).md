@@ -234,3 +234,30 @@ print(error.localizedDescription)
 task.resume()
 }
 ```
+# File Manger interactor
+```swift
+let documents = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first
+let csvFile = documents?.appendingPathComponent("weather.csv")
+let csvFile1 = documents?.appendingPathComponent("weather.csv").path
+DispatchQueue.main.async {
+if FileManager.default.fileExists(atPath: csvFile1!) {
+
+let fileHandlers = FileHandle(forWritingAtPath: csvFile1!)
+fileHandlers?.seekToEndOfFile()
+fileHandlers?.write(data! as Data)
+fileHandlers?.closeFile()
+}
+```
+# Textfield Should change range delegate
+```swift
+func textView(_ textView: UITextView, shouldChangeTextIn range: NSRange, replacementText text: String) -> Bool {
+if text == "\n"{
+print("Imtiaz Ahmad")
+textView.resignFirstResponder()
+return false
+}
+Else{
+return true
+}
+}
+``` 
