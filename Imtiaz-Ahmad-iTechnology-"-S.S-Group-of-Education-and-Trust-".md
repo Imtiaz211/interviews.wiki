@@ -1,3 +1,1 @@
-
-***
 # Learning Organization Concepts.
