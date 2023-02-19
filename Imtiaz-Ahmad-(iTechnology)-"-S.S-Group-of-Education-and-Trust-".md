@@ -158,3 +158,37 @@ window?.backgroundColor = UIColor.white
 navigation.isNavigationBarHidden = true
 window?.makeKeyAndVisible()
 ```
+# Get API Call
+```swift
+func downloadData(){
+let url = NSURL(string: URL_BASE)!
+var request = URLRequest(url: url as URL)
+// let sessionConfiguration = URLSessionConfiguration.ephemeral
+// let sessions = URLSession.init(configuration: sessionConfiguration)
+request.httpMethod = "GET"
+let session = URLSession.shared
+let task = session.dataTask(with: request) { (data, response, error) in
+if error != nil{
+print(error.debugDescription)
+} else {
+do {
+let dic = try JSONSerialization.jsonObject(with: data!, options: .allowFragments) as? Dictionary<String, AnyObject>
+if let result = dic!["results"] as? [Dictionary<String, AnyObject>]{
+print(result)
+for obj in result{
+let movie = Movie(movieDict: obj)
+self.movie.append(movie)
+}
+
+// Main UI Thread
+DispatchQueue.main.async {
+self.myCollectionView.reloadData()
+}
+}
+} catch {}
+}
+}
+task.resume()
+}
+
+```
