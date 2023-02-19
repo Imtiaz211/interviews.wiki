@@ -44,13 +44,13 @@ let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
             sum += arry[index]\
         }\
         return total - sum\
-    }\
+    }
 
  How it is calling\
 let arry = [1,2,3,4,5,7]\
         let n = arry.count / arry[0] + 1\
         print(n)\
         let missing = getMissingNumber(arry: arry , n: n)\
-        print(missing)\
+        print(missing)
 
 
