@@ -190,5 +190,12 @@ if error != nil{
 }
  task.resume()
 }
-
+```
+# Email regex
+```swift
+func isValidEmail(testStr: String) -> Bool {
+ let emailregEx = “[A-Z0-9a-z._%+-]+@[A-Z0-9a-z.-]+\\.[A-Za-z]{2,}”
+ let emailTest = NSPredicate(format:”SELF MATCHES %@”,emailRegEx)
+ return emailTest.evalute(with: testStr)
+}
 ```
