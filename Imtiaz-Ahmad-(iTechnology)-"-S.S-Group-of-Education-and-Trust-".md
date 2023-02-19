@@ -13,15 +13,15 @@ print(max)
 
 ## Second Largest Number from array
 ```swift
-let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
-        var second = 0\
-        var largest = 0\
-        if arraySequence[0] > arraySequence[1] {\
-            largest = arraySequence[0]\
-            second = arraySequence[1]\
-        } else {\
-            largest = arraySequence[1]\
-            second = arraySequence[0]\
+let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]
+        var second = 0
+        var largest = 0
+        if arraySequence[0] > arraySequence[1] {
+            largest = arraySequence[0]
+            second = arraySequence[1]
+        } else {
+            largest = arraySequence[1]
+            second = arraySequence[0]
         }
         
         for ind in 2..<arraySequence.count {
@@ -36,63 +36,63 @@ let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
 ```
 ## Find missing number form an sorted Array
 ```swift
-     private func getMissingNumber(arry: [Int], n: Int ) -> Int {\
-        let total = n * (n + 1) / 2\
-        let fvar = arry.reduce(0) {$0 + $1 }\
-        print(fvar)\
-        var sum = 0\
-        for index in 0..<n-1 {\
-            sum += arry[index]\
-        }\
-        return total - sum\
+     private func getMissingNumber(arry: [Int], n: Int ) -> Int {
+        let total = n * (n + 1) / 2
+        let fvar = arry.reduce(0) {$0 + $1 }
+        print(fvar)
+        var sum = 0
+        for index in 0..<n-1 {
+            sum += arry[index]
+        }
+        return total - sum
     }
 
- How it is calling\
-let arry = [1,2,3,4,5,7]\
-        let n = arry.count / arry[0] + 1\
-        print(n)\
-        let missing = getMissingNumber(arry: arry , n: n)\
+#### How it is calling
+let arry = [1,2,3,4,5,7]
+        let n = arry.count / arry[0] + 1
+        print(n)
+        let missing = getMissingNumber(arry: arry , n: n)
         print(missing)
 ```
 ## Power of given number
 ```swift
-Func powerofNumber(number: Int, power: int) -> number { \
-var total = 1\
-While (power !=0) {\
-Total  *= number\
---power\
-}\
-Return total\
+Func powerofNumber(number: Int, power: int) -> number {
+var total = 1
+While (power !=0) {
+Total  *= number
+--power
+}
+Return total
 }
 ```
 ## Frequency of char in string
 ```swift
-for (index,char) in charString.enumerated() { \
-            var count = 1\
-            let frequency = char\
-            If charString[index] {. \
-            for (sunIndex, char)  in index..<charString.enumerated() {. \
-                if frequency == char {. \
+for (index,char) in charString.enumerated() {
+            var count = 1
+            let frequency = char
+            If charString[index] {
+            for (sunIndex, char)  in index..<charString.enumerated() {
+                if frequency == char {
                     count += 1 \
-		charString[sunIndex] = ‘\0’\
-                } \
-            }  \
-            print("Char: \(char) Count: \(count)") \
-        } \
-} \
+		charString[sunIndex] = ‘\0’
+                }
+            } 
+            print("Char: \(char) Count: \(count)")
+        }
+}
     }
 ```
 ## Subscripts for class, Struct, Enum
 ```swift
-class DaysOfWeek { \
-    enum MealTime { \
-        case BreakFast\
-        case Lunch\
-        case Dinner\
-    } \
-    var meals: [MealTime: String] = [.BreakFast : "Dosa", .Dinner : "Chapti", .Lunch : "Rice"]\
+class DaysOfWeek {
+    enum MealTime {
+        case BreakFast
+        case Lunch
+        case Dinner
+    }
+    var meals: [MealTime: String] = [.BreakFast : "Dosa", .Dinner : "Chapti", .Lunch : "Rice"]
 }
 #### How to it subscript
-let monday = DaysOfWeek()\
-print(monday.meals[.BreakFast])\
+let monday = DaysOfWeek()
+print(monday.meals[.BreakFast])
 ```
