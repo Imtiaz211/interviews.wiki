@@ -59,8 +59,8 @@ let arry = [1,2,3,4,5,7]
 Func powerofNumber(number: Int, power: int) -> number {
 var total = 1
 While (power !=0) {
-Total  *= number
---power
+   Total  *= number
+   --power
 }
 Return total
 }
