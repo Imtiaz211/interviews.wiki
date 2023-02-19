@@ -12,6 +12,7 @@ print(max)
 ```
 
 ## Second Largest Number from array
+```swift
 let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
         var second = 0\
         var largest = 0\
@@ -32,11 +33,10 @@ let arraySequence = [101,11,3,4,50,69,7,8,9,0] + [34,6,11]\
             }
         }
         print(largest, second)
-
+```
 ## Find missing number form an sorted Array
-
-
-        private func getMissingNumber(arry: [Int], n: Int ) -> Int {\
+```swift
+     private func getMissingNumber(arry: [Int], n: Int ) -> Int {\
         let total = n * (n + 1) / 2\
         let fvar = arry.reduce(0) {$0 + $1 }\
         print(fvar)\
@@ -53,9 +53,9 @@ let arry = [1,2,3,4,5,7]\
         print(n)\
         let missing = getMissingNumber(arry: arry , n: n)\
         print(missing)
-
+```
 ## Power of given number
-
+```swift
 Func powerofNumber(number: Int, power: int) -> number { \
 var total = 1\
 While (power !=0) {\
@@ -64,8 +64,9 @@ Total  *= number\
 }\
 Return total\
 }
-
+```
 ## Frequency of char in string
+```swift
 for (index,char) in charString.enumerated() { \
             var count = 1\
             let frequency = char\
@@ -80,8 +81,9 @@ for (index,char) in charString.enumerated() { \
         } \
 } \
     }
-
+```
 ## Subscripts for class, Struct, Enum
+```swift
 class DaysOfWeek { \
     enum MealTime { \
         case BreakFast\
@@ -93,3 +95,4 @@ class DaysOfWeek { \
 #### How to it subscript
 let monday = DaysOfWeek()\
 print(monday.meals[.BreakFast])\
+```
