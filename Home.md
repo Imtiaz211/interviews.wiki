@@ -64,3 +64,19 @@ Total  *= number\
 Return total\
 }
 
+## Frequency of char in string
+for (index,char) in charString.enumerated() { \
+            var count = 1\
+            let frequency = char\
+            If charString[index] {. \
+            for (sunIndex, char)  in index..<charString.enumerated() {. \
+                if frequency == char {. \
+                    count += 1 \
+		charString[sunIndex] = ‘\0’\
+                } \
+            }  \
+            print("Char: \(char) Count: \(count)") \
+        } \
+} \
+    }  \
+
