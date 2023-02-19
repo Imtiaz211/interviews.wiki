@@ -78,5 +78,5 @@ for (index,char) in charString.enumerated() { \
             print("Char: \(char) Count: \(count)") \
         } \
 } \
-    }  \
+    } \
 
