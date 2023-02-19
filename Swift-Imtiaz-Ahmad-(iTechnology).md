@@ -199,3 +199,38 @@ func isValidEmail(testStr: String) -> Bool {
  return emailTest.evalute(with: testStr)
 }
 ```
+# POST API method
+```swift
+
+func submitAction() { // POST API Working
+let param = ["result":["timestamp":""]]
+print(param as Dictionary)
+let url = NSURL(string: "http://52.15.208.145/ecommerce/api/GetCategory")
+let session = URLSession.shared
+var request = URLRequest(url: url! as URL)
+request.httpMethod = "POST"
+Do{
+  request.httpBody = try JSONSerialization.data(withJSONObject: param, options: .prettyPrinted)
+ }catch let error{
+ print(error.localizedDescription)
+}
+
+request.addValue("application/json", forHTTPHeaderField: "content-type")
+request.addValue("application/json", forHTTPHeaderField: "Accept")
+let task = session.dataTask(with: request) { (data, response, error) in
+guard error == nil else{
+Return
+}
+guard let data = data else{
+return
+}
+Do{
+  let json = try JSONSerialization.jsonObject(with: data, options: .mutableContainers)
+   print(json)
+} catch let error {
+print(error.localizedDescription)
+}
+}
+task.resume()
+}
+```
