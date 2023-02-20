@@ -1,1 +1,1 @@
-Welcome to the WikisAll wiki!
+# Learning new scope
