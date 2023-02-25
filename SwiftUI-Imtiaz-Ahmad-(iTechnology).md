@@ -1,4 +1,4 @@
-# How can you use the **`_reduce_`** operator in Combine
+# How can you use the **`reduce`** operator in Combine
 * The reduce operator allows you to accumulate the values emitted by a publisher and return the final result.
 ```swift
 let numbers = [1, 2, 3, 4, 5]
