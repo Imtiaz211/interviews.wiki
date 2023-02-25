@@ -24,3 +24,23 @@ publisher
     })
     .store(in: &cancellables)
 ```
+# How can you use the debounce operator in Combine?
+```swift 
+private var bag = Set<AnyCancellable>()
+
+let future = Future<Int, Never> { promise in
+    promise(.success(1))
+}
+
+future
+.debounce(for: .seconds(0.5), scheduler: DispatchQueue.main)
+.sink(
+    receiveCompletion: { 
+         print($0) // Called
+    },
+    receiveValue: { 
+        print($0)  // Not called
+    }
+)
+.store(in: &bag)
+```
