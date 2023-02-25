@@ -1,4 +1,5 @@
 # How can you use the **reduce** operator in Combine
+* The reduce operator allows you to accumulate the values emitted by a publisher and return the final result.
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -12,6 +13,7 @@ publisher
     .store(in: &cancellables)
 ```
 # How can you use the **scan** operator in Combine?
+* The scan operator is similar to reduce, but it emits the intermediate results as well as the final result. 
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -25,6 +27,7 @@ publisher
     .store(in: &cancellables)
 ```
 # How can you use the **debounce** operator in Combine?
+* The debounce operator allows you to delay the emission of values by a certain amount of time.
 ```swift 
 private var bag = Set<AnyCancellable>()
 
@@ -45,6 +48,7 @@ future
 .store(in: &bag)
 ```
 # How can you use the **map** operator in Combine?
+* The map operator allows you to transform the values emitted by a publisher. 
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -58,6 +62,7 @@ publisher
     .store(in: &cancellables)
 ```
 # How can you use the **zip** operator in Combine?
+* The zip operator allows you to combine the values emitted by two or more publishers.
 ```swift
 let namePublisher = user.namePublisher
 let agePublisher = user.agePublisher
@@ -69,6 +74,7 @@ Publishers.Zip(namePublisher, agePublisher)
     .store(in: &cancellables)
 ```
 # How can you use the **flatMap** operator in Combine?
+* The flatMap operator allows you to transform the values emitted by a publisher and then flatten the resulting publishers into a single publisher.
 ```swift
 
 let publisher = URLSession.shared.dataTaskPublisher(for: url)
@@ -89,6 +95,7 @@ let publisher = URLSession.shared.dataTaskPublisher(for: url)
     })
 ```
 # How can you use the **compactMap** operator in Combine?
+* The compactMap operator allows you to transform the values emitted by a publisher and filter out nil values.
 ```swift
 @State private var cancellable = Set<AnyCancellable>()
 let publisher = emailTextField.publisher(for: .editingChanged)
@@ -103,12 +110,14 @@ let publisher = emailTextField.publisher(for: .editingChanged)
     .store(in: &cancellables)
 ```
 # How can you use the **throttle** operator in Combine?
+* The throttle operator allows you to limit the frequency of the values emitted by a publisher.
 ```swift
 let publisher = searchTextField.publisher(for: .editingChanged)
     .map { $0.text }
     .throttle(for: .seconds(1), scheduler: DispatchQueue.main, latest: true)
 ```
 # How can you use the **filter** operator in Combine?
+* The filter operator allows you to filter out values emitted by a publisher based on a certain condition. 
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -122,6 +131,7 @@ publisher
     .store(in: &cancellables)
 ```
 # How can you use the **merge** operator in Combine?
+* The merge operator allows you to merge multiple publishers into a single publisher.
 ```swift
 @State private var cancellable = Set<AnyCancellable>()
 let publisher1 = NotificationCenter.default.publisher(for: .event1)
@@ -139,6 +149,7 @@ Publishers.Merge(publisher1, publisher2)
     .store(in: &cancellables)
 ````
 # How can you use the **combineLatest** operator in Combine?
+* The combineLatest operator allows you to combine the latest values emitted by multiple publishers.
 ```swift 
 let namePublisher = user.namePublisher
 let agePublisher = user.agePublisher
@@ -150,8 +161,7 @@ Publishers.CombineLatest(namePublisher, agePublisher)
     .store(in: &cancellables)
 ```
 # How can you use the **buffer** operator in Combine?
-
-    The buffer operator allows you to buffer the values emitted by a publisher and emit them as an array.
+* The buffer operator allows you to buffer the values emitted by a publisher and emit them as an array.
 
 ```swift
 let publisher = somePublisher
