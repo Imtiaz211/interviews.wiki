@@ -1,4 +1,4 @@
-# How can you use the reduce operator in Combine
+# How can you use the **reduce** operator in Combine
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -11,7 +11,7 @@ publisher
     })
     .store(in: &cancellables)
 ```
-# How can you use the scan operator in Combine?
+# How can you use the **scan** operator in Combine?
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -24,7 +24,7 @@ publisher
     })
     .store(in: &cancellables)
 ```
-# How can you use the debounce operator in Combine?
+# How can you use the **debounce** operator in Combine?
 ```swift 
 private var bag = Set<AnyCancellable>()
 
@@ -44,7 +44,7 @@ future
 )
 .store(in: &bag)
 ```
-# How can you use the map operator in Combine?
+# How can you use the **map** operator in Combine?
 ```swift
 let numbers = [1, 2, 3, 4, 5]
 @State private var cancellable = Set<AnyCancellable>()
@@ -57,7 +57,7 @@ publisher
     })
     .store(in: &cancellables)
 ```
-# How can you use the zip operator in Combine?
+# How can you use the **zip** operator in Combine?
 ```swift
 let namePublisher = user.namePublisher
 let agePublisher = user.agePublisher
@@ -68,7 +68,7 @@ Publishers.Zip(namePublisher, agePublisher)
     })
     .store(in: &cancellables)
 ```
-# How can you use the flatMap operator in Combine?
+# How can you use the **flatMap** operator in Combine?
 ```swift
 
 let publisher = URLSession.shared.dataTaskPublisher(for: url)
@@ -88,7 +88,7 @@ let publisher = URLSession.shared.dataTaskPublisher(for: url)
         // update UI with avatar
     })
 ```
-# How can you use the compactMap operator in Combine?
+# How can you use the **compactMap** operator in Combine?
 ```swift
 @State private var cancellable = Set<AnyCancellable>()
 let publisher = emailTextField.publisher(for: .editingChanged)
@@ -102,9 +102,64 @@ let publisher = emailTextField.publisher(for: .editingChanged)
     })
     .store(in: &cancellables)
 ```
-# How can you use the throttle operator in Combine?
+# How can you use the **throttle** operator in Combine?
 ```swift
 let publisher = searchTextField.publisher(for: .editingChanged)
     .map { $0.text }
     .throttle(for: .seconds(1), scheduler: DispatchQueue.main, latest: true)
+```
+# How can you use the **filter** operator in Combine?
+```swift
+let numbers = [1, 2, 3, 4, 5]
+@State private var cancellable = Set<AnyCancellable>()
+let publisher = numbers.publisher
+
+publisher
+    .filter { $0 % 2 == 0 }
+    .sink(receiveValue: { value in
+        print("Even number: \(value)")
+    })
+    .store(in: &cancellables)
+```
+# How can you use the **merge** operator in Combine?
+```swift
+@State private var cancellable = Set<AnyCancellable>()
+let publisher1 = NotificationCenter.default.publisher(for: .event1)
+let publisher2 = NotificationCenter.default.publisher(for: .event2)
+
+Publishers.Merge(publisher1, publisher2)
+    .sink(receiveValue: { event in
+        switch event {
+        case .event1(let value):
+            print("Event 1: \(value)")
+        case .event2(let value):
+            print("Event 2: \(value)")
+        }
+    })
+    .store(in: &cancellables)
+````
+# How can you use the **combineLatest** operator in Combine?
+```swift 
+let namePublisher = user.namePublisher
+let agePublisher = user.agePublisher
+@State private var cancellable = Set<AnyCancellable>()
+Publishers.CombineLatest(namePublisher, agePublisher)
+    .sink(receiveValue: { name, age in
+        print("Name: \(name), Age: \(age)")
+    })
+    .store(in: &cancellables)
+```
+# How can you use the **buffer** operator in Combine?
+
+*** The buffer operator allows you to buffer the values emitted by a publisher and emit them as an array.
+
+```swift
+let publisher = somePublisher
+@State private var cancellable = Set<AnyCancellable>()
+publisher
+    .buffer(timeSpan: 3, scheduler: DispatchQueue.main)
+    .sink(receiveValue: { values in
+        print("Buffered values: \(values)")
+    })
+    .store(in: &cancellables)
 ```
