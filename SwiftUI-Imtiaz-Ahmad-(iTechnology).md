@@ -102,3 +102,9 @@ let publisher = emailTextField.publisher(for: .editingChanged)
     })
     .store(in: &cancellables)
 ```
+# How can you use the throttle operator in Combine?
+```swift
+let publisher = searchTextField.publisher(for: .editingChanged)
+    .map { $0.text }
+    .throttle(for: .seconds(1), scheduler: DispatchQueue.main, latest: true)
+```
