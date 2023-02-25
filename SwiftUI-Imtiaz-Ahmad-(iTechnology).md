@@ -151,7 +151,7 @@ Publishers.CombineLatest(namePublisher, agePublisher)
 ```
 # How can you use the **buffer** operator in Combine?
 
-*** The buffer operator allows you to buffer the values emitted by a publisher and emit them as an array.
+    The buffer operator allows you to buffer the values emitted by a publisher and emit them as an array.
 
 ```swift
 let publisher = somePublisher
