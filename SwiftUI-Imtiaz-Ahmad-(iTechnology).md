@@ -163,3 +163,15 @@ publisher
     })
     .store(in: &cancellables)
 ```
+# How can you use the _distinctUntilChanged_ operator in Combine?
+* The distinctUntilChanged operator allows you to only receive unique values emitted by a publisher.
+```swift
+let publisher = somePublisher
+@State private var cancellable = Set<AnyCancellable>()
+publisher
+    .distinctUntilChanged()
+    .sink(receiveValue: { value in
+        print("Unique value: \(value)")
+    })
+    .store(in: &cancellables)
+```
