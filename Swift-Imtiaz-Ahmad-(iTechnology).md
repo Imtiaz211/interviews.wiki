@@ -1,4 +1,30 @@
 Welcome to the WikisAll wiki!
+# Frequency of element in Array
+```swift
+ let colorArray = ["red", "green", "green", "black", "blue", "yellow", "red", "green", "yellow", "red", "red", "green", "green", "grey", "purple", "orange", "grey", "blue", "red", "green", "yellow", "orange", "purple", "black", "red", "blue","green", "blue", "orange", "white", "yellow", "blue", "red", "green", "orange", "purple", "blue", "black", "red", "red"]
+        _ = mostColor(array: colorArray)
+        
+    }
+    func mostColor(array: [String]) -> [String] {
+        var topColor:[String] = []
+        var colorDict:[String: Int] = [:]
+        for color in array {
+            if let count = colorDict[color] {
+                colorDict[color] = count + 1
+            } else {
+                colorDict[color] = 1
+            }
+        }
+        
+        let highestValue = colorDict.values.max()
+        for (color, _) in colorDict {
+            if colorDict[color] == highestValue {
+                topColor.append(color)
+            }
+        }
+        return topColor
+    }
+```
 ## Largest Number from Array
 ```swift
 let arraySequence = [984,10,324,45,90,980]
