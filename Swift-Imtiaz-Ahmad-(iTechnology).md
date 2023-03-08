@@ -1,4 +1,32 @@
 Welcome to the WikisAll wiki!
+# DispatchQueue Sequence order
+```swift
+ func dispatchQueue() {
+        print("A")
+        DispatchQueue.global(qos: .default).async {
+            print("B")
+            DispatchQueue.main.async {
+                print("C")
+            }
+            print("D")
+            DispatchQueue.main.async {
+                print("E")
+            }
+            DispatchQueue.main.async {
+                print("F")
+                DispatchQueue.main.async {
+                    print("G")
+                }
+            }
+            print("H")
+            
+        }
+        print("I")
+    }
+ ***** Output A I B D H C E F G
+```
+
+
 # Frequency of element in Array
 ```swift
  let colorArray = ["red", "green", "green", "black", "blue", "yellow", "red", "green", "yellow", "red", "red", "green", "green", "grey", "purple", "orange", "grey", "blue", "red", "green", "yellow", "orange", "purple", "black", "red", "blue","green", "blue", "orange", "white", "yellow", "blue", "red", "green", "orange", "purple", "blue", "black", "red", "red"]
