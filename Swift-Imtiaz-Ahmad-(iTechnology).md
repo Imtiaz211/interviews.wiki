@@ -1,4 +1,36 @@
 Welcome to the WikisAll wiki!
+# Dependancy Injection
+```swift
+struct Endpoint {
+    static let getEvents = "https://jsonplaceholder.typicode.com/posts"
+}
+class HttpClient {
+    func getData(url: URL, completionHandler: @escaping (_ data: Data) -> Void) {
+        URLSession.shared.dataTask(with: url) { (data, response, error)  in
+            guard let data = data  else { return }
+            completionHandler(data)
+        }.resume()
+    }
+}
+class Events {
+//    var client: HttpClient? = nil // Property Dependancy Injector
+    var client: HttpClient?
+    init(client: HttpClient) { // Initializezr Dependancy Injector
+        self.client = client
+    }
+    func getEventRecords() {
+//        var client: HttpClient = HttpClient() // Hidden HttpClient dependancy
+        client?.getData(url: URL(string: Endpoint.getEvents)!) { data in
+            if data.count != 0 {
+                print(data.count)
+            }
+        }
+    }
+}
+**** calling 
+var events =  Events(client: HttpClient())
+        events.getEventRecords()
+```
 # DispatchQueue Sequence order
 ```swift
  func dispatchQueue() {
