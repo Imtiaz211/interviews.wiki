@@ -1,4 +1,20 @@
 Welcome to the WikisAll wiki!
+# Remove Duplicate Number from Array 
+```swift
+    func DuplicateArray() {
+        // Remove duplicate number from Array
+        var ary = [1,2,1,3,4,6,4,5,6,5]
+        print("Original Array \(ary)")
+        for i in  0..<ary.count where i < ary.count {
+            for indx in i+1..<ary.count where indx < ary.count {
+                if ary[i] == ary[indx] {
+                    ary.remove(at: indx)
+                }
+            }
+        }
+        print("Unique Array \(ary)")
+    }
+```
 # Dependancy Injection
 ```swift
 struct Endpoint {
