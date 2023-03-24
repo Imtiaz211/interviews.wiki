@@ -1,4 +1,43 @@
 Welcome to the WikisAll wiki!
+# Frequency of characters in string
+```swift
+        let name = "Imtiaz Ahmad"
+        var chars = name.map { String($0)}
+        for index in 0..<chars.count {
+            var counter = 0
+            let char = chars[index]
+            print(chars[index])
+            if char != "" {
+                for i in 0..<chars.count {
+                    let inner = chars[i]
+                    if char.caseInsensitiveCompare(inner) == .orderedSame {
+                        counter += 1
+                        chars[i] = ""
+                    }
+                }
+                print("Character = \(chars[index]) Occurange = \(counter)")
+            }
+        }
+```
+# Sort Array 
+```swift
+func sortArray(array: inout [Int]) -> [Int] {
+        var element = 0
+        for index in 0..<array.count {
+            for item in index + 1..<array.count {
+                if array[item] < array[index] {
+                    element = array[index]
+                    array[index] = array[item]
+                    array[item] = element
+                }
+            }
+        }
+        return array
+    }
+var array = [1,3,5,7,2,9,33,45,21]
+        print("Initial Array \(array)")
+        print("sorted array \(sortArray(array: &array))")
+```
 # Remove Duplicate Number from Array 
 ```swift
         var ary = [1,2,1,3,4,6,4,5,6,5]
@@ -366,23 +405,3 @@ return true
 }
 }
 ``` 
-# Frequency of characters in string
-```swift
-        let name = "Imtiaz Ahmad"
-        var chars = name.map { String($0)}
-        for index in 0..<chars.count {
-            var counter = 0
-            let char = chars[index]
-            print(chars[index])
-            if char != "" {
-                for i in 0..<chars.count {
-                    let inner = chars[i]
-                    if char.caseInsensitiveCompare(inner) == .orderedSame {
-                        counter += 1
-                        chars[i] = ""
-                    }
-                }
-                print("Character = \(chars[index]) Occurange = \(counter)")
-            }
-        }
-```
