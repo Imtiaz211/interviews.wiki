@@ -1,4 +1,24 @@
 Welcome to the WikisAll wiki!
+# Remove character from String
+```swift
+        let value = "Welcome"
+        var test = Array<Character>(value)
+        print(removeChars(value: &test, char: "e"))
+        
+    }
+    func removeChars(value: inout [Character], char: Character) -> String {
+        
+        print(value)
+        for (i, _) in value.enumerated() where i<value.count {
+            print(value[i], char)
+            if value[i] == char {
+                value.remove(at: i)
+            }
+        }
+        
+        return String(value)
+    }
+```
 # Find Min and Max Number from Array
 ```swift
 let array = [6,2,3,5,1]
