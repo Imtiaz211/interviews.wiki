@@ -1,5 +1,22 @@
 Welcome to the WikisAll wiki!
 # Frequency of characters in string
+
+```swift
+for (index,char) in charString.enumerated() {
+            var count = 1
+            let frequency = char
+            If charString[index] {
+            for (sunIndex, char)  in index..<charString.enumerated() {
+                if frequency == char {
+                    count += 1
+		charString[sunIndex] = ‘\0’
+                }
+            } 
+            print("Char: \(char) Count: \(count)")
+        }
+}
+    }
+```
 ```swift
         let name = "Imtiaz Ahmad"
         var chars = name.map { String($0)}
@@ -151,23 +168,7 @@ While (power !=0) {
 Return total
 }
 ```
-## Frequency of char in string
-```swift
-for (index,char) in charString.enumerated() {
-            var count = 1
-            let frequency = char
-            If charString[index] {
-            for (sunIndex, char)  in index..<charString.enumerated() {
-                if frequency == char {
-                    count += 1
-		charString[sunIndex] = ‘\0’
-                }
-            } 
-            print("Char: \(char) Count: \(count)")
-        }
-}
-    }
-```
+
 ## Subscripts for class, Struct, Enum
 ```swift
 class DaysOfWeek {
