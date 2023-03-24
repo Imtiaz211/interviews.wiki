@@ -1,4 +1,31 @@
 Welcome to the WikisAll wiki!
+# Find Min and Max Number from Array
+```swift
+let array = [6,2,3,5,1]
+        
+        print(findMin(array: array))
+        print(findMax(array: array))
+    }
+    func findMin(array: [Int]) -> Int {
+        var element = array[0]
+        for i in array {
+            if element > i {
+                element = i
+            }
+        }
+        return element
+    }
+    func findMax(array: [Int]) -> Int {
+        var element = array[0]
+        for i in array {
+            if element < i {
+                element = i
+            }
+        }
+        return element
+    }
+```
+
 # Frequency of characters in string
 
 ```swift
