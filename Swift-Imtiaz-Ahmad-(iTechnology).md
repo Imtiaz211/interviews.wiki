@@ -8,9 +8,7 @@ Welcome to the WikisAll wiki!
     }
     func removeChars(value: inout [Character], char: Character) -> String {
         
-        print(value)
         for (i, _) in value.enumerated() where i<value.count {
-            print(value[i], char)
             if value[i] == char {
                 value.remove(at: i)
             }
