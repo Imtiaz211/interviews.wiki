@@ -57,64 +57,6 @@ var array = [1,3,5,7,2,9,33,45,21]
     }
     }
 ```
-# Dependancy Injection
-```swift
-struct Endpoint {
-    static let getEvents = "https://jsonplaceholder.typicode.com/posts"
-}
-class HttpClient {
-    func getData(url: URL, completionHandler: @escaping (_ data: Data) -> Void) {
-        URLSession.shared.dataTask(with: url) { (data, response, error)  in
-            guard let data = data  else { return }
-            completionHandler(data)
-        }.resume()
-    }
-}
-class Events {
-//    var client: HttpClient? = nil // Property Dependancy Injector
-    var client: HttpClient?
-    init(client: HttpClient) { // Initializezr Dependancy Injector
-        self.client = client
-    }
-    func getEventRecords() {
-//        var client: HttpClient = HttpClient() // Hidden HttpClient dependancy
-        client?.getData(url: URL(string: Endpoint.getEvents)!) { data in
-            if data.count != 0 {
-                print(data.count)
-            }
-        }
-    }
-}
-**** calling 
-var events =  Events(client: HttpClient())
-        events.getEventRecords()
-```
-# DispatchQueue Sequence order
-```swift
- func dispatchQueue() {
-        print("A")
-        DispatchQueue.global(qos: .default).async {
-            print("B")
-            DispatchQueue.main.async {
-                print("C")
-            }
-            print("D")
-            DispatchQueue.main.async {
-                print("E")
-            }
-            DispatchQueue.main.async {
-                print("F")
-                DispatchQueue.main.async {
-                    print("G")
-                }
-            }
-            print("H")
-            
-        }
-        print("I")
-    }
- ***** Output A I B D H C E F G
-```
 
 
 # Frequency of element in Array
@@ -203,7 +145,7 @@ let arry = [1,2,3,4,5,7]
 Func powerofNumber(number: Int, power: int) -> number {
 var total = 1
 While (power !=0) {
-   Total  *= number
+   total  *= number
    --power
 }
 Return total
@@ -217,7 +159,7 @@ for (index,char) in charString.enumerated() {
             If charString[index] {
             for (sunIndex, char)  in index..<charString.enumerated() {
                 if frequency == char {
-                    count += 1 \
+                    count += 1
 		charString[sunIndex] = ‘\0’
                 }
             } 
@@ -405,3 +347,61 @@ return true
 }
 }
 ``` 
+# Dependancy Injection
+```swift
+struct Endpoint {
+    static let getEvents = "https://jsonplaceholder.typicode.com/posts"
+}
+class HttpClient {
+    func getData(url: URL, completionHandler: @escaping (_ data: Data) -> Void) {
+        URLSession.shared.dataTask(with: url) { (data, response, error)  in
+            guard let data = data  else { return }
+            completionHandler(data)
+        }.resume()
+    }
+}
+class Events {
+//    var client: HttpClient? = nil // Property Dependancy Injector
+    var client: HttpClient?
+    init(client: HttpClient) { // Initializezr Dependancy Injector
+        self.client = client
+    }
+    func getEventRecords() {
+//        var client: HttpClient = HttpClient() // Hidden HttpClient dependancy
+        client?.getData(url: URL(string: Endpoint.getEvents)!) { data in
+            if data.count != 0 {
+                print(data.count)
+            }
+        }
+    }
+}
+**** calling 
+var events =  Events(client: HttpClient())
+        events.getEventRecords()
+```
+# DispatchQueue Sequence order
+```swift
+ func dispatchQueue() {
+        print("A")
+        DispatchQueue.global(qos: .default).async {
+            print("B")
+            DispatchQueue.main.async {
+                print("C")
+            }
+            print("D")
+            DispatchQueue.main.async {
+                print("E")
+            }
+            DispatchQueue.main.async {
+                print("F")
+                DispatchQueue.main.async {
+                    print("G")
+                }
+            }
+            print("H")
+            
+        }
+        print("I")
+    }
+ ***** Output A I B D H C E F G
+```
