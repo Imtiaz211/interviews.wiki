@@ -1,4 +1,57 @@
 Welcome to the WikisAll wiki!
+# Grid Search Vertically and Horizontally
+```swift
+   let grid: [[Character]] = [["r", "y", "c", "c","o","t"],
+                                   ["r", "q", "v", "d","g","j"],
+                                   ["o", "p", "s", "f","q","w"],
+                                   ["z", "a", "a", "r","h","b"],
+                                   ["p", "w", "u", "j","k","b"],
+                                   ["y", "v", "t", "s","c","t"]]
+        
+        print(gridCharacterSearch(grid: grid, searchParams: "cat"))
+    
+    
+    
+    func gridCharacterSearch(grid: [[Character]], searchParams: String) -> Bool {
+        let search = Array<Character>(searchParams)
+        var isPresent = false
+        for i in 0..<grid.count { // Horizontally Search words
+            var searchedStringHorizontally = ""
+            let elements = grid[i]
+            for i in search {
+                
+                for (_, char) in elements.enumerated() {
+                    if i == char {
+                        searchedStringHorizontally.append(char)
+                    }
+                }
+            }
+            if searchedStringHorizontally == searchParams {
+                print("Horizontally Present \(searchParams) in grid array")
+                isPresent = true
+            }
+        }
+        for x in 0..<grid.count { // Vertically access row
+            var searchedStringVertically = ""
+            var tempVerticallyArray = [Character]()
+            for y in 0..<grid.count { // column
+                tempVerticallyArray.append(grid[y][x])
+            }
+            for i in search {
+                for (_, char) in tempVerticallyArray.enumerated() {
+                    if i == char {
+                        searchedStringVertically.append(char)
+                    }
+                }
+            }
+            if searchParams == searchedStringVertically {
+                print("Vertically Present \(searchParams) in grid array")
+                isPresent = true
+            }
+        }
+        return isPresent
+    }
+```
 # Fibanocci Series
 ```swift
     print(fibonacciSeries(lengths: 8))
