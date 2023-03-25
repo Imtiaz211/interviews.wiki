@@ -1,7 +1,8 @@
 Welcome to the WikisAll wiki!
 # Grid Search Vertically and Horizontally
 ```swift
-   let grid: [[Character]] = [["r", "y", "c", "c","o","t"],
+  
+        let grid: [[Character]] = [["r", "y", "c", "c","a","d"],
                                    ["r", "q", "v", "d","g","j"],
                                    ["o", "p", "s", "f","q","w"],
                                    ["z", "a", "a", "r","h","b"],
@@ -11,16 +12,15 @@ Welcome to the WikisAll wiki!
         print(gridCharacterSearch(grid: grid, searchParams: "cat"))
     
     
-    
     func gridCharacterSearch(grid: [[Character]], searchParams: String) -> Bool {
         let search = Array<Character>(searchParams)
         var isPresent = false
         for i in 0..<grid.count { // Horizontally Search words
             var searchedStringHorizontally = ""
             let elements = grid[i]
-            for i in search {
+            for (indx,i) in search.enumerated() {
                 
-                for (_, char) in elements.enumerated() {
+                for (j, char) in elements.enumerated() where ((elements.count - j + indx) <= searchParams.count) {
                     if i == char {
                         searchedStringHorizontally.append(char)
                     }
@@ -51,6 +51,7 @@ Welcome to the WikisAll wiki!
         }
         return isPresent
     }
+    
 ```
 # Fibanocci Series
 ```swift
