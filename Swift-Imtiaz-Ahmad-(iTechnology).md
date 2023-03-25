@@ -1,4 +1,24 @@
 Welcome to the WikisAll wiki!
+# Palindrome String
+```swift
+     let value = "radarc"
+        let test = Array<Character>(value)
+        print(checkStringIsPalindrome(str: test))
+    }
+    
+    func checkStringIsPalindrome(str: [Character]) -> String {
+        let newCharArray = str
+        let count = newCharArray.count / 2
+        var flag = 0
+        for i in 0..<count {
+            if newCharArray[i] != newCharArray[newCharArray.count - i - 1] {
+                flag = 1
+            }
+            break
+        }
+        return flag == 1 ? "Not palindrome" : "Palindrome"
+    }
+```
 # Reverse Array Elements
 ```swift
     var array = [4,3,2,8,7,6,4,9]
