@@ -1,7 +1,7 @@
 Welcome to the WikisAll wiki!
 # Palindrome String
 ```swift
-     let value = "radarc"
+     let value = "radar"
         let test = Array<Character>(value)
         print(checkStringIsPalindrome(str: test))
     }
