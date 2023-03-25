@@ -1,4 +1,27 @@
 Welcome to the WikisAll wiki!
+# Fibanocci Series
+```swift
+    print(fibonacciSeries(lengths: 8))
+        
+    func fibonacciSeries(lengths: Int) -> String {
+        var term1 = 0
+        var term2 = 1
+        var fib = 0
+        var fibString = ""
+        if lengths < 3 {
+            return "length is not sufficient"
+        }
+        fibString.append("\(term1) ")
+        fibString.append("\(term2) ")
+        for _ in 2...lengths {
+            fib = term1 + term2
+            term1 = term2
+            term2 = fib
+            fibString.append("\(fib) ")
+        }
+        return fibString
+    }
+```
 # Palindrome String
 ```swift
      let value = "radar"
