@@ -1,4 +1,20 @@
 Welcome to the WikisAll wiki!
+# Reverse Array Elements
+```swift
+    var array = [4,3,2,8,7,6,4,9]
+        print(reverseArray(array: &array))
+    }
+    
+    func reverseArray(array: inout [Int]) -> [Int] {
+        let index = (array.count) / 2
+        for i in 0..<index {
+            let temp = array[i]
+            array[i] = array[array.count - i - 1]
+            array[array.count - i - 1] = temp
+        }
+        return array
+    }
+```
 # Remove character from String
 ```swift
         let value = "Welcome"
