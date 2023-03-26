@@ -394,7 +394,7 @@ final class Employee {
 }
 ```
 
-# Visisble window
+# Visiable window
 ```swift
 window = UIWindow.init(frame: UIScreen.main.bounds)
 let navigation = UINavigationController.init(rootViewController: ViewController())
