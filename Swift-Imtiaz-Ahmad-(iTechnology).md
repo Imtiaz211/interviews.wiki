@@ -354,10 +354,10 @@ class Person {
         self.init(name: "Imtiaz") // Designated initializer mandatory for conveniance
         self.age = age
     }
-    required init?() {
+    required init?() { // This is called failable initilizer
+        if name.isEmpty { return nil }
         self.name = "Imtiaz Ahmad"
         self.age = "20"
-        return nil
     }
 }
 struct Employee {
