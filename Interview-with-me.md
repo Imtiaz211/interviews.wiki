@@ -237,20 +237,20 @@ throw "DividingErr.InvalidNumber"
 **What is dependency injector?**
 >`Dependency` injection means giving an object its instance variables. `Classes` often require references to other `classes`. For example, a `Car` class might need a reference to an `Engine class`. These required classes are called dependencies and in this example the `Car class` is dependent on having an instance of the `Engine class` to run.
 
-><br>There are 3 types of dependency injection:<br>
+> There are 3 types of dependency injection:
 > 1. Setter injection. -> Initilizer Injection
 > 2.Constructor injection. -> Property Injection.
 > 3. Interface injection. -> Method Injection
-><br>protocol EngineProtocol {<br>
+> protocol EngineProtocol {
 >  func start()
-><br>func stop()<br>
->}
-><br>protocol TransmissionProtocol {<br>
+> func stop()
+> }
+> protocol TransmissionProtocol {
 >  func changeGear(gear: Gear)
-><br>}<br>
->final class Car { // Car is called Client {
-><br>  private let engine engine: EngineProtocol<br>
->  private let transmission transmission: TransmissionProtocol
+> }
+> `final class` Car { // Car is called Client {
+> `private` let engine engine: EngineProtocol<br>
+>  `private` let transmission transmission: TransmissionProtocol
 
 ><br>  init(engine: EngineProtocol, transmission: TransmissionProtocol) { // engine and transmission is called service {<br>
 >    Self.engine  = engine
