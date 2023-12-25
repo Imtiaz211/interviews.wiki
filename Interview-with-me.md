@@ -501,7 +501,7 @@ throw "DividingErr.InvalidNumber"
 
 **What is the syntax for external parameters?**
 > The external parameter precedes the local parameter name.
-> Example:
-> `func` imtiaz1(value1:Int, value2:Int){} Internal Value is value1
-> `func` imtiaz1(externalValue value1: Int, externalValue value2: Int){} externalValue is external parameter
+><br> Example:<br>
+> `func` imtiaz1(value1:Int, value2:Int){} Internal Value is value1.
+> <br>`func` imtiaz1(externalValue value1: Int, externalValue value2: Int){} externalValue is external parameter. <br>
 
