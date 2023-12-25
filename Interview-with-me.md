@@ -513,3 +513,13 @@ throw "DividingErr.InvalidNumber"
 
 > `GIT` relies on a distributed system for version management. You will have a local repository on which you can work, with a network connection only required to synchronize.
 
+**What is test Flight?**
+> `Test Flight` is beta testing is an apple product that makes it easy to invite users to test your iOS, watchOS and tvOS apps before you release them into the app store. It will take 2 days for review and validity is 89 days.
+
+**What is the de-initializer in swift?**
+> If you need to perform additional cleanup of your custom classes, it’s possible to define a block called deinit.
+> Deinit{.
+> your statement for cleanup here.
+> }
+> A `de-initializer` is called immediately before a class instance is deallocated. You write de-initializers with the deinit keyword, similar to how initializers are written with the init keyword. `De-initializers` are only available on class types.
+
