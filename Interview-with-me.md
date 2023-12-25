@@ -10,3 +10,14 @@
 
 **@escaping?**
 >When passing a closure as a function argument, the closure is being preserved to be executed later and the function's body gets executed, returning the compiler back as the execution ends, the scope of the passed closure exists and has existence in memory, till the closure gets executed.
+
+**Difference between closure & Blocks?**
+>The main difference is that a block simply groups instructions together (for example the body of a while statement), while a closure is a variable that contains some code that can be executed. If you have a closure usually you can pass it as a parameter to functions
+
+**Difference between closure & Callback?**
+>A closure is a function that captures local variables to be used in a scope outside of the local scope. A callback is a hook for a function to be attached to so that when an action is needed the function can be called to provide a result or affect. 
+
+**Design Pattern?**
+>1. Creational: Singleton.
+2. Structural: Decorator, Adapter, Facade.
+3. Behavioral: Observer, and, Memento
