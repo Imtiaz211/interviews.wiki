@@ -271,5 +271,44 @@ throw "DividingErr.InvalidNumber"
 >It is primarily used to identify one or more apps from a Unique Development team. It consists of a string divided into two parts. The string includes a `Team ID` and a `Bundle ID` Search String with a separator as a period . The Team ID is allocated by Apple and is different for every development team. A Bundle ID Search String is supplied by App Developer.
 
 **What is app thinning?**
->App `thinning` is the whole process of delivering a tailored binary to the devices. It includes App Store + Operating System, both together works towards enabling the download and use the thin binaries. It manages future updates too. app thinning support targeted 9 or latest.
+>App `thinning` is the whole process of delivering a tailored binary to the devices. It includes App Store + Operating System, both together works towards enabling the download and use the thin binaries. It manages future updates too. app thinning support target 9 or latest.
+
+**What is Slicing?**
+>`Slicing` is the process of creating and delivering variants of the app bundle for different target devices. A variant contains only the executable architecture and resources that are needed for the target device.
+
+**What is Bitcode?**
+>`Bitcode` is an Apple technology that enables you to recompile your app to reduce its size. The recompilation happens when you upload your app to AppStore Connect or export it for Ad Hoc, Development, or Enterprise distribution.
+
+**What is the use of UIApplication class?**
+>The `UIApplication` class implements the required behaviour of an application.
+
+**What compilers do Apple use?**
+>The Apple compilers are based on the compilers of the `GNU` (Operating system) Compiler Collection. LLVM GCC.
+
+**Reason to use Swift?**
+>1. Swift is easier to read.
+><br>2. Swift is easier to maintain.br>
+>3. Swift is faster.
+>br>4. Swift is unified with memory management.br>
+>5. Swift requires less code.
+>br>6. Fewer name collisions with open source projects.br>
+>7. Swift supports dynamic libraries. (Dynamic libraries are not statically linked into client apps; they don’t become part of the executable file. Instead, dynamic libraries can be loaded (and linked) into an app either when the app is launched or as it runs.)
+>br>8. Swift playground encourages interactive coding.br>
+>9. Swift is a future you can influence.
+>br>10. Swift is a more approachable, full featured language.br>
+
+**Characteristics of `Switch` in Swift are?**
+> It supports any kind of data, and not only synchronise but also checks for equality when a case is matched in the `switch`, the program exists from the `switch case` and `does not continue` checking next case. So you don’t need to explicitly break out the `switch` at the end of the case. `Switch` statement must be exhaustive, which means that you have to cover all possible values for your variable. There is no `fall through` in `switch` statements and therefore `break` is not required.
+
+**How could we get device token?**
+>There are two steps to get device token. First, we must show the user’s permission screen, after we can register from remote notifications. If these steps go well, the system will provide device token.
+
+**What is size classes?**
+>1. The user resizes the window (OS X).
+><br>2. The user enters or leaves Split View on an iPad (iOS).<br>
+>3. The device rotates (iOS).         
+><br>4. The active call and audio recording bars appear or disappear (iOS).<br>
+>5. You want to support different size classes.         
+><br>6. You want to support different screen sizes. <br>
+>7. Auto resizing mask (Springs & Struts), Auto layout (Constraints).
 
