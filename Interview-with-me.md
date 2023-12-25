@@ -84,3 +84,9 @@ large code bases by modularizing a `class`. This prevents your source code from 
 >Define `subscripts`         
 >Define and use new nested types         
 >Make an existing type conform to a protocol
+
+**What is NSUserDefaults?**
+>`NSUserDefaults` is a `class` that allows simple storage of different data types. `NSUserDefault` is allowed and supports up to `500kb`. It is ideal for a small bit of information you need to persist between app launch or device start.
+
+**UUID?**
+>**Universal Unique Identifier** is on a peer-app basis. Identifies an app on a device as long as the user doesn’t completely delete the app. then this identifier will persist between app launches and atleast let you identify the same user using a particular app on a device. Unfortunately, if the user completely deletes and then reinstall the app then the ID will change.
