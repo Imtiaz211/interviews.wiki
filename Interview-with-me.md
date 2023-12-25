@@ -1,9 +1,9 @@
 **@autoclosure?**
 > The @autoclosure attribute can be applied to a closure parameter for a function, and automatically creates a closure from an expression you pass in.
-1. Parameter in a function can be replaced with a closure that takes no parameter and returns back a value of the same type as the parameter.
-2. Such closure parameters can be marked with an @autoclosure attribute.
-3. No need to put braces around such @autoclosure-d parameters. Value, another function or an expression passed is wrapped with braces automatically.
-4. Another function used as that marked closure parameter is not executed until it will be called explicitly from the function body.
+>1. Parameter in a function can be replaced with a closure that takes no parameter and returns back a value of the same type as the parameter.
+>2. Such closure parameters can be marked with an @autoclosure attribute.
+>3. No need to put braces around such @autoclosure-d parameters. Value, another function or an expression passed is wrapped with braces automatically.
+>4. Another function used as that marked closure parameter is not executed until it will be called explicitly from the function body.
 
 **@nonescapting?**
 >When passing a closure as a function argument, the closure gets executed with the function’s body and returns the compiler back. As the execution ends, the passed closure goes out of scope and has no more existence in memory.
@@ -40,3 +40,12 @@ a method, the calling object checks.
 
 **Explain if let structure?**
 >`If_let` is a special structure in Swift that allows you to check if an Optional rhs holds a value, and in case it does — unwraps and assigns it to the lhs.
+
+**Explain what is defer?**
+>`defer` keyword which provides a block of code that will be executed in the case when execution is leaving the current scope. To perform manual resource management such as closing file descriptors,
+and to perform actions that need to happen even if an error is thrown. execution order is revers order.
+
+**Use of self (“s” small letter)?** and **Use of Self (“S” Upper letter)?**
+>`self` refers to the current instance of the type in which it occurs. if it compiles without `self` then omit it. `self` refers to the value inside that type, e.g. “hello” or 556.
+>With a capital S, `Self` refers to the type that conforms to the protocol, e.g. String or Int.
+
