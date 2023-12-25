@@ -56,14 +56,14 @@ and to perform actions that need to happen even if an error is thrown. execution
 >`as!` performs a force cast of the expression.
 
 **guard statement?**
->used to transfer program control out of a scope if one or more conditions aren’t met. The other benefit is providing an early exit out of the function using `break` or using `return`.
+>used to transfer program control out of a scope if one or more conditions aren’t met. The other benefit is providing an early exit out of the <br>function using `break` or using `return`.<br>
 `guard` condition `else` {
-                statements
+<br>                statements<br>
         `return`
-}
+<br>}<br>
 There are three big benefits to `guard` statements.
->(1) Avoiding the pyramid of doom.
+><br>(1) Avoiding the pyramid of doom.<br>
 >(2) Early exit out of the function using `break` or using `return`.
->(3) Safely unwrap optionals.
+><br>(3) Safely unwrap optionals.<br>
 >(4) variable use outside of the `guard` statement.
 
