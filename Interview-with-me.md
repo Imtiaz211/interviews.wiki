@@ -5,11 +5,11 @@
 >3. No need to put braces around such @autoclosure-d parameters. Value, another function or an expression passed is wrapped with braces automatically.
 >4. Another function used as that marked closure parameter is not executed until it will be called explicitly from the function body.
 ><br>`func` printTest2(_ result: @autoclosure () -> Void) {<br>
->       print(""Before"")  // 1
+>       print("Before")  // 1
 ><br>        result() // 2<br>
->        print(""After"") // 3 Without {} this will work
+>        print("After") // 3 Without {} this will work
 ><br>    }<br>
-printTest2(print(""Imtiaz Ahmad""))"
+printTest2(print("Imtiaz Ahmad"))
 
 **@nonescapting?**
 >When passing a closure as a function argument, the closure gets executed with the function’s body and returns the compiler back. As the execution ends, the passed closure goes out of scope and has no more existence in memory.
@@ -46,6 +46,9 @@ a method, the calling object checks.
 
 **Explain if let structure?**
 >`If_let` is a special structure in Swift that allows you to check if an Optional rhs holds a value, and in case it does — unwraps and assigns it to the lhs.
+><br>`if let` courses = student.courses {<br>
+>Print(“Yep, Courses we have”)
+><br>}<br>
 
 **Explain what is defer?**
 >`defer` keyword which provides a block of code that will be executed in the case when execution is leaving the current scope. To perform manual resource management such as closing file descriptors,
