@@ -215,3 +215,48 @@ throw "DividingErr.InvalidNumber"
 **Optional chaining?**
 >`optional` chaining is a way of querying properties and methods on an optional that might contain nil. This can be regarded as an alternative to forced unwrapping.
 
+**What is the difference between Delegate and KVO?**
+>Both are ways to have relationships between objects. delegation is a `one to one` relationship where one object implements a `delegate` protocol and another uses it and sends messages assuming that those methods are implemented since the receiver promised to comply with the protocol.
+
+><br>KVO is `many-to-many` relationships where one object could broadcast a message and one or multiple other objects can listen to it and react.<br>
+
+**What is a tuple?**
+>A `tuple` is a group of different values in a single compound value. It is an ordered list of elements. There are two ways to access the object data in a tuple i.e by name or by position.
+
+**What is an init()?**
+>`initialization` is a process of preparing an instance of an `enumeration`, `structure` or `class` for use. initializers are also called to create a new instance of a particular type.
+
+**Explain generics in Swift?**
+>`Generics` create code that does not get specific about underlying data types. `Generics` allow us to know what type it is going to contain. `Generics` also provides optimization for our code.
+
+**What are the differences between Exceptions and Errors?**
+>`Exceptions` are the programmer-level bugs like trying to access an object that doesn’t exist. They are designed to inform the developer that an unexpected condition occurred. Since they usually result in the program crashing, exceptions should rarely occur in your production code.
+
+><br>`Errors` are user-level bugs like trying to load a file that doesn’t exist. Because errors are expected during the normal execution of a program, you can manually check for these kinds of conditions and inform the user when they occur. Most of the time, they should not cause your application to crash. Errors are represented by the NSError class.<br>
+
+**What is dependency injector?**
+>`Dependency` injection means giving an object its instance variables. `Classes` often require references to other `classes`. For example, a `Car` class might need a reference to an `Engine class`. These required classes are called dependencies and in this example the `Car class` is dependent on having an instance of the `Engine class` to run.
+
+><br>There are 3 types of dependency injection:<br>
+>1. Setter injection. -> Initilizer Injection
+><br>2. Constructor injection. -> Property Injection.<br>
+>3. Interface injection. -> Method Injection
+><br>protocol EngineProtocol {<br>
+>  func start()
+><br>func stop()<br>
+>}
+><br>protocol TransmissionProtocol {<br>
+>  func changeGear(gear: Gear)
+><br>}<br>
+>final class Car { // Car is called Client {
+><br>  private let engine engine: EngineProtocol<br>
+>  private let transmission transmission: TransmissionProtocol
+
+><br>  init(engine: EngineProtocol, transmission: TransmissionProtocol) { // engine and transmission is called service {<br>
+>    Self.engine  = engine
+ ><br>   Self.transmission = transmission<br>
+>}
+><br>}.transmission = transmission<br>
+  >}
+
+> <br>Dependency Injection is one of a few patterns that helps apply principles of Inversion of Control<br>
