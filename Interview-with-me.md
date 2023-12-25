@@ -54,3 +54,16 @@ and to perform actions that need to happen even if an error is thrown. execution
 >It returns `true` or `false` `as` compile time
 ><br>`as?` perform a conditional cast of the expression to the specific type,<br>
 >`as!` performs a force cast of the expression.
+
+**guard statement?**
+>used to transfer program control out of a scope if one or more conditions aren’t met. The other benefit is providing an early exit out of the function using `break` or using `return`.
+`guard` condition `else` {
+                statements
+        `return`
+}
+There are three big benefits to `guard` statements.
+>(1) Avoiding the pyramid of doom.
+>(2) Early exit out of the function using `break` or using `return`.
+>(3) Safely unwrap optionals.
+>(4) variable use outside of the `guard` statement.
+
