@@ -192,3 +192,14 @@ throw "DividingErr.InvalidNumber"
 >Both are used for sending values and messages to interested parties. A `delegate` is for `one-to-one` communication and is a pattern promoted by Apple. In delegation the class raising events will have a property for the delegate and will typically expect it to implement some protocol. The delegating class can then call the `delegate` protocol methods. 
 
 ><br>`Notification` allows a `class` to broadcast events across the entire application to any interested parties. The broadcasting class doesn't need to know anything about the listeners for this event, therefore `notification` is very useful in helping to decouple components in an application.<br>
+
+**Explain what Lazy stored properties are and when it is useful?**
+>Lazy stored properties are used for a property whose initial values are not calculated until the first time it is used.  
+><br>1.declare a lazy stored property by writing the lazy modifier before its declaration.<br>
+>2.Lazy properties are useful when the initial value for a property is dependent on outside factors whose values are not known until after an instance’s initialization is complete.
+><br>They are also useful when the initial value for a property requires complex or computationally expensive setup that should not be performed unless or until it is needed.<br>
+>3.You can’t use lazy with let .
+><br>4.You can’t use it with computed properties. Because, a computed property returns the value every time we try to access it after executing the code inside the computation block.<br>
+>5.You can use lazy only with members of struct and class .
+><br>6.Lazy variables are not initialised atomically and so is not thread safe.<br>
+
