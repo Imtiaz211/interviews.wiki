@@ -47,5 +47,6 @@ and to perform actions that need to happen even if an error is thrown. execution
 
 **Use of self (“s” small letter)?** and **Use of Self (“S” Upper letter)?**
 >`self` refers to the current instance of the type in which it occurs. if it compiles without `self` then omit it. `self` refers to the value inside that type, e.g. “hello” or 556.
+
 >With a capital S, `Self` refers to the type that conforms to the protocol, e.g. String or Int.
 
