@@ -407,3 +407,35 @@ throw "DividingErr.InvalidNumber"
 > Foundation is a general-purpose Objective-C framework which provides NSString, NSDictionary, etc.
 > It is a closed-source framework.
 
+**What is the difference between object and instance?**
+> `Instance` refers to reference of an object. Object is actually pointing to the memory address of that instance. A single object can have more than one instance. `Instance` will have the both class definition and the object definition whereas in `object` it will have only the object definition.
+
+> The basic concept of OOP is this: Class >> Object >> Instance.
+> Objects and instances are mostly the same.
+> But the word `instance` can also mean `structure instance` also. But the object is only for classes.
+> All of the objects are instances. Not all of the `instances` must be objects. `Instances` may be `structure instances` or `objects`.
+> An `instance` of a class is traditionally known as an object. But it is better to use the term `Instance` as we are dealing with struct and enum as well.
+
+**What are the major purposes of Frameworks?**
+> Frameworks have three major purposes `Code encapsulation`, `code modularity`, `Code reuse`.
+
+**Cocoa Touch Framework?**
+> UIKit, MapKit, GameKit, Notification Centre, iAD, Message UI, Address Book UI / Event Kit UI, Photos UI.
+
+**Difference between class and object?**
+1. Class
+   - A class is a blueprint from which you can create the instance, i.e., objects.
+   - A class is used to bind data as well as methods together as a single unit.
+   - Classes have logical existence.
+   - A class doesn't take any memory spaces when a programmer creates one.
+   - The class has to be declared only once.
+2. Object
+   - An object is the instance of the class, which helps programmers to use variables and methods from inside the class.
+   - Object acts like a variable of the class.
+   - Objects have a physical existence.
+   - An object takes memory when a programmer creates one.
+   - Objects can be declared several times depending on the requirement.
+
+
+
+
