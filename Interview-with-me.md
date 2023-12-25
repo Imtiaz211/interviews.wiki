@@ -19,5 +19,24 @@
 
 **Design Pattern?**
 >1. Creational: Singleton.
-2. Structural: Decorator, Adapter, Facade.
-3. Behavioral: Observer, and, Memento
+>2. Structural: Decorator, Adapter, Facade.
+>3. Behavioral: Observer, and, Memento
+
+**What is a keychain?**
+>Keychain is an API for persisting data securely in an IOS App.The keychain is the best place to store small secrets, like passwords and cryptographic keys. You use the functions of the keychain services API to add, retrieve, delete, or modify keychain item
+
+**What is protocol?**
+>A protocol is used to define a list of required, optional methods that a class needs to implement. If a class adopts a protocol, it must implement all the needed methods in the protocols it adopts. Cocoa uses protocols to support interprocess communication through objective c messages.
+
+**Explain formal Protocols?**
+>Formal protocols enable defining an interface for a set of methods without any implementation. It is useful with distributed objects as they allow defining a protocol for communication between objects.
+
+**Explain Informal Protocols?**
+>An informal protocol is a category on NSObject, which implicitly makes almost all objects adopters of the protocol. Implementation of the methods in an informal protocol is optional. Before invoking
+a method, the calling object checks.
+
+**Delegates and Callbacks?**
+>The difference between delegates and callbacks is that with delegates, the Network Service is telling the delegate “There is something changed.” with callback, the delegate is observing the Network Service.
+
+**Explain if let structure?**
+>`If_let` is a special structure in Swift that allows you to check if an Optional rhs holds a value, and in case it does — unwraps and assigns it to the lhs.
