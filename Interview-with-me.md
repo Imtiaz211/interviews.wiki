@@ -125,3 +125,17 @@ throw "DividingErr.InvalidNumber"
 `return` "20" / value
 ><br>}<br>
 
+**How many different ways to pass data in Swift?**
+>There are many different ways, such as `delegate`, `KVO`, `segue`, `NSNotification`, `Target-Action`, `Callbacks`.
+
+**`Any` and `AnyObject`?**
+>`Any` refers to `any instance` of a `class`, `struct`, or `enum` – literally anything at all. `AnyObject` can represent an instance of any `class type`.
+
+**Explain subscripts?**
+>`classes`, `structures`, and `enumerations` can define `subscripts`, which are shortcuts for accessing the member elements of a collection, list or sequence.
+> <br>`struct` TimesTable {<br>
+>   let multiplier: Int
+> <br>   subscript(index: Int) -> Int {<br>
+>       return multiplier * index
+> <br>  }<br>
+>}
