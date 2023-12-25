@@ -518,8 +518,8 @@ throw "DividingErr.InvalidNumber"
 
 **What is the de-initializer in swift?**
 > If you need to perform additional cleanup of your custom classes, it’s possible to define a block called deinit.
-> Deinit{.
+> <br>Deinit{ <br>
 > your statement for cleanup here.
-> }
+> <br>}<br>
 > A `de-initializer` is called immediately before a class instance is deallocated. You write de-initializers with the deinit keyword, similar to how initializers are written with the init keyword. `De-initializers` are only available on class types.
 
