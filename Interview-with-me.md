@@ -309,6 +309,6 @@ throw "DividingErr.InvalidNumber"
 >3. The device rotates (iOS).         
 ><br>4. The active call and audio recording bars appear or disappear (iOS).<br>
 >5. You want to support different size classes.         
-><br>6. You want to support different screen sizes. <br>
+>6. You want to support different screen sizes.
 >7. Auto resizing mask (Springs & Struts), Auto layout (Constraints).
 
