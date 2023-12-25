@@ -242,14 +242,14 @@ throw "DividingErr.InvalidNumber"
 > 2. Constructor injection. -> Property Injection.
 > 3. Interface injection. -> Method Injection.
 > protocol EngineProtocol {
-> func start()
+><br> func start()<br>
 > func stop()
-> }
-> protocol TransmissionProtocol {
+> <br>}<br>
+> <br>protocol TransmissionProtocol {<br>
 > func changeGear(gear: Gear)
-> }
+> <br>}<br>
 > `final class` Car { // Car is called Client {
-> `private` let engine engine: EngineProtocol<br>
+><br> `private` let engine engine: EngineProtocol<br>
 >  `private` let transmission transmission: TransmissionProtocol
 
 ><br>  init(engine: EngineProtocol, transmission: TransmissionProtocol) { // engine and transmission is called service {<br>
