@@ -105,3 +105,14 @@ large code bases by modularizing a `class`. This prevents your source code from 
 
 **What are three triggers for local Notification?**
 >`Location`, `Calendar` and `Time Interval`.
+
+**Explain the throw?**
+>We are telling the `compiler` that it can `throw` errors by using the `throws` keyword. Before we can `throw` an error, we need to make a list of all possible errors you want to `throw`.
+><br>`func` fucnName() `throws` -> String<br>
+func fucnName() throws -> String {
+><br>guard value != 0 else {<br>
+throw ""DividingErr.InvalidNumber""
+><br>}<br>
+return ""20"" / value
+><br>}"<br>
+
