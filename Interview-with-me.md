@@ -316,4 +316,13 @@ throw "DividingErr.InvalidNumber"
 >There are two types of notifications: 
 > 1. Remote 
 > 2. Local.
-> `Remote notification` requires connection to a server. `Local notifications` don’t require server connection. Local notifications happen on devices.
+> <br>`Remote notification` requires connection to a server. `Local notifications` don’t require server connection. Local notifications happen on devices.<br>
+
+**Which programming language is used for iOS Development?**
+> 1. SwiftUI
+> 2. Swift
+> 3. Objective-C
+> 4. .NET
+> 5. C
+> 6. HTML5
+> 7. JavaScript
