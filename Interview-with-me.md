@@ -304,11 +304,11 @@ throw "DividingErr.InvalidNumber"
 >There are two steps to get device token. First, we must show the user’s permission screen, after we can register from remote notifications. If these steps go well, the system will provide device token.
 
 **What is size classes?**
->1. The user resizes the window (OS X).
-><br>2. The user enters or leaves Split View on an iPad (iOS).<br>
->3. The device rotates (iOS).         
-><br>4. The active call and audio recording bars appear or disappear (iOS).<br>
->5. You want to support different size classes.         
->6. You want to support different screen sizes.
->7. Auto resizing mask (Springs & Struts), Auto layout (Constraints).
+> 1. The user resizes the window (OS X).
+> 2. The user enters or leaves Split View on an iPad (iOS).
+> 3. The device rotates (iOS).         
+> 4. The active call and audio recording bars appear or disappear (iOS).
+> 5. You want to support different size classes.         
+> 6. You want to support different screen sizes.
+> 7. Auto resizing mask (Springs & Struts), Auto layout (Constraints).
 
