@@ -489,3 +489,19 @@ throw "DividingErr.InvalidNumber"
 > 9. Xcode Server Build
 > 10. New Playground template
 > 11. New build System
+
+**Why an app on IOS device behaves differently when running in foreground that in background?**
+> Because of the limitation of resources on iOS devices.
+
+**How would you create your own custom view?**
+> By subclass of UIView class.
+
+**If I call ""performSelector:withObject:afterDelay"":-is the object retained?**
+> Yes, the object is retained. It created a timer that calls a selector on the current thread's run loop.
+
+**What is the syntax for external parameters?**
+> The external parameter precedes the local parameter name.
+> Example:
+> `func` imtiaz1(value1:Int, value2:Int){} Internal Value is value1
+> `func` imtiaz1(externalValue value1: Int, externalValue value2: Int){} externalValue is external parameter
+
