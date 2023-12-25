@@ -343,3 +343,8 @@ throw "DividingErr.InvalidNumber"
 > 5. Enumeration case patterns match cases of existing enumeration types.         
 > 6. Expression patterns allow you to compare a given value against a given expression.
 
+**Please explain SOAP and REST?**
+> SOAP (Simple Object Access Protocol) is definitely the heavyweight choice for Web service access.
+
+> `REST` (Representational State Transfer) provides a lighter weight alternative. Instead of Using XML to make a request, `REST` relies on a simple URL in many cases.  `REST` can use four different HTTP 1.1 verbs (GET, POST, PUT and DELETE) to perform tasks.
+
