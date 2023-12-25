@@ -9,7 +9,7 @@
 > [Inteview With Me](https://github.com/ShahzadaHussain/interviews/wiki/Interview-with-me)
 > <br>[Interview with me two](https://github.com/ShahzadaHussain/interviews/wiki/Interview-with-me-two)<br>
 > [GCD](https://github.com/ShahzadaHussain/interviews/wiki/GCD-(Grand-Central-Dispatch))
-> <br>[Enumeration](https://github.com/ShahzadaHussain/interviews/wiki/Enumeration)<br>
+> <br>[Enum and Struct](https://github.com/ShahzadaHussain/interviews/wiki/Enumeration)<br>
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
