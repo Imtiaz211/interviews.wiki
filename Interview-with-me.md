@@ -203,3 +203,15 @@ throw "DividingErr.InvalidNumber"
 >5.You can use lazy only with members of struct and class .
 ><br>6.Lazy variables are not initialised atomically and so is not thread safe.<br>
 
+**Explain blocks?**
+>`blocks` are a way of defining a single task or unit of behavior without having to write an entire `class`. They are anonymous functions.
+
+**What is a Delegate?**
+>A `delegate` is an object that will respond to pre-chosen selectors (function calls) at some point in the future, and need to implement a `protocol` method by the `delegate object`.
+
+**Optional binding?**
+>`optional` binding is a term used when assigning a temporary variable form `optional` in the first clause of `if` or `while` block. When the property `courses` have not yet been initialized. Instead of runtime error, the block will gracefully continue execution.
+
+**Optional chaining?**
+>`optional` chaining is a way of querying properties and methods on an optional that might contain nil. This can be regarded as an alternative to forced unwrapping.
+
