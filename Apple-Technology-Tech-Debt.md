@@ -5,4 +5,4 @@ Welcome to the WikisAll wiki!
 [NSURLSession](https://github.com/ShahzadaHussain/interviews/wiki/NSURLSession)
 <br>[Swift](https://github.com/ShahzadaHussain/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))<br>
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
-<br><br>
+<br>[Theoritical Questions](https://github.com/ShahzadaHussain/interviews/wiki/Theoretical-Question-Swift)<br>
