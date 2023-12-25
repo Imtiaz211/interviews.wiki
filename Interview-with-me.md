@@ -51,6 +51,6 @@ and to perform actions that need to happen even if an error is thrown. execution
 >With a capital S, `Self` refers to the type that conforms to the protocol, e.g. String or Int.
 
 **Type casting operator in Swift is at runtime?**
->It returns `true` or `false` ### as compile time
->### as? perform a conditional cast of the expression to the specific type,
->### as! performs a force cast of the expression.
+>It returns `true` or `false` `as` compile time
+>`as?` perform a conditional cast of the expression to the specific type,
+>`as!` performs a force cast of the expression.
