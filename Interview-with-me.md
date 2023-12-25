@@ -348,3 +348,62 @@ throw "DividingErr.InvalidNumber"
 
 > `REST` (Representational State Transfer) provides a lighter weight alternative. Instead of Using XML to make a request, `REST` relies on a simple URL in many cases.  `REST` can use four different HTTP 1.1 verbs (GET, POST, PUT and DELETE) to perform tasks.
 
+**Media Framework?**
+> `AVFoundation, Core Audio, Core Image, Core Graphics, Quartz Core, Core Text, ImageI/O, Media Player, Metal, OpenGLES, Photos`.
+
+**How do you debug and profile things on iOS?**
+> Every iOS developer should be able to explain how he would use breakpoints and logs to get the runtime data, but things about and Crash Logs.
+
+**Core Services Framework?**
+> `Accounts, Address Book, CFNetwork, Core Data, Core Foundation, Core Location, Core Motion, Event Kit, Foundation, Health Kit, Home Kit, Newsstand, Pass kit, Quick Look, Social, Store Kit,System Configuration`.
+
+**What is Core Text?**
+> `Core` Text is a text engine found in iOS 3.2+ and OSX 10.5+ that gives you fine-grained control over text layout and formatting. `Core` Text lies right between the two. You have complete control over position, layout, attributes like color and size, but `Core Text` takes care of everything else for you – from  word wrap to font rendering and more. `Core Text` is especially handy if you are creating a magazine or book app – which works great on the iPad.
+
+**What is Enterprise Application?**
+> An `enterprise application` (EA) is a large software system platform designed to operate in a corporate environment such as business or government. EAs are complex, scalable, component-based, distributed and mission critical.
+
+**What is Xcode?**
+> `Xcode` is a combination of Software Development Tools developed by Apple for developing applications. It is an integrated Development Environment. It is primarily used for development of iOS and OS X applications.
+
+**How is it possible to improve battery life during execution of an application?**
+> An application is notified whenever the operating system transfers the application between background and foreground. It helps in extended battery life by determining the exact functionalities in the background and thereby also helps in better user experience with the foreground application.
+
+**Which JSON Framework is supported by iOS?**
+> `SBJSON` is the framework that is supported by ios. It is a generator and a JSON parser of objective-c. `SBJSON` provides a flexible api and also makes JSON handling easier.
+
+**What is JSON?**
+> `JSON` stands for `JavaScript Object Notation`; it provides a straightforward, human-readable and portable mechanism for transporting data between the two systems.
+
+**What is Garbage Collection?**
+> `Garbage` collection is a Memory Management feature. It manages the allocation and release of the memory to your applications. When the garbage collector performs a collection, it checks for objects in the managed heap that are not executed by the applications.
+
+**What is HTTP?**
+> The `Hypertext Transfer Protocol` (HTTP) is an application protocol for distributed, collaborative, and hypermedia information systems. `HTTP` is the foundation of data communication for the `World Wide Web`. Hypertext is structured text that uses logical links (hyperlinks) between nodes containing text.
+
+**How do you test network requests?**
+> There is a situation that we would like to monitor all http incoming requests on the web server side but we can't change configuration on the browser or application client side. In this scenario, we can setup reverse proxy on web server side to monitor all incoming/outgoing requests on web server side.
+
+**Explain xib?**
+> `.xib` is a file extension that is associated with interface builder files. It is a graphics software that is used to test, develop and design the user interfaces of different software products. Such extension files also contain development time format files that include interface files created with the interface builder software.
+
+**What is a storyboard?**
+> A `storyboard` is a visual representation of the user interface of an iOS application, showing screens of content and the connections between those screens. In addition, a `storyboard` enables you to connect a view to its controller object, and to manage the transfer of data between view controllers.
+
+**What are layer objects?**
+> `Layer` objects are data objects which represent visual content and are used by views to render their content.
+
+**How is base-class defined in Swift?**
+> In Swift the classes are not inherited from the base class and the classes that you define without specifying its superclass, automatically become the base-class.
+
+**What is IPA?**
+> `IPA` stands for `iOS App Store Package`. An `ipa` file is an iPhone application archive file which stores an iPhone app. It is usually encrypted with Apple's FairPlay DRM technology. Each `.ipa` file is compressed with a binary for the ARM architecture and can only be installed on an iPhone, iPod Touch, iPad.
+
+**Difference between Foundation and Core Foundation Framework in iOS?**
+> Core Foundation is a general-purpose C-level API which provides CFString, CFDictionary etc.
+> It is an open source framework.
+> Core Foundation is the common base of Foundation and Carbon.
+
+> Foundation is a general-purpose Objective-C framework which provides NSString, NSDictionary, etc.
+> It is a closed-source framework.
+
