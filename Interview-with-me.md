@@ -326,3 +326,20 @@ throw "DividingErr.InvalidNumber"
 > 5. C
 > 6. HTML5
 > 7. JavaScript
+
+**What is the Swift main advantage?**
+> 1. Optional Types, which make applications crash-resistant.
+> 2. Built-in error handling.
+> 3. Closures.
+> 4. Much faster compared to other languages.
+> 5. Type-safe language.
+> 6. Supports pattern matching
+
+**Please explain Swift’s pattern matching techniques?**
+> 1. Tuple patterns are used to match values of corresponding tuple types.
+> 2. Type-casting patterns allow you to cast or match types.
+> 3. Wildcard patterns match and ignore any kind and type of value.
+> 4. Optional patterns are used to match optional values.         
+> 5. Enumeration case patterns match cases of existing enumeration types.         
+> 6. Expression patterns allow you to compare a given value against a given expression.
+
