@@ -239,7 +239,7 @@ throw "DividingErr.InvalidNumber"
 
 ><br>There are 3 types of dependency injection:<br>
 >1. Setter injection. -> Initilizer Injection
-><br>2. Constructor injection. -> Property Injection.<br>
+><br> 2.Constructor injection. -> Property Injection.<br>
 >3. Interface injection. -> Method Injection
 ><br>protocol EngineProtocol {<br>
 >  func start()
@@ -260,3 +260,16 @@ throw "DividingErr.InvalidNumber"
   >}
 
 > <br>Dependency Injection is one of a few patterns that helps apply principles of Inversion of Control<br>
+
+**What is sandbox?**
+>For security reasons, iOS place each app (including its preferences and data) in a sandbox at install time. A `sandbox` is a set of fine-grained controls that limit the app’s access to `file`, `preferences`, `network resources`, `hardware`, and so on. As part of the sandboxing process, the system installs each app in its own sandbox director, which acts as the home for the app and its data.
+
+**Explain App Bundle?**
+>During iOS application development, Xcode packages it as a `bundle`. A `Bundle` is a file directory that combines related resources together in one place. It contains the application `executable file` and `supports resource files` such as `localized content`, `image files` and `application icons`.
+
+**App ID?**
+>It is primarily used to identify one or more apps from a Unique Development team. It consists of a string divided into two parts. The string includes a `Team ID` and a `Bundle ID` Search String with a separator as a period . The Team ID is allocated by Apple and is different for every development team. A Bundle ID Search String is supplied by App Developer.
+
+**What is app thinning?**
+>App `thinning` is the whole process of delivering a tailored binary to the devices. It includes App Store + Operating System, both together works towards enabling the download and use the thin binaries. It manages future updates too. app thinning support targeted 9 or latest.
+
