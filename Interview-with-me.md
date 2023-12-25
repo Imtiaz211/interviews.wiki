@@ -139,3 +139,56 @@ throw "DividingErr.InvalidNumber"
 >       return multiplier * index
 > <br>  }<br>
 >}
+
+**What is the difference between a `delegate` and an `NSNotification`?**
+>`delegates` and `NSNotification` can be used to accomplish nearly the same functionality. However, `delegate` are one to one while `NSNotifications` are one-to-many.
+
+**Why is everything in a `do-catch` block?**
+>In Swift, errors are thrown and handled inside of do-catch blocks.
+
+**What is the Observer Pattern?**
+>In the `Observer` pattern, one object notifies other objects of any state changes. `Observer` is a behavioral design pattern that allows some objects to notify other objects about changes in their state. The `Observer` pattern provides a way to subscribe and unsubscribe to and from these events for any object that implements a subscriber interface.
+
+**How to use higher order functions?**
+>Functions that take other functions as parameters, or `return` a function, as a result, are known as higher-order functions.
+
+**What is deep linking?**
+>Deep linking is the use of a hyperlink that links to a specific, generally searchable or indexed, piece of web content on a website.
+
+**What is Universal linking?**
+>Universal links are Apple's way of launching apps on their operating system from a website, also known as a webview. When a user opens a web page which is matched as described, iOS automatically redirects the user to the app.
+
+**Type Annotation?**
+>A type annotation explicitly specifies the type of a variable or expression. Type annotation begins with a colon (:) and with a type. Example let someTuple:(Double, Double) = (3.14159, 2.71828)
+
+**What is dataSource?**
+>A `datasource` is an outlet held by `NSView` and `UIView` objects such as `tableviews` and `outline` views that require a source from which to populate their `rows` of visible data. The data source for a view is usually the same object that acts as its delegate, but it can be any object.
+
+**What is the First Responder and Responder chain?**
+>The first object in the responder chain is called the first responder. A responder chain is a hierarchy of objects that can respond to the events received.
+
+**What is a collection?**
+>A `collection` is a foundation framework class that is used to manage and store the group of objects. The primary role of a collection is to store objects in the form of either a set, a dictionary or an Array.
+
+**Explain plist?**
+>`plist` represents Property list; it is a `key-value` for the application to save and retrieve persistent data values. This is specifically used for iPhone development. It is basically an XML file. Size is 10MB.
+
+**What is a static library?**
+>A `static library` is a package of `classes`, `functions`, `definitions` and `resources`, which you can pack together and easily share between your projects.
+
+**What is Notification?**
+>`Notification` provides a mechanism for broadcasting information within a program, using notification we can send messages to other objects by adding an observer.
+
+**What is the difference between `Protocol` and `delegates`?**
+>`protocol` is used to declare a set of methods that a `class` adopts (declares that it will use this `protocol`) will implement. `delegate` are a use of the language feature of `protocols`. The delegation design pattern is a way of designing your code to use `protocol` where necessary.
+
+**How do you usually persist data on iOS?**
+>`NSUserDefaults`, `CoreData`, `disk` file storage, `p.list`.
+
+**Fall through?**
+>A `switch` statement completes its execution as soon as the first matching case is completed instead of falling through the bottom of subsequent cases like it happens in C and C++ programming languages. Following is a generic syntax of switch statement in C and C++.
+
+**What's the difference between using a delegate and notification?**
+>Both are used for sending values and messages to interested parties. A `delegate` is for `one-to-one` communication and is a pattern promoted by Apple. In delegation the class raising events will have a property for the delegate and will typically expect it to implement some protocol. The delegating class can then call the `delegate` protocol methods. 
+
+><br>`Notification` allows a `class` to broadcast events across the entire application to any interested parties. The broadcasting class doesn't need to know anything about the listeners for this event, therefore `notification` is very useful in helping to decouple components in an application.<br>
