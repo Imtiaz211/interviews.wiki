@@ -69,3 +69,18 @@ There are three big benefits to `guard` statements.
 
 **What is a Run loop?**
 >A runloop is an `abstraction` that provides a mechanism to handle system input sources `(sockets, ports, files, keyboard, mouse, timer, etc).` Each `NSThread` has its own `runloop`, which can be accessed via the `currentrunloop` method.
+
+**What is the category?**
+>`Categories` allow you to add functionality to already existing `classes` without extending them. It is a way to split a single `class` definition into multiple files. Their goal is to ease the burden of maintaining
+large code bases by modularizing a `class`. This prevents your source code from becoming monolithic 10000+ line files that are impossible to navigate and makes it easy to assign specific.
+
+**Extensions?**
+>`Extensions` are similar to `categories` in that they let you add methods to a `class` outside of the main interface file. But, in contrast to `categories`, an `extension’s` API must be implemented in the main implementation file—it cannot be implemented in a `category`. `private`, `fileprivate` property is not accessible in `extension`, only `internal` propery will be accessiable.
+
+`Extensions` in `Swift` can:
+>Add `computed instance properties` and `computed` type properties         
+>Define `instance` methods and `type methods`
+>Provide new initializers         
+>Define `subscripts`         
+>Define and use new nested types         
+>Make an existing type conform to a protocol
