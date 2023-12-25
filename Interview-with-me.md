@@ -286,16 +286,16 @@ throw "DividingErr.InvalidNumber"
 >The Apple compilers are based on the compilers of the `GNU` (Operating system) Compiler Collection. LLVM GCC.
 
 **Reason to use Swift?**
->1. Swift is easier to read.
-><br>2. Swift is easier to maintain.br>
->3. Swift is faster.
->br>4. Swift is unified with memory management.br>
->5. Swift requires less code.
->br>6. Fewer name collisions with open source projects.br>
->7. Swift supports dynamic libraries. (Dynamic libraries are not statically linked into client apps; they don’t become part of the executable file. Instead, dynamic libraries can be loaded (and linked) into an app either when the app is launched or as it runs.)
->br>8. Swift playground encourages interactive coding.br>
->9. Swift is a future you can influence.
->br>10. Swift is a more approachable, full featured language.br>
+> 1. Swift is easier to read.
+> 2. Swift is easier to maintain.
+> 3. Swift is faster.
+> 4. Swift is unified with memory management.
+> 5. Swift requires less code.
+> 6. Fewer name collisions with open source projects.
+> 7. Swift supports dynamic libraries. (Dynamic libraries are not statically linked into client apps; they don’t become part of the executable file. Instead, dynamic libraries can be loaded (and linked) into an app either when the app is launched or as it runs.)
+> 8. Swift playground encourages interactive coding.
+> 9. Swift is a future you can influence.
+> 10. Swift is a more approachable, full featured language.
 
 **Characteristics of `Switch` in Swift are?**
 > It supports any kind of data, and not only synchronise but also checks for equality when a case is matched in the `switch`, the program exists from the `switch case` and `does not continue` checking next case. So you don’t need to explicitly break out the `switch` at the end of the case. `Switch` statement must be exhaustive, which means that you have to cover all possible values for your variable. There is no `fall through` in `switch` statements and therefore `break` is not required.
