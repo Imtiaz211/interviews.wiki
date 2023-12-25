@@ -10,6 +10,7 @@
 > <br>[Interview with me two](https://github.com/ShahzadaHussain/interviews/wiki/Interview-with-me-two)<br>
 > [GCD](https://github.com/ShahzadaHussain/interviews/wiki/GCD-(Grand-Central-Dispatch))
 > <br>[Enum and Struct](https://github.com/ShahzadaHussain/interviews/wiki/Enumeration)<br>
+> [Properties in Swift](https://github.com/ShahzadaHussain/interviews/wiki/Properties-in-Swift)
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
