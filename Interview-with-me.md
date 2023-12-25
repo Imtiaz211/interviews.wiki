@@ -17,6 +17,9 @@ printTest2(print("Imtiaz Ahmad"))
 **@escaping?**
 >When passing a closure as a function argument, the closure is being preserved to be executed later and the function's body gets executed, returning the compiler back as the execution ends, the scope of the passed closure exists and has existence in memory, till the closure gets executed.
 
+**What is trailing Closure?**
+> If the last parameter to a function is a closure, Swift lets you use special syntax called trailing closure syntax.
+
 **Difference between closure & Blocks?**
 >The main difference is that a block simply groups instructions together (for example the body of a while statement), while a closure is a variable that contains some code that can be executed. If you have a closure usually you can pass it as a parameter to functions
 
@@ -523,3 +526,19 @@ throw "DividingErr.InvalidNumber"
 > <br>}<br>
 > A `de-initializer` is called immediately before a class instance is deallocated. You write de-initializers with the deinit keyword, similar to how initializers are written with the init keyword. `De-initializers` are only available on class types.
 
+**Why do we use availability attributes?**
+> Apple wants to support one system version back, meaning that we should support iOS 9 or iOS 8. Availability lets us support previous version ios.
+
+**What is a pointer?**
+> A Pointer is a direct reference to a memory address.
+
+**If I have deleted the app, is the keychain store password or not?**
+> In iOS 10.3 beta, keychain info for an app is removed when the app is uninstalled, but this behaviour seems to have been removed in the final 10.3 version. At Apple Documentation It is suggested that this is about to change and we should NOT rely on keychain access data being intact after an app uninstallation.
+
+**What kind of JSONSerialization has ReadingOption?**
+> MutableContainers Specifies that arrays and dictionaries are created as variable objects, not constants.
+> MutableLeaves specifies that leaf strings in the JSON object graph are created as an instance of variable string.
+> AllowFragments specifies that the parser should allow top-level objects that are not an instance of Array Dictionary.
+
+**What is Alamo fire doing?**
+> Alamo fire provides chainable request/response methods, JSON parameter, response serialization, authentication, and many other features.
