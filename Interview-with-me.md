@@ -443,7 +443,7 @@ throw "DividingErr.InvalidNumber"
 > Heap is just an area where memory is allocated or deallocated without any order.
 
 **What is the question Mark?**
-> The question mark? Is used during the declaration of a property, as it tells the compiler that this property is `optional`. The property may `hold a value` or not. In later cases it’s possible to avoid runtime errors when accessing that property by using.
+> The `?` Is used during the declaration of a property, as it tells the compiler that this property is `optional`. The property may `hold a value` or not. In later cases it’s possible to avoid runtime errors when accessing that property by using.
 
 **What is the use of double quotation marks??**
 > To provide a default value for a variable. This is called the `nil coalescing` operator and it works to provide fallback value.
@@ -460,6 +460,32 @@ throw "DividingErr.InvalidNumber"
 
 **What is Cocoa and cocoa Touch?**
 > `Cocoa` is an Application Development Environment for Mac OS X Operating System and iOS. It includes Compilations of a Runtime system, object oriented software libraries and an integrated development environment.
-> `Cocoa Touch` is for apple touch devices that provide all development environments.
+> <br>`Cocoa Touch` is for apple touch devices that provide all development environments.<br>
 
 
+**What is let?**
+> `Let` is a keyword to declare or initialize a constant variable.
+
+**What is var?**
+> `Var` is a keyword to declare or initialize a variable.
+
+**What is KVC and KVO?**
+> `KVC Stands` for `Key-Value Coding`. It’s a mechanism by which an object’s properties can be accessed using strings at runtime rather than having to statically know the property names at development time.
+
+> `KVO` Stands for `Key-Value Observing` and allows a controller or `class` to observe changes to a property value. In `KVO`, an object can ask to be notified of any changes to a specific property, whenever that property changes value, the observer is automatically notified.
+
+**What is UIStackView?**
+> `UIStackView` provides a way to layout a series of views horizontally or vertically. We can define how the contained views adjust themselves to the available space.
+
+**Xcode new changes**
+> 1. Refactoring in Swift
+> 2. Smarter Fix its
+> 3. Simulators
+> 4. Wireless Debugging
+> 5. Source Control PonyDebugger is a remote debugging toolset. It is a client library and gateway server combination that uses Chrome developer Tools on your browser to debug your application's network traffic and managed object contexts.
+> 6. All New Editor
+> 7. Super fast Search
+> 8. Debugging
+> 9. Xcode Server Build
+> 10. New Playground template
+> 11. New build System
