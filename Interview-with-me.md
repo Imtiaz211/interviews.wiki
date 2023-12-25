@@ -4,6 +4,12 @@
 >2. Such closure parameters can be marked with an @autoclosure attribute.
 >3. No need to put braces around such @autoclosure-d parameters. Value, another function or an expression passed is wrapped with braces automatically.
 >4. Another function used as that marked closure parameter is not executed until it will be called explicitly from the function body.
+><br>`func` printTest2(_ result: @autoclosure () -> Void) {<br>
+>       print(""Before"")  // 1
+><br>        result() // 2<br>
+>        print(""After"") // 3 Without {} this will work
+><br>    }<br>
+printTest2(print(""Imtiaz Ahmad""))"
 
 **@nonescapting?**
 >When passing a closure as a function argument, the closure gets executed with the function’s body and returns the compiler back. As the execution ends, the passed closure goes out of scope and has no more existence in memory.
@@ -109,10 +115,10 @@ large code bases by modularizing a `class`. This prevents your source code from 
 **Explain the throw?**
 >We are telling the `compiler` that it can `throw` errors by using the `throws` keyword. Before we can `throw` an error, we need to make a list of all possible errors you want to `throw`.
 ><br>`func` fucnName() `throws` -> String<br>
-func fucnName() throws -> String {
+`func` fucnName() `throws` -> String {
 ><br>guard value != 0 else {<br>
-throw ""DividingErr.InvalidNumber""
+throw "DividingErr.InvalidNumber"
 ><br>}<br>
-return ""20"" / value
-><br>}"<br>
+`return` "20" / value
+><br>}<br>
 
