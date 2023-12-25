@@ -58,7 +58,7 @@ and to perform actions that need to happen even if an error is thrown. execution
 **guard statement?**
 >used to transfer program control out of a scope if one or more conditions aren’t met. The other benefit is providing an early exit out of the <br>function using `break` or using `return`.<br>
 `guard` condition `else` {
-<br>                statements<br>
+<br>                statements...<br>
         `return`
 <br>}<br>
 There are three big benefits to `guard` statements.
@@ -67,3 +67,5 @@ There are three big benefits to `guard` statements.
 ><br>(3) Safely unwrap optionals.<br>
 >(4) variable use outside of the `guard` statement.
 
+**What is a Run loop?**
+>A runloop is an `abstraction` that provides a mechanism to handle system input sources `(sockets, ports, files, keyboard, mouse, timer, etc).` Each `NSThread` has its own `runloop`, which can be accessed via the `currentrunloop` method.
