@@ -312,3 +312,8 @@ throw "DividingErr.InvalidNumber"
 > 6. You want to support different screen sizes.
 > 7. Auto resizing mask (Springs & Struts), Auto layout (Constraints).
 
+**Types of notifications?**
+>There are two types of notifications: 
+> 1. Remote 
+> 2. Local.
+> `Remote notification` requires connection to a server. `Local notifications` don’t require server connection. Local notifications happen on devices.
