@@ -436,6 +436,30 @@ throw "DividingErr.InvalidNumber"
    - An object takes memory when a programmer creates one.
    - Objects can be declared several times depending on the requirement.
 
+**What is app extension**
+> `App Extensions` are an iOS feature that allows developers to extend the functionality and content of their app beyond the app itself, making it available to users in other apps or in the main operating system.
 
+**What is heap?**
+> Heap is just an area where memory is allocated or deallocated without any order.
+
+**What is the question Mark?**
+> The question mark? Is used during the declaration of a property, as it tells the compiler that this property is `optional`. The property may `hold a value` or not. In later cases it’s possible to avoid runtime errors when accessing that property by using.
+
+**What is the use of double quotation marks??**
+> To provide a default value for a variable. This is called the `nil coalescing` operator and it works to provide fallback value.
+
+**What is the use of! Mark?**
+> The `!` Is used to tell the compiler that I know definitely, this variable/constant contains a value and please use it. (I.e. please unwrap the optional).
+
+**What is Data Handling?**
+> Data handling is the process of ensuring that search data is stored, archived or disposed off in a safe and secure manner during and after the conclusion of a research project.
+
+**What is the difference between CollectionView and TableView?**
+> `TableView` displays a list of items, in a single column, a vertical fashion, and limited to vertical scrolling only.
+`CollectionView` also displays a list of items, however, they can have multiple columns and rows.
+
+**What is Cocoa and cocoa Touch?**
+> `Cocoa` is an Application Development Environment for Mac OS X Operating System and iOS. It includes Compilations of a Runtime system, object oriented software libraries and an integrated development environment.
+> `Cocoa Touch` is for apple touch devices that provide all development environments.
 
 
