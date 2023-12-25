@@ -505,3 +505,11 @@ throw "DividingErr.InvalidNumber"
 > `func` imtiaz1(value1:Int, value2:Int){} Internal Value is value1.
 > <br>`func` imtiaz1(externalValue value1: Int, externalValue value2: Int){} externalValue is external parameter. <br>
 
+**What is the super class for UIButton?**
+> UIButton->UIControl->UIView->UIResponder-> NSObject.
+
+**What is the difference between SVN and GIT?**
+> `SVN` (Subversion) relies on a centralized system for version management. It’s a central repository where working copies are generated and a network connection is required for access.
+
+> `GIT` relies on a distributed system for version management. You will have a local repository on which you can work, with a network connection only required to synchronize.
+
