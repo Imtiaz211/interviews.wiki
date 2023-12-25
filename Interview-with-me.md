@@ -90,3 +90,18 @@ large code bases by modularizing a `class`. This prevents your source code from 
 
 **UUID?**
 >**Universal Unique Identifier** is on a peer-app basis. Identifies an app on a device as long as the user doesn’t completely delete the app. then this identifier will persist between app launches and atleast let you identify the same user using a particular app on a device. Unfortunately, if the user completely deletes and then reinstall the app then the ID will change.
+
+**UDID?**
+>**Universal Device Identifier** a sequence of 40 hexadecimal characters that uniquely identify as iOS device. This value can be retrieved through iTunes, or found using  `UIDevice` - `uniqueidentifier`. Derived from hardware details like MAC address.
+
+**Is a delegate retained?**
+>No, the `delegate` is never retained! Ever!. The reason that objects weakly retain their `delegates` is to avoid `retain cycles`. Imagine the following scenario: object `A` creates `B` and `retains` it, then sets itself as `B` delegate. `A` is released by its owner, leaving a retain cycle containing `A` and `B`. This is actually a very common scenario.
+
+**What is the difference between `raw` and `associated` value in swift?**
+>`raw` values are compiling time-set values assigned to every case within an enumeration. `associate` value allows you to store values of other types alongside case value.
+
+**What is a reusable Identifier?**
+>`reusability` of an already allocated object.
+
+**What are three triggers for local Notification?**
+>`Location`, `Calendar` and `Time Interval`.
