@@ -22,7 +22,7 @@
 ><br>    typealias Failure = Never<br>
 
 > `func` receive<S>(subscriber: S) where S : Subscriber, TimerPublisher.Failure == S.Failure, TimerPublisher.Output == S.Input {
-> <br>       let subscription = TimerSubscription(subscriber: subscriber)<br>
->       subscriber.receive(subscription: subscription)
+> <br>   let subscription = TimerSubscription(subscriber: subscriber)<br>
+>        subscriber.receive(subscription: subscription)
 >  <br>}<br>
 > }
