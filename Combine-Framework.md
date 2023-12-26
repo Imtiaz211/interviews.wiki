@@ -71,3 +71,22 @@
 ><br>        print("The running total is: \(total)")<br>
 >    })
 ><br>    .store(in: &cancellables)<br>
+
+**How can you use the debounce operator in Combine?**
+>The `debounce operator` allows you to delay the emission of values by a certain amount of time.
+
+**How can you use the zip operator in Combine?**
+> The `zip operator` allows you to combine the values emitted by two or more publishers.
+
+**How can you use the throttle operator in Combine?**
+> The `throttle operator` allows you to limit the frequency of the values emitted by a publisher.
+
+**How can you chain multiple operators together in Combine?**
+> To chain multiple operators together in Combine, you can use the `. operator` to chain the operators together, like this: publisher.operator1().operator2().operator3(). This way, the output of the previous operator is passed as the input to the next operator.
+
+**What is the difference between sink and assign?**
+>`sink` is used to subscribe to a publisher and receive its emitted values, while `assign` is used to bind the value emitted by a publisher to a property on an object. `sink` also allows you to handle completion and error events while assign does not.
+
+**What is a Cancellable in Combine?**
+> A `Cancellable` is an object that represents an active subscription to a publisher. It allows you to `cancel` the subscription by calling its `cancel()` method.
+
