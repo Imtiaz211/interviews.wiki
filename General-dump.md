@@ -27,6 +27,20 @@
 > 8. Use caching.
 > 9. Minimize the number of `network requests`.
 
+>XCTApplicationLaunchMetric
+><br>import XCTest<br>
+
+>`final` class AppLaunchTimeTests: XCTestCase {
+
+> <br>    /// Measure warm launch over 5 iterations (after one throw-away launch)<br>
+>    func testLaunchPerformance() throws {
+> <br>        // This measures how long it takes to launch your application.<br>
+>        measure(metrics: [XCTApplicationLaunchMetric(waitUntilResponsive: true)]) {
+>    <br>        XCUIApplication().launch()<br>
+>        }
+><br>    }<br>
+>}
+
 **UI logic and business logic what is the difference, you ask?**
 > Business logic is the programming that manages communication between an end user interface and databases.
 
