@@ -16,3 +16,26 @@
 
 **Cubic time – O (n^3)**
 
+**Set a target launch duration or App Launch Time**
+> 1. Write a test to create consistent monitoring and prevent regressions.
+> 2. Removing 3rd party `dependency` could also be an option.
+> 3. Some frameworks can be replaced by system libraries which will result in better app launch performance.
+> 4. Stop converting unnecessary objects to `AnyHashable`.
+> 5. Changing `String(describing:)` to `ObjectIdentifier()`.
+> 6. Use `autorelease` pools.
+> 7. Use `weak` references to avoid memory leaks.
+> 8. Use caching.
+> 9. Minimize the number of `network requests`.
+
+**UI logic and business logic what is the difference, you ask?**
+> Business logic is the programming that manages communication between an end user interface and databases.
+
+**What is semaphore**
+> `Semaphores` give us the ability to control access to a shared resource by multiple threads. A `semaphore` consists of a threads queue and a counter value (type Int).
+
+> [!IMPORTANT]
+> `Socket.IO` is a JavaScript library for real-time web applications(Instant messengers, Push Notifications, Online Gaming).
+> <br> providing a bi-directional communication channel between a client and a server. <br>
+> The `socket communication` relies on the client-server logic, where a persistent connection between a server and a client always exists.
+
+
