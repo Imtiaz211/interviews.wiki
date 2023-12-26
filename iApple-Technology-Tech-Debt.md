@@ -14,6 +14,7 @@
 > <br>[URLSession](https://github.com/ShahzadaHussain/interviews/wiki/NSURLSession)<br>
 > [Map View (Apple framework)](https://github.com/ShahzadaHussain/interviews/wiki/Map-View-(Apple-framework))
 ><br>[Architecture iOS App](https://github.com/ShahzadaHussain/interviews/wiki/Architecture-iOS-App)<br>
+> [iOS Certificate](https://github.com/ShahzadaHussain/interviews/wiki/iOS-Certificate)
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
