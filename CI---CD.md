@@ -1,0 +1,2 @@
+**Xcode Cloud Brings CI/CD to iOS App Development**
+> At WWDC21, Apple announced [Xcode Cloud](https://developer.apple.com/documentation/Xcode/Xcode-Cloud), a `continuous integration` and `delivery` (CI/CD) system to help developers build, test, and distribute iOS apps. Still in beta, Xcode Cloud supports both releasing to `TestFlight` and on the App Store.
