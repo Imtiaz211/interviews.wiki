@@ -3,8 +3,6 @@
 [SwiftUI](https://github.com/ShahzadaHussain/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
 >[Binding](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-
-[NSURLSession](https://github.com/ShahzadaHussain/interviews/wiki/NSURLSession)
 <br>[Swift](https://github.com/ShahzadaHussain/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))<br>
 > [Inteview With Me](https://github.com/ShahzadaHussain/interviews/wiki/Interview-with-me)
 > <br>[Interview with me two](https://github.com/ShahzadaHussain/interviews/wiki/Interview-with-me-two)<br>
