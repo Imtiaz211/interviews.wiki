@@ -13,7 +13,7 @@
 > [Properties in Swift](https://github.com/ShahzadaHussain/interviews/wiki/Properties-in-Swift)
 > <br>[URLSession](https://github.com/ShahzadaHussain/interviews/wiki/NSURLSession)<br>
 > [Map View (Apple framework)](https://github.com/ShahzadaHussain/interviews/wiki/Map-View-(Apple-framework))
-><br><br>
+><br>[Architecture iOS App](https://github.com/ShahzadaHussain/interviews/wiki/Architecture-iOS-App)<br>
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
