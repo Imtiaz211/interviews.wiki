@@ -18,6 +18,7 @@
 > <br>[Core Data](https://github.com/ShahzadaHussain/interviews/wiki/Core-Data-iOS)<br>
 > [OOP's Concepts iOS](https://github.com/ShahzadaHussain/interviews/wiki/OOP'S-Concepts-iOS)
 > <br>[Version Repository](https://github.com/ShahzadaHussain/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
+> [Life cycle of app and controller](https://github.com/ShahzadaHussain/interviews/wiki/Life-cycle-of-iOS-App-and-Controller)
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
