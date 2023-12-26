@@ -1,0 +1,2 @@
+**What is Core Data?**
+> `Coredata` is an object graph manager which also has the ability to persist object graphs to the persistent store on a disk. An object graph is like a map of all the different model objects in an iOS application.
