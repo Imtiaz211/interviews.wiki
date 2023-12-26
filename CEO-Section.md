@@ -15,3 +15,10 @@
 > 1. `The initial` stage is obtaining a thorough understanding of where we need to be as an organization.
 > 2. `The second` stage is creating a difinitve action plan based on shore, medium and long term strategic financial objectives.
 > 3. `The third` state of my plan is assessing key senior managers and members of staff who are in a position to influence the change we need and more importantly to deliver it.
+
+**How do you approach change within our organization as the Chief Executive Officer?**
+> I have considerable experience of `creating`, `implementing` and `devlivering` changes, and on that basis, i would use a tried-and-tested approach for ensuring change is delivered. I believe it is important to create change that i genuinely actionable beneficial and believable.
+
+**Tell me about yourself**
+> I am extremely Well organized, immensely passionate about my work, a very strong communicator, a natural leader and
+motivator, and also someone who enjoys the challenge of changes and the responsibility i have to continually improve ad develop so i can maintain peak performance within my role.
