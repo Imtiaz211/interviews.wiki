@@ -22,6 +22,8 @@
 > <br>[Combine Framework](https://github.com/ShahzadaHussain/interviews/wiki/Combine-Framework)<br>
 >[RxSwift](https://github.com/ShahzadaHussain/interviews/wiki/RxSwift)
 > <br>[CI & CD](https://github.com/ShahzadaHussain/interviews/wiki/CI---CD)<br>
+> [HR Section](https://github.com/ShahzadaHussain/interviews/wiki/HR-Section)
+> <br><br>
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
