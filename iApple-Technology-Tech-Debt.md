@@ -12,6 +12,8 @@
 > <br>[Enum and Struct](https://github.com/ShahzadaHussain/interviews/wiki/Enumeration)<br>
 > [Properties in Swift](https://github.com/ShahzadaHussain/interviews/wiki/Properties-in-Swift)
 > <br>[URLSession](https://github.com/ShahzadaHussain/interviews/wiki/NSURLSession)<br>
+> [Map View (Apple framework)](https://github.com/ShahzadaHussain/interviews/wiki/Map-View-(Apple-framework))
+><br><br>
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
