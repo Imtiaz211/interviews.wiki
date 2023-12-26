@@ -22,3 +22,4 @@
 > 3. `Active` = The app is running on foreground and the UI is accessible.
 > 4. `Background` = Once the app moved to background it will be transited to the Background state.
 > 5. `Suspended` = This is the app state when your app is on background after the app has been transited from the background state by the OS. At this app state, your app remains on the memory. But not executing any code.
+
