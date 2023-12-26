@@ -24,7 +24,7 @@
 > <br>[CI & CD](https://github.com/ShahzadaHussain/interviews/wiki/CI---CD)<br>
 > [HR Section](https://github.com/ShahzadaHussain/interviews/wiki/HR-Section)
 > <br>[CEO Section](https://github.com/ShahzadaHussain/interviews/wiki/CEO-Section)<br>
->
+>[General Query](https://github.com/ShahzadaHussain/interviews/wiki/General-dump)
 
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
