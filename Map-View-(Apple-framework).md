@@ -1,0 +1,2 @@
+**What is CLLocation?**
+> A `CLLocation` object contains the geographical location and altitude of a device, along with values indicating the accuracy of those measurements and when they were collected. In iOS, a location object also contains course information—that is, the speed and heading in which the device was moving.
