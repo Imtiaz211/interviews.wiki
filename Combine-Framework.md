@@ -26,5 +26,5 @@
 >                                         TimerPublisher.Output == S.Ouput {
 > <br>   let subscription = TimerSubscription(subscriber: subscriber)<br>
 >        subscriber.receive(subscription: subscription)
->  <br>}<br>
+>  }
 > }
