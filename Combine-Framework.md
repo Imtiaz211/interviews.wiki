@@ -21,7 +21,7 @@
 >     typealias Output = Date
 ><br>    typealias Failure = Never<br>
 
-> func receive<S>(subscriber : S) where S : Subscriber, 
+> func receive<S>subscriber : S where S : Subscriber, 
 ><br>                                     TimerPublisher.Failure = S.Failure, <br>
 >                                         TimerPublisher.Output = S.Ouput {
 > <br>   let subscription = TimerSubscription(subscriber: subscriber)<br>
