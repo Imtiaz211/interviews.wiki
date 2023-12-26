@@ -12,3 +12,17 @@
 > It confirm `Subject protocol`, wraps a single value and publishes a new element whenever the value changes. 
 ><br>`let subject` = CurrentValueSubject<State, Error>(.pending)<br>
 
+**How does Combine differ from ReactiveCocoa or RxSwift?**
+> `Combine` is a native framework for iOS, whereas `ReactiveCocoa` and `RxSwift` are `third-party` libraries. `Combine` also has a simpler API and a more `Swift-like syntax`, making it easier for developers to learn and use.
+
+**How do you create a publisher in Combine?**
+> To create a `publisher` in Combine, you can use the `Publishers` factory class or create your own custom `publisher` by conforming to the `Publisher protocol`.
+> <br>`class` TimerPublisher: Publisher {<br>
+>     typealias Output = Date
+><br>    typealias Failure = Never<br>
+
+> `func` receive<S>(subscriber: S) where S : Subscriber, TimerPublisher.Failure == S.Failure, TimerPublisher.Output == S.Input {
+> <br>       let subscription = TimerSubscription(subscriber: subscriber)<br>
+>       subscriber.receive(subscription: subscription)
+>  <br>}<br>
+> }
