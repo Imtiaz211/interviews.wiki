@@ -57,3 +57,17 @@
 ><br>       print("The sum is: \(sum)")<br>
 >    })
  ><br>   .store(in: &cancellables)<br>
+
+
+**How can you use the scan operator in Combine?**
+> The `scan operator` is similar to reduce, but it emits the intermediate results as well as the final result.
+><br>let numbers = [1, 2, 3, 4, 5]<br>
+>`@State private` var cancellables = Set<AnyCancellable>()
+><br>let publisher = numbers.publisher<br>
+
+>publisher
+><br>    .scan(0, +)<br>
+>    .sink(receiveValue: { total in
+><br>        print("The running total is: \(total)")<br>
+>    })
+><br>    .store(in: &cancellables)<br>
