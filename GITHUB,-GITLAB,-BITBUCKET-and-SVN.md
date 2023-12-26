@@ -70,3 +70,32 @@
 **Transmit local branch commits to the remote repository branch**
 > `git push` [alias] [branch]
 
+**fetch and merge any commits from the tracking remote branch**
+> `git pull`
+
+**delete the file from project and stage the removal for commit**
+> `git rm [file]`
+
+**change an existing file path and stage the move**
+> git mv [existing-path] [new-path]
+
+**show all commit logs with indication of any paths that moved**
+> `git log --stat -M`
+
+**apply any commits of current branch ahead of specified one**
+> `git rebase [branch]`
+
+**clear staging area, rewrite working tree from specified commit**
+> `git reset --hard [commit]`
+
+**Save modified and staged changes**
+> `git stash`
+
+**list stack-order of stashed file changes**
+> `git stash list`
+
+**write working from top of stash stack**
+> `git stash pop`
+
+**discard the changes from top of stash stack**
+> `git stash drop`
