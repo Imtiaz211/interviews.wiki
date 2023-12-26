@@ -26,3 +26,34 @@
 >        subscriber.receive(subscription: subscription)
 > <br> }<br>
 > }
+
+**How do you create a subscriber in Combine?**
+>To create a `subscriber` in Combine, you can use the Subscribers factory class or create your own custom subscriber by conforming to the `Subscriber protocol`.
+
+**What are the two ways to cancel a subscription in Combine?**
+> The two ways to cancel a `subscription` in Combine are to call the `cancel()` method on the subscriber or to call the `subscription.cancel()` method on the returned Subscription object.
+
+**What is a subject in Combine?**
+> A `subject` in Combine is a special kind of publisher that can also receive values and pass them on to its subscribers.
+
+**How can you merge two publishers in Combine?**
+>To merge two publishers in Combine, you can use the `merge() operator`.
+
+**How can you filter the values emitted by a publisher in Combine?**
+> To filter the values emitted by a publisher in Combine, you can use the `filter() operator`.
+
+**How can you handle errors in Combine?**
+> To handle errors in `Combine`, you can use the `catch() operator`, which allows you to specify a closure that will be called when an error occurs. You can also use `tryCatch operator` to handle errors in a more elegant way.
+
+**How can you use the reduce operator in Combine?**
+> The `reduce operator` allows you to accumulate the values emitted by a publisher and return the final result.
+><br>let numbers = [1, 2, 3, 4, 5]<br>
+>`@State private` var cancellables = Set<AnyCancellable>()
+><br>`let publisher` = numbers.publisher<br>
+
+>publisher
+><br>    .reduce(0, +)<br>
+>    .sink(receiveValue: { sum in
+><br>       print("The sum is: \(sum)")<br>
+>    })
+ ><br>   .store(in: &cancellables)<br>
