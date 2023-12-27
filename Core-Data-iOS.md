@@ -68,3 +68,13 @@
 > 2. A `fault` will be converted into a realized object (“fired”) automatically by the Core Data framework in most cases when it is necessary to do so,
 > <br>For example:- when accessing a property of the object. If you need to fire a fault yourself, you can do so by invoking its `willAccessValueForKey`: method with a nil argument.<br>
 > — Yes we can, use –isFault
+
+**What is NSManagedObjectModel?**
+> it contains information about the models or entities of the object graph, what attributes they have, and how they relate to one another. It knows about the data model by loading one or more data model files during its initialization.
+
+**Delete Rule**
+> 1. `**No Action**` - If I add this delete rule on a `relationship` and then delete one of the `person` then it will not do anything with the task but the `person` got deleted. The task still points to the person that we deleted.
+> 2. `Nullify` - If I apply this delete rule and delete the `person` then associate tasks will point to the null `person`. For example, I deleted the thor and thor tasks will point to the null person. 
+> 3. `Cascade` - In this rule, if I delete the person then it will `delete all` the tasks associated with that person.
+> 4. `Deny` - Now we have `person` i.e. `IronMan` with 2 tasks. In this rule, if I try to `delete Iron Man` then it does not allow me to do. It gives the error `_The operation couldn’t be completed_`. (Cocoa error 1600.)" on saving the context. Now to delete the Iron Man person, we need to delete all his associated tasks and then we could able to delete the `Person`.
+
