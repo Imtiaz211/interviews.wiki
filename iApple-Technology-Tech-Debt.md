@@ -30,4 +30,4 @@
 
 [Swift Changes](https://github.com/ShahzadaHussain/interviews/wiki/Swift-New-changes)
 <br>[Theoritical Questions](https://github.com/ShahzadaHussain/interviews/wiki/Theoretical-Question-Swift)<br>
-[XCode Versions](https://github.com/ShahzadaHussain/interviews/wiki/XCode-14)
+[XCode Versions](https://github.com/ShahzadaHussain/interviews/wiki/XCode-Versions)
