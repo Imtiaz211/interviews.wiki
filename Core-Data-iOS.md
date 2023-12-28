@@ -78,4 +78,17 @@
 > 3. `Cascade` - In this rule, if I delete the person then it will `delete all` the tasks associated with that person.
 > 4. `Deny` - Now we have `person` i.e. `IronMan` with 2 tasks. In this rule, if I try to `delete Iron Man` then it does not allow me to do. It gives the error `_The operation couldn’t be completed_`. (Cocoa error 1600.)" on saving the context. Now to delete the Iron Man person, we need to delete all his associated tasks and then we could able to delete the `Person`.
 
+**What is an NSManagedObjectId?**
+>`NSManagedObject` `instances` are not intended to be passed between queues. Doing so can result in corruption of the data and termination of the application. When it is necessary to hand off a `managedobject` reference from one queue to another, 
+
+><br>Note: It must be done through `NSManagedObjectID` `instances`.You retrieve the `managedobjectID` of a `managedobject` by calling the objectID method on the `NSManagedObject` instance.<br>
+
+**What are the minimum necessary classes and the relationship between them?**
+> We need `NSManagedObject`, `NSManagedObjectContext` and `PersistenceStoreContainer`. These classes/objects are the `main building blocks` of the core data stack. Data operations like `insert`, `update` and `delete` are performed in `managedobjeccontext`. `Managedobjectcontext` can contain one or more `managedobjectmodel` instances. `PersistenceStoreCoordinator` communicates between `managedobjectcontext` and store.
+
+**What is Uniquing?**
+>`CoreData` ensures that — in a given `managedobjectcontext` — an entry in a `PersistentStore` is associated with only one `managedobject`. The technique is known as `Uniquing` without `uniquing`, you might end up with a context maintaining more than one object to represent a given record.
+
+**Core Data comes with its own vocabulary?**
+> An `entity` is a class definition in `CoreData`. The classic example is an `Employee` or a `Company`. In a `relational database`, an entity corresponds to a `table`. An attribute is a piece of information attached to a particular entity. For example, an `Employee` entity could have attributes for the employee’s name, position and salary. In a database, an attribute corresponds to a particular field in a table. A relationship is a link between multiple entities. In Core Data, relationships between two entities are called to-one relationships, while those between one and many entities are called to-many relationships. For example, a Manager can have a to-many relationship with a set of employees, whereas an individual Employee will have a to-one relationship with his manager.
 
