@@ -75,3 +75,6 @@ that's easy to understand and reuse
 > 3. armv7 -> iPhone 4, 4S
 > 4. armv7s -> iPhone 5, 5C
 > 5. arm64 -> iPhone 5s and later.
+
+>[!IMPORTANT]
+> The flash storage in an iOS device is faster than a traditional hard disk, but still around 200 times slower than RAM,
