@@ -123,5 +123,7 @@
 > 5. If you mark a `protocol instance method` requirement as `mutating`, you do `not need to write the mutating keyword` when writing an implementation of that method for a class. The `mutating keyword is only used by structures and enumerations`.
 > 6. If a `subclass overrides` a `designated initializer` from a `superclass`, and also implements a matching initializer requirement from a protocol, mark the initializer implementation with both the required and override modifiers:
 > 7. `Protocols` can have `failable initializers`. A `failable` initializer requirement can be satisfied by a `failable or nonfailable` initializer on a conforming type. A `nonfailable initializer requirement` can be satisfied by a `nonfailable initializer` or an implicitly unwrapped failable initializer.
+
+
 **Note**
 >You define type properties with the static keyword. For computed type properties for class types, you can use the class keyword instead to allow subclasses to override the superclass’s implementation.
