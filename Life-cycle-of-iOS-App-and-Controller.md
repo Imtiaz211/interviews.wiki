@@ -23,3 +23,28 @@
 > 4. `Background` = Once the app moved to background it will be transited to the Background state.
 > 5. `Suspended` = This is the app state when your app is on background after the app has been transited from the background state by the OS. At this app state, your app remains on the memory. But not executing any code.
 
+**SSDLC (Secure Software Development Life Cycle)**
+> 1.  Shift mindsets toward DevSecOps.
+> 2.  Keep security requirements current.
+> 3. Take advantage of threat modeling.
+> 4. Establish secure design requirements.
+> 5. Use open source components… securely.
+> 6. Implement code reviews.
+> 7. Perform penetration testing.
+> 8.  Manage potential vulnerabilities.
+> 9. Prepare a standard incident response.
+> 10. Setting up a security champions program.
+
+**Boost your swift code performance**
+> 1. Background, Thread
+> 2. Set optimization level in build setting - optimization for speed
+> 3. Use final and private for method acces.
+> 4. Avoid print in release build
+> 5. Inline your code, means small function, 
+> 6. withUnsafeBufferPointer for array itteration. 
+> 7. Use value type not Reference type
+> 8. limit protocol to classs only if you know.
+> 9. Contiguous Array
+
+**Debouncing**
+> not to call API Frequently while searching from textfield.
