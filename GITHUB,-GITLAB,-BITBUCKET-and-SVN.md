@@ -1,3 +1,9 @@
+**What is gitHub?**
+> `GitHub` is a web-based `git` or `version control repository` and `internet hosting` service. It offers all of the distributed version control and source code management functionality of git as well as adding its own features.
+
+**What is bitbucket?**
+> `Bitbucket` is a web-based hosting service for projects that use either the Mercurial or git revision control systems.
+
 **set a name that is identifiable for credit when review version history**
 > `git config --global user.name` “Imtiaz Ahmad"
 
