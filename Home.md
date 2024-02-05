@@ -30,7 +30,7 @@ Welcome to the interviews wiki!
 - [XCode Version](https://github.com/Imtiaz211/interviews/wiki/XCode-Versions)
 
 
-**Welcome to the Imtiaz Ahmad Apple Technology Tech Debt Knowledge sharing Wiki Pages.**
+**Welcome to the Imtiaz Ahmad iApple Technology Tech Debt Knowledge sharing Wiki Pages.**
 
 
 [SwiftUI](https://github.com/ShahzadaHussain/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
