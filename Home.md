@@ -27,5 +27,4 @@ Welcome to the interviews wiki!
 - [SwiftUI](https://github.com/Imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
 - [SwiftUI New changes](https://github.com/Imtiaz211/interviews/wiki/SwiftUI-New-Changes)
 - [Theoritical Question Swift](https://github.com/Imtiaz211/interviews/wiki/Theoretical-Question-Swift)
-- [URLSession](https://github.com/Imtiaz211/interviews/wiki/URLSession)
 - [XCode Version](https://github.com/Imtiaz211/interviews/wiki/XCode-Versions)
