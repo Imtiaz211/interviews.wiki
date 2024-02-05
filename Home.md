@@ -4,7 +4,6 @@
 [SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
 > [ SwiftUI All Changes](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)
 ><br>[Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)<br>
->[Binding](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 <br>[Swift](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))<br>
 > [Inteview With Me](https://github.com/imtiaz211/interviews/wiki/Interview-with-me)
