@@ -1,12 +1,13 @@
 **Welcome to the Imtiaz Ahmad iApple Technology Tech Debt Knowledge sharing Wiki Pages.**
 
+SwiftUI
+> [SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
+><br> [ SwiftUI All Changes](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)<br>
+> [Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)
 
-[SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
-> [ SwiftUI All Changes](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)
-><br>[Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)<br>
-
-<br>[Swift](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))<br>
-> [Inteview With Me](https://github.com/imtiaz211/interviews/wiki/Interview-with-me)
+Swift
+>[Swift](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))
+><br> [Inteview With Me](https://github.com/imtiaz211/interviews/wiki/Interview-with-me)
 > <br>[Interview with me two](https://github.com/imtiaz211/interviews/wiki/Interview-with-me-two)<br>
 > [GCD](https://github.com/imtiaz211/interviews/wiki/GCD-(Grand-Central-Dispatch))
 > <br>[Enum and Struct](https://github.com/imtiaz211/interviews/wiki/Enumeration)<br>
@@ -30,6 +31,9 @@
 [Swift Changes](https://github.com/imtiaz211/interviews/wiki/Swift-New-changes)
 <br>[Theoritical Questions](https://github.com/imtiaz211/interviews/wiki/Theoretical-Question-Swift)<br>
 [XCode Versions](https://github.com/imtiaz211/interviews/wiki/XCode-Versions)
+
+Python
+> [Python](https://github.com/Imtiaz211/interviews/wiki/Python-Learning-and-Interview)
 
 Welcome to the interviews wiki!
 <br>Wiki page contains 30 Modules for interview preparation of iOS, Swift, Objective-C, SwiftUI.<br>
