@@ -38,3 +38,10 @@
 - (2) Using string data type and string operations
 - (3) Defining list and list slicing
 - (4) Use of Tuple data type
+> Python programe flow control
+- (1) Conditional blocks using if, else and elif
+- (2) Simple for loops in python
+- (3) For loop using ranges, string, list and dictionaries
+- (4) Use of while loops in python
+- (5) Loop manipulation using pass, continue, break and else
+- (6) Programming using Python conditional and loops block
