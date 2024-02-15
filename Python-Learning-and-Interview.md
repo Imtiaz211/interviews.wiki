@@ -71,6 +71,14 @@
 
 - (3) For loop using ranges, string, list and dictionaries
 - (4) Use of while loops in python
+   - With the `while` loop we can execute a set of statements as long as a condition is `true`.
+   - remember to increment i, or else the loop will continue forever in `while` loop.
+   - The `while` loop requires relevant variables to be ready, in this example we need to define an indexing variable, i, which we set to 1.
+   - `break`, `continue` and `else` play same role in for loop, while loop.
+      - i = 1
+      - while i < 6:
+        - print(i)
+        - i += 1 
 - (5) Loop manipulation using pass, continue, break and else
 - (6) Programming using Python conditional and loops block
 > Python Func�ons , Modules And Packages
