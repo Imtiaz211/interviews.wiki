@@ -1,4 +1,6 @@
 **Learning for Interview Process**
+> the indented block starts after the `:` symbol.
+> 
 
 > Django Framework (Syllabus)
 - (1) Introduction to Django
@@ -42,7 +44,10 @@
 - (1) Conditional blocks using if, else and elif
    - By default, statements in the script are executed sequentially from the first to the last
      - Python uses the `if` keyword to implement decision control.
-     - 
+       - if [boolean expression]:
+     - `else` Condition
+       - the `else` condition can be optionally used to define an alternate block of statements to be executed `if` the boolean expression in the `if` condition evaluates to `False`.
+       - 
 - (2) Simple for loops in python
 - (3) For loop using ranges, string, list and dictionaries
 - (4) Use of while loops in python
