@@ -21,3 +21,8 @@ Django Framework (Syllabus)
 - 18. Bootstrap Grid System.
 - 19. Idea of CSS and Blocks.
 - 20. URL names as Links.
+- 21. How to add Authentication in Django Project with help of Registration Redux module.
+- 22 . Authentication Links in Navigation Bar.
+- 23 . Add Login Form in Bootstrap.
+- 24 . Query Set Basics.
+- 25 . How to render images and Videos on our site.
