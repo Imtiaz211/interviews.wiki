@@ -42,12 +42,21 @@
 - (4) Use of Tuple data type
 > Python programe flow control
 - (1) Conditional blocks using if, else and elif
-   - By default, statements in the script are executed sequentially from the first to the last
+   - By default, statements in the script are executed sequentially from the first to the last. Nested if, elif, else Conditions also applied.
      - Python uses the `if` keyword to implement decision control.
        - if [boolean expression]:
      - `else` Condition
        - the `else` condition can be optionally used to define an alternate block of statements to be executed `if` the boolean expression in the `if` condition evaluates to `False`.
-       - 
+     - `elif` Condition
+        - Use the `elif`condition is used to include multiple conditional expressions after the `if` condition or between the `if` and `else` conditions.
+        - The `elif` block is executed `if` the specified condition evaluates to `True`.
+          - price = 100
+          - if price > 100:
+            - print("price is greater than 100")
+          - elif price == 100:
+            - print("price is 100")
+          - elif price < 100:
+            - print("price is less than 100")
 - (2) Simple for loops in python
 - (3) For loop using ranges, string, list and dictionaries
 - (4) Use of while loops in python
