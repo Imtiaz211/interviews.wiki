@@ -58,6 +58,17 @@
           - elif price < 100:
             - print("price is less than 100")
 - (2) Simple for loops in python
+   - In Python, the for loop is used for iterating over sequence types such as [list], [tuple], [set], [range], etc. Unlike other programming language, it cannot be used to execute some code repeatedly.
+     - for x in sequence:
+       - statement1
+       - statement2
+       - ...
+       - statementN
+   - The execution of the `for` loop can be `stop` and `exit` using the `break` keyword on some condition.
+   - Use the `continue` keyword to skip the current execution and continue on the next iteration using the continue keyword on some condition.
+  - For Loop with Else Block
+    - The `else` block can follow the `for` loop, which will be executed when the for loop ends.
+
 - (3) For loop using ranges, string, list and dictionaries
 - (4) Use of while loops in python
 - (5) Loop manipulation using pass, continue, break and else
