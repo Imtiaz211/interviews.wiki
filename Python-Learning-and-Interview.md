@@ -26,3 +26,10 @@ Django Framework (Syllabus)
 - (23) Add Login Form in Bootstrap.
 - (24) Query Set Basics.
 - (25) How to render images and Videos on our site.
+
+> Multithreading in Python
+- (1) Multithreading with Python
+- (2) What is multithreading?
+- (3) Starting a New Thread
+- (4) The Threading Module
+- (5) Synchronizing Threads
