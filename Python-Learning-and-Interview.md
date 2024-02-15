@@ -1,6 +1,6 @@
 **Learning for Interview Process**
 
-Django Framework (Syllabus)
+> Django Framework (Syllabus)
 - (1) Introduction to Django
 - (2) Difference between an App and Project.
 - (3) What are Migrations and Why we do that.
