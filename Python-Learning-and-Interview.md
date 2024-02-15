@@ -33,3 +33,8 @@
 - (3) Starting a New Thread
 - (4) The Threading Module
 - (5) Synchronizing Threads
+> Python Data Types
+- (1) Declaring and using Numeric data types: int, float, complex
+- (2) Using string data type and string operations
+- (3) Defining list and list slicing
+- (4) Use of Tuple data type
