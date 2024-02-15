@@ -1,5 +1,6 @@
 **Learning for Interview Process**
-> the indented block starts after the `:` symbol.
+ - the indented block starts after the `:` symbol.
+ - Comment start with `#`,  multiline comment """ this is a comment """
 > 
 
 > Django Framework (Syllabus)
