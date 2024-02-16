@@ -3,6 +3,8 @@
 
 Certificate
 >[iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
+><br>Subscription and Payment<br>
+
 SwiftUI
 >[SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
 ><br>[ SwiftUI All Changes](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)<br>
@@ -16,7 +18,7 @@ Swift
 > [Properties in Swift](https://github.com/imtiaz211/interviews/wiki/Properties-in-Swift)
 > <br>[URLSession](https://github.com/imtiaz211/interviews/wiki/NSURLSession)<br>
 > [Map View (Apple framework)](https://github.com/imtiaz211/interviews/wiki/Map-View-(Apple-framework))
-><br>[Architecture iOS App](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)<br>
+>[Architecture iOS App](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)
 > <br>[Core Data](https://github.com/imtiaz211/interviews/wiki/Core-Data-iOS)<br>
 > [OOP's Concepts iOS](https://github.com/imtiaz211/interviews/wiki/OOP'S-Concepts-iOS)
 > <br>[Version Repository](https://github.com/imtiaz211/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
