@@ -1,10 +1,12 @@
 **Welcome to the Imtiaz Ahmad iApple Technology Tech Debt Knowledge sharing Wiki Pages.**
 
-SwiftUI
-> [SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
-><br> [ SwiftUI All Changes](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)<br>
-> [Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)
 
+Certificate
+>[iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
+SwiftUI
+>[SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
+><br>[ SwiftUI All Changes](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)<br>
+>[Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)
 Swift
 >[Swift](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))
 ><br> [Inteview With Me](https://github.com/imtiaz211/interviews/wiki/Interview-with-me)
@@ -15,7 +17,6 @@ Swift
 > <br>[URLSession](https://github.com/imtiaz211/interviews/wiki/NSURLSession)<br>
 > [Map View (Apple framework)](https://github.com/imtiaz211/interviews/wiki/Map-View-(Apple-framework))
 ><br>[Architecture iOS App](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)<br>
-> [iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
 > <br>[Core Data](https://github.com/imtiaz211/interviews/wiki/Core-Data-iOS)<br>
 > [OOP's Concepts iOS](https://github.com/imtiaz211/interviews/wiki/OOP'S-Concepts-iOS)
 > <br>[Version Repository](https://github.com/imtiaz211/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
