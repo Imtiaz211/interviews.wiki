@@ -53,10 +53,14 @@
 - (4) The Threading Module
 - (5) Synchronizing Threads
 > Python Data Types
-- (1) Declaring and using Numeric data types: int, float, complex
-- (2) Using string data type and string operations
-- (3) Defining list and list slicing
-- (4) Use of Tuple data type
+- (1) Numeric Types:-  `int`, `float`, `complex`
+- (2) Text Type:-  `Str` data type and string operations
+- (3) Making Type:- `dict`
+- (4) Set Type:- `set`, `forzenset`
+- (5) Sequence Type:- `Tuple`, `list`, `range`
+- (6) Boolean Type:- `bool`
+- (7) Binary Type:- `bytes`, `bytearray`, `memoryview`
+- (8) None Type:- `noneType`
 > Python programe flow control
 - (1) Conditional blocks using if, else and elif
    - By default, statements in the script are executed sequentially from the first to the last. Nested if, elif, else Conditions also applied.
