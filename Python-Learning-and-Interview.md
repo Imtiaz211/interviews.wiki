@@ -1,4 +1,13 @@
 **Learning for Interview Process**
+- List
+  - 
+   - mylist = ["apple", "banana", "cherry"]
+   - Lists are used to store multiple items in a single variable.
+   - List items are ordered, changeable, and allow duplicate values.
+   - List items are indexed, the first item has index [0], the second item has index [1] etc.
+   - use the `len()` function
+   - List items can be of any data type i.e Str, bool, int, set,tuple etc.
+   - It is also possible to use the `list()` constructor when creating a new list.
  - the indented block starts after the `:` symbol.
  - Comment start with `#`,  multiline comment """ this is a comment """
  - Variables are containers for storing data values.
