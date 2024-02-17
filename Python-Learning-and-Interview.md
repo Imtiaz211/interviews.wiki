@@ -27,6 +27,8 @@
    - use the `len()` function
    - List items can be of any data type i.e Str, bool, int, set,tuple etc.
    - It is also possible to use the `list()` constructor when creating a new list.
+   - Array Methods
+     - `append()`, `clear()`, `copy()`, `count()`, `extend()`, `index()`, `insert()`, `pop()`, `remove()`, `reverse()`, `sort()`.
  - the indented block starts after the `:` symbol.
  - Comment start with `#`,  multiline comment """ this is a comment """
  - Variables are containers for storing data values.
