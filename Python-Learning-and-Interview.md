@@ -147,6 +147,20 @@
 - (6) Programming using functions,modules & external packages
 > Python Object Oriented Programming – OOPS 
 - (1) Concept of class, object and instances
+   - Python is an object oriented programming language.
+   - Almost everything in Python is an object, with its properties and methods.
+   - A Class is like an object constructor, or a "blueprint" for creating objects.
+     - To create a class, use the keyword `class`
+       - class MyClass:
+         - def __init__(self, name, age):
+           - self.name = name
+           - self.age = age
+     - Objects can also contain methods. Methods in objects are functions that belong to the object.
+     - Object Methods
+     - Modify Object Properties
+     - Delete Object Properties
+     - Delete Objects
+     - 
 - (2) Constructor, class attributes and destructors
 - (3) Real time use of class in live projects
 - (4) Inheritance , overlapping and overloading operators
