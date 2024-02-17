@@ -160,9 +160,13 @@
      - Modify Object Properties
      - Delete Object Properties
      - Delete Objects
-     - 
 - (2) Constructor, class attributes and destructors
 - (3) Real time use of class in live projects
 - (4) Inheritance , overlapping and overloading operators
 - (5) Adding and retrieving dynamic attributes of classes
 - (6) Programming using Oops support
+  - Python Inheritance
+    - `Inheritance` allows us to define a class that inherits all the methods and properties from another class.
+    - `Parent` class is the class being `inherited` from, also called base class.
+    - `Child` class is the class that inherits from another class, also called derived class.
+    - 
