@@ -1,4 +1,23 @@
 **Learning for Interview Process**
+- Python Function
+  - 
+   - A function is a block of code which only runs when it is called.
+   - A `lambda` function is a small anonymous function. A `lambda` function can take any number of arguments, but can only have one expression. 
+   - The power of lambda is better shown when you use them as an anonymous function inside another function.
+     - lambda arguments : expression
+     - x = lambda a, b : a * b
+     - print(x(5, 6))
+   - You can pass data, known as parameters, into a function.
+   - A function can return data as a result with `return` statement
+   - `function` definitions cannot be empty, but if you for some reason have a function definition with no content, put in the `pass` statement to avoid getting an error.
+   - Function is defined using the `def` keyword
+     - `def` my_function(fname):
+       - print(fname + "Refresh")
+     - Arbitrary Arguments, *args
+       - def my_function(*kids):
+         - print("The youngest child is " + kids[2])
+       - my_function("Emil", "Tobias", "Linus")
+       
 - List
   - 
    - mylist = ["apple", "banana", "cherry"]
