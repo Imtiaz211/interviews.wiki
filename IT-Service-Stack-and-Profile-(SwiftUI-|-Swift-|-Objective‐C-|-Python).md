@@ -37,6 +37,7 @@ Swift
 
 Python
 > [Python](https://github.com/Imtiaz211/interviews/wiki/Python-Learning-and-Interview)
+><br>[Django](https://github.com/Imtiaz211/interviews/wiki/Django-Framework-Learning)<br>
 
 Welcome to the interviews wiki!
 <br>Wiki page contains 30 Modules for interview preparation of iOS, Swift, Objective-C, SwiftUI.<br>
