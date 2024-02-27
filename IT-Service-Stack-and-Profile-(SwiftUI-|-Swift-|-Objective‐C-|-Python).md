@@ -41,8 +41,7 @@ Python
 ><br>[Django](https://github.com/Imtiaz211/interviews/wiki/Django-Framework-Learning)<br>
 
 Flutter
-> Imtiaz ahmad
-
+> [Flutter](https://github.com/Imtiaz211/interviews/wiki/Flutter-Learnings)
 
 Welcome to the interviews wiki!
 <br>Wiki page contains 30 Modules for interview preparation of iOS, Swift, Objective-C, SwiftUI.<br>
