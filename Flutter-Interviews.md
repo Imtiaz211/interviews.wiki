@@ -10,3 +10,7 @@
   - Flutter requires to be used along with another OOP language, Dart which cannot compete with other OOP languages such as Java, C#
   - Due to Flutter’s limited complexity, mobile ad platforms do not support it
   - Flutter is still not used by a wide audience
+4. Why does it generally take a long time to develop a Flutter app?
+> Because Flutter generates a device-specific IPA or APK file, building a Flutter application takes substantially longer the first time. This method, which normally takes a long time, uses Xcode and Gradle to build a file.
+5. What are keys and how do you use them?
+> A set of `IDs` for Widgets, Elements and SemanticsNodes make up the key class. Keys are responsible for preserving the state of widgets when they are updated inside the widget tree. Keys may also be used to modify and rearrange collections of widgets of the same type and defined states. Otherwise, keys may be superfluous to the code, even if they aren't harmful in any manner. Keys are useful when you need to edit a widget tree with stateful widgets, but not when the tree is entirely made up of stateless widgets.
