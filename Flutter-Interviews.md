@@ -35,4 +35,22 @@ These broadcasts provide subscribers with information about upcoming events. Sub
   - Widgets
   - Design-specific widgets
   - Foundation Library
+12. When was the first version of Flutter released?
+> The first version of Flutter was released in May 2017, but it was first announced in 2015. In December 2018, Google released Flutter 1.0. In December 2019, Flutter 1.12 was released.
+13. Flutter is written in which language?
+> Flutter was written in the `Dart language`. While writing and debugging an application, Flutter runs in the Dart virtual machine, which features a just-in-time execution engine.
+14. Can you name some best editors for Flutter development?
+> Some popular IDEs (Integrated Development Environment) for Flutter include the following:
+  - Android Studio
+  - IntelliJ Idea
+  - Emac
+  - Visual Studio
+  - Codemagic
+15. Which operator is used to evaluate and return values between two expressions?
+> This “??” operator is used to evaluate and return values between two expressions. This operator first checks the expression 1 and, if it is non-null, returns its value; otherwise, it will evaluate and return the value of expression 2.
+16. Can you tell us how many kinds of widgets there are in Flutter?
+> There are two main types of widgets in Flutter. These include:
 
+  - `StatelessWidget`- It does not have any state information. It is static throughout its lifecycle. Examples are Row, Text, Column, and Container.
+
+  - `StatefulWidget`- It has state information. It contains two classes: the state object and the Widget. It is dynamic because it can change the inner data during the Widget's lifetime. Examples are Radio, Form, Checkbox, and TextField.
