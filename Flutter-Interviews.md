@@ -77,3 +77,23 @@ These broadcasts provide subscribers with information about upcoming events. Sub
 > The `Await` function is an `asynchronous` function. Its job is to wait until it gets the final value. Await is used with async functions and that run asynchronously, giving users the choice to wait for the asynchronous mode to finish before continuing.
 24. Can you tell us which function compiles and updates the app?
 > In `Flutter`, there are several functions and commands that can be used to compile and update the app. However, the most commonly used function for this purpose is `hot reload`. `Hot reload` is a development feature in Flutter that allows you to update your app's code in real-time, without restarting the entire app.
+25. Can you tell which function is accountable for starting the program?
+> `main ()` function is used to start a program. This function is highly critical as, without it, one cannot write any function.
+26. What is the purpose of animation controller class in Flutter?
+> The `Animation Controller` class in Flutter is used to control and manage animations. It provides a way to start, stop, or pause an animation, and allows you to define the duration, speed, and direction of an animation.
+
+  - The primary purpose of the `Animation Controller` class is to define an animation that can be used in your app's user interface. The class provides methods for defining and manipulating animations, such as setting the duration and the curve used to control the animation's progress.
+27. How can you test a single Widget?
+> Using the `Widget tests` technique, you can make sure that various portions of the user interface work as intended without the need for a physical device or simulator. This technique is the best way to isolate small parts of your app and find out whether your code is behaving as expected
+28. Can you use WidgetsApp for basic navigation?
+> Yes, a material app widget builds a navigator, which manages a stack of widgets identified by strings, also known as routes objects and gives you two ways for managing the stack.
+29. Which widget allows us to refresh the screen?
+> `RefreshIndicator Widget` enables us to refresh the screen. When the user pulls down on the widget, the onRefresh callback is triggered, which typically involves fetching new data from a server or updating the UI in some way.
+30. Can you state a few examples of stateless widget?
+> Some examples of a stateless widget include the following:
+  - Text - This displays a string of text with a single style.
+  - Container: This widget can contain other widgets and provide padding, margins, and other layout properties.
+  - Icon - This is used for the list of available material icons that can be used with this class.
+31. Explain the term “Tree shaking” in Flutter?
+> `Tree shaking` is a method of removing the unused module in the bundle during the development process. Tree shaking serves as a sort of optimization technique that optimizes the code by removing the dead code.
+  - While importing or exporting codes, there might be dead codes hanging around. Removing these dead codes reduces the code size which in turn improves the performance of the application.
