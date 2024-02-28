@@ -97,3 +97,22 @@ These broadcasts provide subscribers with information about upcoming events. Sub
 31. Explain the term “Tree shaking” in Flutter?
 > `Tree shaking` is a method of removing the unused module in the bundle during the development process. Tree shaking serves as a sort of optimization technique that optimizes the code by removing the dead code.
   - While importing or exporting codes, there might be dead codes hanging around. Removing these dead codes reduces the code size which in turn improves the performance of the application.
+32. What is used to import packages for your project?
+> `pubspec.yaml` file is used to import packages in the Dart code. It allows us to set the constraints for the application. This file contains project dependencies, general project settings, and project assets.
+33. What’s the use of Navigation.push in Flutter?
+> The role of Navigation.push in Flutter is to add a route to a bundle of other routes which are managed by the navigator.
+34. Why HTTP package is used in Flutter?
+> `HTTP package` is used in Flutter for making HTTP requests to web servers. It allows Flutter developers to send HTTP requests and receive HTTP responses from APIs or web servers. Flutter apps need to communicate with APIs or web servers to fetch data or send data to the server. The HTTP package provides a convenient and easy-to-use way to make HTTP requests in Flutter.
+35. Explain profile mode in Flutter?
+> The `profile mode` in Flutter is used to test the functionality of an app while launching it. It compiles and launches your app almost identically to release mode but with additional functionality to allow debugging performance problems.
+36. What's the role of BuildContext in Flutter?
+> In Flutter, the `BuildContext` is an object that provides access to the location of a widget in the widget tree hierarchy and to various services such as Theme, MediaQuery, and Navigator. The BuildContext is used by widgets to access the properties of their parent widget, such as its size, position, and theme. It is is also used to navigate between screens using the Navigator widget.
+37. Can you tell us which class is responsible for implementing the basic material design visual layout structure for an app in Flutter?
+> The `scaffold` class is a widget in Flutter that is used to implement the basic material design visual layout structure. The scaffold class makes it faster to create a general-purpose mobile application. Moreover, it contains almost everything we need to create a functional and responsive Flutter application.
+38. Can you tell us what will be the default return type, if you don’t specify the return type for a function?
+> This means, if you declare a function in Flutter without specifying a return type, Dart assumes that the function can return any type of value and assigns the dynamic type to the return value by default.
+39. What’s the name of a constructor for a class in Flutter?
+> The name of a constructor for a class is the same as that of the class itself. Constructor is a special strategy that is used to create objects with predetermined values for the properties. There are three types of constructors in Flutter: named constructor, standard constructor, and factory constructor.
+40. What’s the core of the Flutter layout mechanism?
+> The main core of the Flutter layout mechanism is the Widgets. The widgets are the building blocks of the user interface, and they are 
+arranged in a tree-like structure known as the widget tree. The image, text, icon, and even the layout of your application are all widgets.
