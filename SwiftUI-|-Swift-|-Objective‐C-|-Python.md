@@ -12,7 +12,7 @@ SwiftUI
 Swift
 >[Swift ** Code](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))
 ><br> [Inteview With Me ** Theory](https://github.com/imtiaz211/interviews/wiki/Interview-with-me)
-> <br>[Interview with me two](https://github.com/imtiaz211/interviews/wiki/Interview-with-me-two)<br>
+> <br>[Interview with me two ** Theory](https://github.com/imtiaz211/interviews/wiki/Interview-with-me-two)<br>
 > [GCD](https://github.com/imtiaz211/interviews/wiki/GCD-(Grand-Central-Dispatch))
 > <br>[Enum and Struct](https://github.com/imtiaz211/interviews/wiki/Enumeration)<br>
 > [Properties in Swift](https://github.com/imtiaz211/interviews/wiki/Properties-in-Swift)
