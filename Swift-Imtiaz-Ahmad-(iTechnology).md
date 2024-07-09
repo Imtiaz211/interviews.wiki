@@ -1,4 +1,29 @@
 Welcome to the WikisAll wiki!
+# Print Number in blocks with odd, even and continue
+```swift
+func printNumbers() {
+        
+        let globalQueue = DispatchQueue.global()
+        
+        globalQueue.sync {
+            for i in 1...100 where i % 2 == 0{
+                print("Even \(i)")
+            }
+        }
+        globalQueue.sync {
+            for i in 1...100 where i % 2 != 0{
+                print("Odd \(i)")
+            }
+        }
+        globalQueue.sync {
+            for i in 1...100 {
+                print("Sequence \(i)")
+            }
+        }
+    }
+
+printNumber()
+```
 # Generic Stack
 ```swift
 struct Stack<Value> {
