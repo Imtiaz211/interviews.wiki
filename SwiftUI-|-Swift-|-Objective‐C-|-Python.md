@@ -13,12 +13,12 @@ Swift
 >[Swift ** Code](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))
 ><br> [Inteview With Me ** Theory](https://github.com/imtiaz211/interviews/wiki/Interview-with-me)
 > <br>[Interview with me two ** Theory](https://github.com/imtiaz211/interviews/wiki/Interview-with-me-two)<br>
-> [GCD](https://github.com/imtiaz211/interviews/wiki/GCD-(Grand-Central-Dispatch))
-> <br>[Enum and Struct](https://github.com/imtiaz211/interviews/wiki/Enumeration)<br>
-> [Properties in Swift](https://github.com/imtiaz211/interviews/wiki/Properties-in-Swift)
-> <br>[URLSession](https://github.com/imtiaz211/interviews/wiki/NSURLSession)<br>
-> [Map View (Apple framework)](https://github.com/imtiaz211/interviews/wiki/Map-View-(Apple-framework))
->[Architecture iOS App](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)
+> [GCD ** Theory](https://github.com/imtiaz211/interviews/wiki/GCD-(Grand-Central-Dispatch))
+> <br>[Enum and Struct ** Theory](https://github.com/imtiaz211/interviews/wiki/Enumeration)<br>
+> [Properties in Swift ** Theory](https://github.com/imtiaz211/interviews/wiki/Properties-in-Swift)
+> <br>[URLSession ** Theory](https://github.com/imtiaz211/interviews/wiki/NSURLSession)<br>
+> [Map View (Apple framework) ** Theory](https://github.com/imtiaz211/interviews/wiki/Map-View-(Apple-framework))
+>[Architecture iOS App ** Theory](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)
 > <br>[Core Data](https://github.com/imtiaz211/interviews/wiki/Core-Data-iOS)<br>
 > [OOP's Concepts iOS](https://github.com/imtiaz211/interviews/wiki/OOP'S-Concepts-iOS)
 > <br>[Version Repository](https://github.com/imtiaz211/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
