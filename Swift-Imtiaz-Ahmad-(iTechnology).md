@@ -1,4 +1,52 @@
 Welcome to the WikisAll wiki!
+# Strong and weak refrence with Example
+
+```swift
+{
+     createObject()
+        assignProperty()
+    }
+    
+    func createObject() {
+        person = Person(name: "Imtiaz", macbook: nil) // strong reference
+        macbook = Macbook(name: "Catline", person: nil) // strong reference
+        person = nil // assign nil to make reference 0
+        macbook = nil // assign nil to make reference 0
+    }
+    func assignProperty() {
+        person?.macbook = macbook
+        macbook?.person = person
+        person = nil
+    }
+}
+
+
+class Person {
+    let name: String
+    var macbook: Macbook?
+    init(name: String, macbook: Macbook?) {
+        self.name = name
+        self.macbook = macbook
+    }
+    deinit {
+        print("\(name) is being deinitialization")
+    }
+    
+    
+}
+class Macbook {
+    let name: String
+  weak var person: Person?
+    init(name: String, person: Person?) {
+        self.name = name
+        self.person = person
+    }
+    deinit {
+        print("Macbook name \(name) is being deinitialized")
+    }
+}
+```
+
 # Print Number in blocks with odd, even and continue
 ```swift
 func printNumbers() {
