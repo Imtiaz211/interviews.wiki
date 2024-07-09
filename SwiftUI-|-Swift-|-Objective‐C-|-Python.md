@@ -3,7 +3,6 @@
 
 Certificate
 >[iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
-><br>Subscription and Payment<br>
 
 SwiftUI
 >[SwiftUI](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
