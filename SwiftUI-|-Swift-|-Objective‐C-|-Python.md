@@ -19,9 +19,9 @@ Swift
 > <br>[URLSession ** Theory](https://github.com/imtiaz211/interviews/wiki/NSURLSession)<br>
 > [Map View (Apple framework) ** Theory](https://github.com/imtiaz211/interviews/wiki/Map-View-(Apple-framework))
 > <br>[Architecture iOS App ** Theory](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)
-> <br>[Core Data](https://github.com/imtiaz211/interviews/wiki/Core-Data-iOS)<br>
-> [OOP's Concepts iOS](https://github.com/imtiaz211/interviews/wiki/OOP'S-Concepts-iOS)
-> <br>[Version Repository](https://github.com/imtiaz211/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
+> <br>[Core Data ** Theory](https://github.com/imtiaz211/interviews/wiki/Core-Data-iOS)<br>
+> [OOP's Concepts iOS ** Theory](https://github.com/imtiaz211/interviews/wiki/OOP'S-Concepts-iOS)
+> <br>[Version Repository ** Commands](https://github.com/imtiaz211/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
 > [Life cycle of app and controller](https://github.com/imtiaz211/interviews/wiki/Life-cycle-of-iOS-App-and-Controller)
 > <br>[Combine Framework](https://github.com/imtiaz211/interviews/wiki/Combine-Framework)<br>
 >[RxSwift](https://github.com/imtiaz211/interviews/wiki/RxSwift)
