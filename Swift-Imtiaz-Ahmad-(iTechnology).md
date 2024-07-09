@@ -1,4 +1,40 @@
 Welcome to the WikisAll wiki!
+# Generic Stack
+```swift
+struct Stack<Value> {
+  private var elements = [Value]()
+  mutating func push(_ value:Value){
+   elements.append(value)
+      print(elements)
+  }
+
+  mutating func pop()->Value?{
+   if elements.count == 0 {
+     return nil
+   }
+    return elements.remove(at: elements.count-1)
+  }
+
+  func peek()->Value?{
+   if elements.count == 0 {
+     return nil
+   }
+    return elements[elements.count-1]
+  }
+
+  func isEmpty()->Bool{
+    return elements.count == 0
+  }
+
+  func printElements(){
+    for element in elements {
+       print("\(element)")
+    }
+ }
+}
+
+```
+
 # Grid Search Vertically and Horizontally
 ```swift
   
