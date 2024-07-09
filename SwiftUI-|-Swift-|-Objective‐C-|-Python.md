@@ -18,7 +18,7 @@ Swift
 > [Properties in Swift ** Theory](https://github.com/imtiaz211/interviews/wiki/Properties-in-Swift)
 > <br>[URLSession ** Theory](https://github.com/imtiaz211/interviews/wiki/NSURLSession)<br>
 > [Map View (Apple framework) ** Theory](https://github.com/imtiaz211/interviews/wiki/Map-View-(Apple-framework))
->[Architecture iOS App ** Theory](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)
+> <br>[Architecture iOS App ** Theory](https://github.com/imtiaz211/interviews/wiki/Architecture-iOS-App)
 > <br>[Core Data](https://github.com/imtiaz211/interviews/wiki/Core-Data-iOS)<br>
 > [OOP's Concepts iOS](https://github.com/imtiaz211/interviews/wiki/OOP'S-Concepts-iOS)
 > <br>[Version Repository](https://github.com/imtiaz211/interviews/wiki/GITHUB,-GITLAB,-BITBUCKET-and-SVN)<br>
