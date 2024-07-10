@@ -26,6 +26,10 @@
 ><br> `R`: `Router` -> It has all navigation logic for describing which screens are to be shown when. It is normally written as a wireframe.
 This architecture is based on Single Responsibility Principle which leads to a clean architecture.<br>
 
+**VIP Architecture (one way directional)**
+`V` = `View`
+`I` = `Interactor`
+`P` = `Presentor`
 **Design Pattern**
 > [!IMPORTANT]
 > Design patterns are reusable solutions to common problems in software design. They're templates designed to help you write code
