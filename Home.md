@@ -1,6 +1,3 @@
-**Welcome to the Imtiaz Ahmad iApple Technology Tech Debt Knowledge sharing Pages.**
-
-
 Certificate
 >[iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
 
@@ -30,11 +27,8 @@ Swift
 > <br>[CEO Section](https://github.com/imtiaz211/interviews/wiki/CEO-Section)<br>
 >[General Query](https://github.com/imtiaz211/interviews/wiki/General-dump)
 ><br>[Enum & Struct](https://github.com/Imtiaz211/interviews/wiki/Enum-And-Struct)
-
-
-
-<br>[Theoritical Questions](https://github.com/imtiaz211/interviews/wiki/Theoretical-Question-Swift)<br>
-[XCode Versions](https://github.com/imtiaz211/interviews/wiki/XCode-Versions)
+><br>[Theoritical Questions](https://github.com/imtiaz211/interviews/wiki/Theoretical-Question-Swift)<br>
+>[XCode Versions](https://github.com/imtiaz211/interviews/wiki/XCode-Versions)
 
 Python
 > [Python](https://github.com/Imtiaz211/interviews/wiki/Python-Learning-and-Interview)
