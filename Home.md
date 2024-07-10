@@ -1,4 +1,4 @@
-**Welcome to the Imtiaz Ahmad iApple Technology Tech Debt Knowledge sharing Wiki Pages.**
+**Welcome to the Imtiaz Ahmad iApple Technology Tech Debt Knowledge sharing Pages.**
 
 
 Certificate
