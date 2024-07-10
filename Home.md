@@ -27,7 +27,7 @@ Swift
 > <br>[CEO Section](https://github.com/imtiaz211/interviews/wiki/CEO-Section)<br>
 >[General Query](https://github.com/imtiaz211/interviews/wiki/General-dump)
 ><br>[Enum & Struct](https://github.com/Imtiaz211/interviews/wiki/Enum-And-Struct)
-><br>[Theoritical Questions](https://github.com/imtiaz211/interviews/wiki/Theoretical-Question-Swift)<br>
+><br>[Tight and Loose Coupling](https://github.com/imtiaz211/interviews/wiki/Theoretical-Question-Swift)<br>
 >[XCode Versions](https://github.com/imtiaz211/interviews/wiki/XCode-Versions)
 
 Python
