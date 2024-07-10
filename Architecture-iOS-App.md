@@ -38,10 +38,181 @@ that's easy to understand and reuse
 
 **SOLID Principles of Object-Oriented Programming**
 > 1. `Single Responsibility Principle` = A class should do one thing and therefore it should have only a single reason to change.
+```swift
+class Handler { 
+    let apiHandler: APIHandler 
+    let parseHandler: ParseHandler 
+    let databaseHandler: DBHandler 
+    init(apiHandler: APIHandler, parseHandler: ParseHandler, dbHandler: DBHandler) { 
+        self.apiHandler = apiHandler 
+        self.parseHandler = parseHandler 
+        self.dbHandler = dbHandler 
+    } 
+    func handle() { 
+        let data = apiHandler.requestDataToAPI() 
+        let array = parseHandler.parse(data: data)
+        databaseHandler.saveToDatabase(array)
+    } 
+} 
+class NetworkHandler { 
+    func requestDataToAPI() -> Data { 
+        // Network request and wait the response 
+    } 
+}
+class ResponseHandler { 
+    func parseResponse(data: Data) -> [String] { 
+        // Parse the network response into array 
+    } 
+}
+class DatabaseHandler { 
+    func saveToDatabase(array: [String]) { 
+        // Save parsed response into database
+    } 
+}
+```
 > 2. `Open-Closed Principle` = Requires that classes should be open for extension and closed to modification.
+```swift
+protocol Printable {
+    func printDetails() -> String
+}
+class Car: Printable { 
+    let name: String 
+    let color: String
+    init(name: String, color: String) {
+        self.name = name
+        self.color = color
+    }
+    func printDetails() -> String {
+        return "I have \(self.color) color \(self.name)."
+    }
+}
+class Bike: Printable {
+    let name: String
+    let color: String
+    init(name: String, color: String) {
+        self.name = name
+        self.color = color
+    }
+    func printDetails() -> String {
+        return "I have \(self.name) bike of color \(self.color)."
+    }
+}
+class Logger {
+    func printData() {
+        let vehicles: [Printable] = [Car(name: "BMW", color: "Red"),
+                                  Car(name: "Audi", color: "Black"),
+                            Bike(name: "Honda CBR", color: "Black"),
+                              Bike(name: "Triumph", color: "White")]
+        vehicles.forEach { vehicle in
+            print(vehicle.printDetails())
+        }
+    }
+}
+```
 > 3. `Liskov Substitution Principle` = States that subclasses should be substitutable for their base classes.
+```swift
+class Operators {
+    func add(num1: Int, num2: Int) -> Int{
+        return num1 + num2
+    }
+    
+    func sub(num1: Int, num2: Int) -> Int{
+        return num1 - num2
+    }
+}
+
+class Calculator: Operators {
+    override func add(num1: Int, num2: Int) -> Int {
+        return num1 + num2
+    }
+    
+    override func sub(num1: Int, num2: Int) -> Int {
+        return num1 - num2
+    }
+    
+    func add(num1: Int, num2: Int, num3: Int) -> Int{
+        return num1 + num2 + num3
+    }
+}
+
+let add = Operators()
+print(add.add(num1: 5, num2: 5)) // cool works -> 10
+
+let calc = Calculator()
+print(calc.add(num1: 5, num2: 5)) // cool works -> 10
+
+// also added a new function
+
+print(calc.add(num1: 2, num2: 5, num3: 6))
+```
 > 4. `Interface Segregation Principle` = Segregation means keeping things separated, and the Interface Segregation Principle is about separating the interfaces.
+```swift
+protocol Flyable {
+    func fly()
+}
+
+protocol Swimmable {
+    func swim()
+}
+
+protocol Feedable {
+    func eat()
+}
+
+class Flamingo: Flyable, Swimmable, Feedable  {
+    func eat() {
+        print("I can eat")
+    }
+    
+    func fly() {
+        print("I can fly")
+    }
+    
+    func swim() {
+        print("I can swim")
+    }
+}
+
+class Dogs: Feedable {
+    func eat() {
+        print("I can eat")
+    }
+}
+```
 > 5. `Dependency Inversion Principle` = States that our classes should depend upon interfaces or abstract classes instead of concrete classes and functions.
+```swift
+// Abstraction: Animal
+protocol Animal {
+    func makeSound()
+}
+
+// Low-level class: Dog
+class Dog: Animal {
+    func makeSound() {
+        print("Woof!")
+    }
+}
+
+// Low-level class: Cat
+class Cat: Animal {
+    func makeSound() {
+        print("Meow!")
+    }
+}
+
+// High-level class: AnimalSoundMaker
+class AnimalSoundMaker {
+    let animal: Animal
+    
+    init(animal: Animal) {
+        self.animal = animal
+    }
+    
+    func performSound() {
+        animal.makeSound()
+    }
+}
+````
 
 **Principles of Software Engineering**
 > 1. KISS (Keep It Simple, Stupid) = states that codes should be as simple as possible without a complicated structure, otherwise debugging and maintenance might be more difficult
