@@ -17,6 +17,6 @@ Interfaces are a powerful tool to use for decoupling. Classes can communicate th
 # How to do App Thinning? Show me the real stuff!
 * There are three ways to do App Thinning. All are independent and have specific purpose.
 
-`Slicing
-`Bitcode
-`On-Demand Resources
+`Slicing`
+`Bitcode`
+`On-Demand Resources`
