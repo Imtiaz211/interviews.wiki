@@ -61,6 +61,7 @@
 > 2. Enums define constants.
 > 3. Enum cannot contain Struct.
 
+# ENUMERATION STUFF
 > Enums in Swift have a few more features like you can add an initializer method or custom methods to extend the functionality.  when creating an instance then you can provide an init method which defaults to one of the member values.
 
 > enum Type {
@@ -170,4 +171,14 @@ enum APIErrorCodes : Int {
     case movieDetailEC = 402
 }
 ## Here, the raw values for an enumeration called APIErrorCodes are defined to be of a type Int, and are set to some of the more common API error codes.
+
+enum StaticEnum {
+static let name = "Imtiaz"
+static let name1 = "Imtiaz 1"
+static let name2 = "Imtiaz 2"
+}
+```
+
+# STRUCT STUFF
+```swift
 ```
