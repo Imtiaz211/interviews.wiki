@@ -1,3 +1,8 @@
+# Core data and NSKeychain Understanding
+
+> Keychain is perfect to store secret values (API keys, password, …) with security.
+> All data stored in Keychain is encrypted.
+
 **What is Core Data?**
 > `Coredata` is an object graph manager which also has the ability to persist object graphs to the persistent store on a disk. An object graph is like a map of all the different model objects in an iOS application.
 
@@ -91,4 +96,3 @@
 
 **Core Data comes with its own vocabulary?**
 > An `entity` is a class definition in `CoreData`. The classic example is an `Employee` or a `Company`. In a `relational database`, an entity corresponds to a `table`. An attribute is a piece of information attached to a particular entity. For example, an `Employee` entity could have attributes for the employee’s name, position and salary. In a database, an attribute corresponds to a particular field in a table. A relationship is a link between multiple entities. In Core Data, relationships between two entities are called to-one relationships, while those between one and many entities are called to-many relationships. For example, a Manager can have a to-many relationship with a set of employees, whereas an individual Employee will have a to-one relationship with his manager.
-
