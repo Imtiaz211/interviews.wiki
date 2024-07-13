@@ -16,9 +16,12 @@
 **What are your weaknesses?**
 
 **Tell me about yourself**
+> Good evening Sir/Madam. I am glad to be here for the interview. I am Imtiaz Ahmad, an engineering graduate from Maharshi Dayanand University. I graduated in the year 2014, and since then I have been working as an iOS App engineer. I have worked in various organizations, with  troubleshooting, Deployment, Design,Agile Methodology, CI /CD and so on. I always had an interest in exploring new technology and during my graduation, I had a good hold over programming language "c" of the college. As of now, I am looking forward to expanding my portfolio and enhancing my technical skills as a software engineer (iPhone operating System).
+That’s a brief about me, and thanks for this opportunity.
+
 
 **Why should we hire you?**
-> I have 7.4 years of experience in iOS, and I feel that experience will make me a great fit for your team. For instance, the skills I learned in my previous role as a iOS, apply to working as a iOS developer within your organization.
+> I have 8 years of experience in iOS, and I feel that experience will make me a great fit for your team. For instance, the skills I learned in my previous role as a iOS, apply to working as a iOS developer within your organization.
 
 **Why did you leave your last job?**
 > I am looking for new opportunities and challenges that were not available in my current position, such as the ability to  learn and grow with your organization.
