@@ -15,6 +15,8 @@ app(and starts the flow of the application). Somehow it’s a fancy way of sayin
 struct SampleApp: App This line indicates that this structs conforms to the App protocol and launches the app views.
 
 var body: some Scene This “var body” is required so that the struct can conform to the App protocol. The body itself conforms to Scene protocol.
+what is a “Scene”?:- A scene acts as a container for a view hierarchy that you want to display to the user.
+WindowGroup:- This is a cross-platform struct that represents a scene of multiple windows. You can use it on macOS, iOS, etc.
 
 ```
 ```swift
@@ -22,7 +24,7 @@ struct ContentView: View {
     var myText: String
     
     init() {
-        // Perform setup or initialization here
+        // Perform setup or initialization every thing here
         myText = "Welcome to SwiftUI!"
     }
     
