@@ -2,9 +2,10 @@ Certificate
 >[iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
 
 SwiftUI
->[SwiftUI ** Code](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
-><br>[ SwiftUI All Changes ** Theory](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)<br>
->[SwifutUI ** Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)
+> - [SwiftUI ** Code](https://github.com/imtiaz211/interviews/wiki/SwiftUI-Imtiaz-Ahmad-(iTechnology))
+> - [ SwiftUI All Changes ** Theory](https://github.com/imtiaz211/interviews/wiki/SwiftUI-New-Changes)
+> - [SwifutUI ** Property Wrapper and Modifier](https://github.com/imtiaz211/interviews/wiki/Property-Wrapper-in-SwiftUI)
+> - [SwiftUI ** Demo App](https://github.com/Imtiaz211/interviews/wiki/SwiftUI-App-Demo)
 
 Swift
 >[Swift ** Code](https://github.com/imtiaz211/interviews/wiki/Swift-Imtiaz-Ahmad-(iTechnology))
