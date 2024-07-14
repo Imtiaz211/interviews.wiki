@@ -1,5 +1,23 @@
 # SwiftUI Demo
 ```swift
+@main
+struct SampleApp: App {
+  var body: some Scene {
+    WindowGroup {
+      ContentView()
+    }
+  }
+}
+
+@Main This property wrapper is declared to indicate that this struct is the entry execution point of the 
+app(and starts the flow of the application). Somehow it’s a fancy way of saying that our app execution starts from this struct.
+
+struct SampleApp: App This line indicates that this structs conforms to the App protocol and launches the app views.
+
+var body: some Scene This “var body” is required so that the struct can conform to the App protocol. The body itself conforms to Scene protocol.
+
+```
+```swift
 struct ContentView: View {
     var myText: String
     
