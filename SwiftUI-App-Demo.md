@@ -30,6 +30,15 @@ struct ContentView: View {
     
     var body: some View {
         Text(myText)
+        .onApper {
+             // Code execute when view appears
+           }
+        .onDisappear {
+          // code execute when view disappear
+      }
     }
+   deinit {
+     // Perform cleanup or deallocation if necessary
+   }
 }
 ```
