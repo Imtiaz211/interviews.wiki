@@ -1,3 +1,36 @@
+# Points Learned
+   - View
+   - Text
+   - StyleSheet
+   - useState
+   - InputText
+   - 
+
+> style = styleSheet.create ({}) this will create `internal style`
+
+> <Text style> this is called inline Stype. {{double object}}
+ 
+> Parent to child data pass, child to parent data pass is possible in React Native. Lifting up state. 
+  - We can't send state to another component .
+
+> Props = Properties, in react Native.
+  - Props are argument, parameter of the components to pass in between, 
+> State Data cann't be share to other components.
+
+> `useState` this is called hook in react native, where ever you find use..., that is called hook.
+
+# Types of component
+  - Functional
+  - Class based
+  
+> When you update a variable `component` not rerender.
+
+> you cannot use state out side of component.
+
+> When you update a `state` component rerender.
+
+> Comment in React native is {/**/}
+> js file replace with tsx in latest version that 0.74
 # Installation Process.
 1. first Install
     - Chocoloty
