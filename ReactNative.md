@@ -1,9 +1,21 @@
+> SectionList/Data it means `array of array` we can use section default feature in the component.
+
+> Dynamic Grid
+   - Flex can acquire all available spaces
+   - FlexDirection can set direction for Grid
+   -  FlexWarp can wrap text/grid in next line
+   - 
+> `FlatList` for list tableview to show list.
+   - Map Function, flat list we can add header, footer , manage very efficient, but map function cann't do it smooth.
+   - FlatList we can use lazy loadig, 
+> Button doesn't have style, secureText, ternery operator like <View>{display ? <Viw></View> : null}</View>
 # Points Learned
    - View
    - Text
    - StyleSheet
    - useState
    - InputText
+   - FlatList
    - 
 
 > style = styleSheet.create ({}) this will create `internal style`
