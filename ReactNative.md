@@ -1,3 +1,27 @@
+> Responsive UI with Flex
+   - 
+> Hooks
+  - all activity can be done with the help of hooks, that will work in functional components
+  - `useState` here `use` is Hooks, that is only works on functional components not on class components.
+  - Hooks available in 16.8 version
+  - Where can be used Hooks
+    - State, Life Cycle of Method, Content API, Ref and Memo, Much more, We can make custom Hooks also.
+  - useEffect :- This will called every stateUpdate, to restrict this useEffect hook,pass [] array.
+  - ComponentDidUpdate = [count]:- only for class components,  
+  - componentDidMount = [] 
+  - normal useEffect, not work on unmount.
+> Life Cycle methods
+   - life cycle phas
+     - Mounting
+     - Update
+     - Unmounting
+
+> Class inherite from component and it most use `render` to for component then it return.
+  - Const and let cann't be used in side class.
+  - `this` can be used in side the class
+  - function component can be used but class component is very useful and recommendeed.
+  - If you want state inside class, need constructor with super() function, this has also state variable.
+  - `setState` is default function in `class`.
 > SectionList/Data it means `array of array` we can use section default feature in the component.
 
 > Dynamic Grid
