@@ -1,3 +1,26 @@
+# Skip Xcode plugin
+> As you build your `Swift` and `SwiftUI` app in Xcode, the Skip Xcode plugin continuously transpiles it into the equivalent Kotlin and Jetpack Compose for Android. Develop dual-platform libraries or entire apps, with native performance and native user interfaces on both platforms.
+
+> Create project by running below cmd in terminal<br>
+
+> Skip init --appid=bundle.id project-name AppName<br>
+
+> simply install Skip, check Skip, and create the project to run on both Android and iOS.
+
+ - For development iOS and Android in Xcode.
+   - Genuinely Native
+   - Totally Transparent
+   - FeatherWeight
+   - Memory Efficient
+   - An Ideallic IDE
+   - Perfect Integration
+   - Foundationally Open
+   - CI Friendly
+   - Ejectable.
+     - brew install skiptools/skip/skip "Install Skip"
+     - skip checkup "Verify Installation"
+     - skip checkup --verbose "Troubleshooting"
+     - 
 **Big O Notation**
 > `Big O` Notation is a way to represent how long an algorithm will take to execute.
 **Constant time – O (1)**
