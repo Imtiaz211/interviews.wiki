@@ -1,4 +1,8 @@
 # Skip Xcode plugin
+>
+
+> Skip is very new and currently only supports iOS 16 and above
+
 > As you build your `Swift` and `SwiftUI` app in Xcode, the Skip Xcode plugin continuously transpiles it into the equivalent Kotlin and Jetpack Compose for Android. Develop dual-platform libraries or entire apps, with native performance and native user interfaces on both platforms.
 
 > Create project by running below cmd in terminal<br>
