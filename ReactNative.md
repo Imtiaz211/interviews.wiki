@@ -1,3 +1,11 @@
+> 
+> Pressable like Button:- 
+  - Four types, onPress, onPressIn, onPressOut,OnLongPress
+> Modal is like a alertViewController, it cover full screen, we need to costomise and do operations.
+  - visibility:- true or false
+  - animationType :- fade, none and slid
+  - transparent:-  true or false
+    - above are property of Modal
 > React Native Button doesn't have more style.
   - TouchableHighlight and TouchableOpacity can be used like Button
   - Radio Button :- TouchableOpacity  
@@ -43,7 +51,13 @@
    - useState
    - InputText
    - FlatList
-   - 
+   - Modal
+   - Map
+   - TouchableHighlight
+   - TouchableOpaque
+   - Radio Button
+   - Status Bar
+   - Platform OS Check 
 
 > style = styleSheet.create ({}) this will create `internal style`
 
