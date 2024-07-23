@@ -1,4 +1,19 @@
-> 
+> passing data between screens
+  - We can pass data in different ways between screen, kindly see code in Repository.
+  - While working on Tab navigation, usually we get error, so kindly run this command:- npm start --clean-cache
+  - When ever you add any package from NPM always generate new build.
+  - 
+> Object only accessiable with (:) like <option:{{title:"title"}}/>
+  - Single screen navigation bar can be controller with <Stack.Screen options> but if you want to controll all screen then you need to change in <Stack.Navigator screenOption/>
+  - On Navigation Bar anything you can place like `button`, `text`, `textinpu` and much more.
+  - even we can put our custom components.
+  - 
+
+> Navigation first need to install NPM below all need to install.
+ - npm install @react-navigation/native
+ - npm install react-native-screens react-native-safe-area-context
+ - npm install @react-navigation/native-stack
+ 
 > Pressable like Button:- 
   - Four types, onPress, onPressIn, onPressOut,OnLongPress
 > Modal is like a alertViewController, it cover full screen, we need to costomise and do operations.
@@ -58,6 +73,10 @@
    - Radio Button
    - Status Bar
    - Platform OS Check 
+   - Webview
+   - Navigation Stack, data passing
+   - Tabbar 
+   - Static and Dynamic model 
 
 > style = styleSheet.create ({}) this will create `internal style`
 
