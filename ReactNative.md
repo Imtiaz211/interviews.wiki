@@ -1,7 +1,22 @@
-> passing data between screens
+
+
+
+> `JSON server` server install, npm install -g json-server
+   - Start JSON Server :- json-server --watch db.json
+   - JSON server can be tested on Postman
+   - Learn API creation with GET, POST,DELETE, PUT with the help of JSON-server, and saved in pOSTman collection.
+   - Check JSON server with IP Address.
+   - 
+> `fetch` is default method in react native to call API, this is async process
+   - Flatlist have inbuilt scroll feature, so no need to add scrollview.
+> Passing data between screens
   - We can pass data in different ways between screen, kindly see code in Repository.
   - While working on Tab navigation, usually we get error, so kindly run this command:- npm start --clean-cache
   - When ever you add any package from NPM always generate new build.
+  - Tab Navigation packgage install NPM
+  - npm install @react-navigation/material-top-tabs react-native-tab-view
+  - npm install react-native-pager-view
+  -  Tabbar Bottom and Tabbar Top are very efficent and dynamic, that we need only to install package NPM from `reactOrganization`
   - 
 > Object only accessiable with (:) like <option:{{title:"title"}}/>
   - Single screen navigation bar can be controller with <Stack.Screen options> but if you want to controll all screen then you need to change in <Stack.Navigator screenOption/>
@@ -77,7 +92,8 @@
    - Navigation Stack, data passing
    - Tabbar 
    - Static and Dynamic model 
-
+   - useEffect for API call, and cleanup task, stateupdate etc can be performed.
+   - 
 > style = styleSheet.create ({}) this will create `internal style`
 
 > <Text style> this is called inline Stype. {{double object}}
