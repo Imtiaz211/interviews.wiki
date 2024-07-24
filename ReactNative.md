@@ -1,5 +1,9 @@
+> Learned get, delete in JSON Server
 
-
+# Questions
+  - How to specity type of variable/constant in React Native?
+  - Convert data in different form like string to Int, int to bool
+  - 
 
 > `JSON server` server install, npm install -g json-server
    - Start JSON Server :- json-server --watch db.json
