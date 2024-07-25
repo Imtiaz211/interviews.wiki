@@ -1,6 +1,13 @@
+> async storage:- it is lika a local storage, 
+   - it can remove by removing app, through button action, setting remove cache, or delete appp. 
+   - it can be assess in side app.
+   - Install :- npm install @react-native-async-storage/async-storage
+   - Pod not installed on my System
+   - 
+
 > Change APP icon
    - Download you image and replace with same name and size. as i learned for Android only.
-   - 
+   - iOS app same as Android need to replace the app ios in xcasset folder.
 > What is ref:- ref is component property, it is also called DOM, it is also called hook, with the help of `ref` can be done more and more but first approach is `state`
 > Serch box in Rn
 > Learned get, delete in JSON Server
