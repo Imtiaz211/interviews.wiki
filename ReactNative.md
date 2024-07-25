@@ -1,4 +1,8 @@
-
+> Change APP icon
+   - Download you image and replace with same name and size. as i learned for Android only.
+   - 
+> What is ref:- ref is component property, it is also called DOM, it is also called hook, with the help of `ref` can be done more and more but first approach is `state`
+> Serch box in Rn
 > Learned get, delete in JSON Server
 
 # Questions
