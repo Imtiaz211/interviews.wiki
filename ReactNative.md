@@ -1,3 +1,14 @@
+> We can use Image in React Native 
+  - source, url and do much more for images.
+> Redux & Saga flow  
+   - passing data between components is very difficut, we can pass by props, that is another things.
+   - Redux is a state management library that is widely used in React applications
+   - Promise in javascript and swift as well
+   - npm i redux, npm i react-redux, npm i @reduxjs/toolki these three need to install for redux.
+   - 
+> Element Inspector
+  - (ctrl + m) for inspector, in windows system on emulator
+  - we can inspect all styles, view and all stuff.
 > async storage:- it is lika a local storage, 
    - it can remove by removing app, through button action, setting remove cache, or delete appp. 
    - it can be assess in side app.
