@@ -1,3 +1,5 @@
+> flatlist, selectionList, scrollview we can use to display large data on screen.
+
 > Saga and navigation 
   - Saga only can be used in redux, it won't be use only saga.
   - Install saga :-npm install redux-saga 
