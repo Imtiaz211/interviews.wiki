@@ -1,3 +1,15 @@
+> Saga and navigation 
+  - 
+> Action and Reducer need to be sync with the help of constant file.
+  - action function how to create, action is event,  Redux is very important.
+  - Dispatch through Redux for button action. useDispatch is hook.
+  - Provider is required for Redux
+  - Constant need to import in reducer
+  - combineReduce that can combine all reduce in rootReduce.
+  - Redux wraper, do more in index.js, register app, register provider, register store.
+  - ...state, this is `ecmas` spread operator, in react native
+  - useSelector form 'react-reduce' that will fetch all data from store.
+
 > We can use Image in React Native 
   - source, url and do much more for images.
 > Redux & Saga flow  
