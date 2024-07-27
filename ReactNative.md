@@ -1,5 +1,16 @@
 > Saga and navigation 
-  - 
+  - Saga only can be used in redux, it won't be use only saga.
+  - Install saga :-npm install redux-saga 
+  - redux use async data, it wont work without saga,
+  - saga resolve redux side effect.
+  - API call, promise handle should be in saga.
+  - Generator and iterator uses (*) infront of funtion
+     - API call in saga Function
+     - Get saga Data.
+     - send saga data  to reduce
+     - fetch data in component
+     - `yield` is somewhat similar to `await`
+     - 
 > Action and Reducer need to be sync with the help of constant file.
   - action function how to create, action is event,  Redux is very important.
   - Dispatch through Redux for button action. useDispatch is hook.
