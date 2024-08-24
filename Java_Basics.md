@@ -1,5 +1,11 @@
 # Learning Java for Automation Testing.
 
+> The java.awt.Point class represents a location in a two-dimensional coordinate space, specified in integer precision. It’s part of the Abstract Window Toolkit (AWT) library in Java.
+
+  - Class Variable.
+  - Reference to object
+  - casting and Converting object and primitive type
+  - 
 > Arthematics 
   -  Statement and Expression
   -  variable and data type
