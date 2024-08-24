@@ -44,3 +44,6 @@ React Native
 
 Microsoft 
 > [AZ-204](https://github.com/Imtiaz211/interviews/wiki/AZ%E2%80%90204)
+
+Java 
+> [Java Basics](https://github.com/Imtiaz211/interviews/wiki/Java_Basics)
