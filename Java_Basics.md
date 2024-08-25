@@ -1,5 +1,8 @@
 # Learning Java for Automation Testing.
 
+> An applet is a special kind of Java program that a browser enabled with Java technology can download from the internet and run.
+  - 
+
 > The this keyword.
   - this.x
   - Constructor Methods.
