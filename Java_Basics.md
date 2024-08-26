@@ -1,5 +1,15 @@
 # Learning Java for Automation Testing.
 
+  - geckodriver
+  - seleneium for java and Meaven project
+  - update chrome versio 128
+  - Selenium Remote control
+  - Selenium Grid
+  - Selenium IDE
+  - Selenium WebDriver
+  - Testing download for eclipse
+  - TestNG.org
+  - 
   - Learning Selenium for Java Teting.
     - selenium 4.0 version we are going to learn.
     - Crome driver for testing.
