@@ -1,5 +1,11 @@
 # Learning Java for Automation Testing.
 
+> Maven is used for Selenium testing like central repository.
+  -  Maven is already present in eclipse IDE to create project.
+  - it is dependancy tools.
+  - WebDriverManger dependancy added to don't use local path of chrome,safari, firefox and edge in selenium test.
+  - 
+> 
   - geckodriver
   - seleneium for java and Meaven project
   - update chrome versio 128
