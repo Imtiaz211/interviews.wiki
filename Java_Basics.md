@@ -1,5 +1,20 @@
 # Learning Java for Automation Testing.
 
+  - Learning Selenium for Java Teting.
+    - selenium 4.0 version we are going to learn.
+    - Crome driver for testing.
+    - Need in eclipese for selenium.
+      - Need to import org.openqa.selenium.pageloadStrategy;
+      - Maven project and Java project
+      - Regular java project for selenium.
+      - java build path -> add external JARs
+      - MVN Repository 
+      - Add repository with dependaccy from MVN Repository by searching name in search bar with latest version.
+      - https://mvnrepository.com/
+      - https://selenium.dev/
+      - identify the defect from script
+      - java.util.concurrent.timeunit 
+
 > An applet is a special kind of Java program that a browser enabled with Java technology can download from the internet and run.
   - 
 
