@@ -1,5 +1,8 @@
 # Learning Java for Automation Testing.
 
+> We can create global driver for selenium
+  - Webdriver can be global, in place of chrome and firefox driver.
+  - 
 > Selelinium
   - Broken link
   - List<WebElement> list = ?
@@ -20,6 +23,7 @@
   - tag name
   - xpath
   - css
+  - Relative Locator
   - 
 
 > Maven is used for Selenium testing like central repository.
