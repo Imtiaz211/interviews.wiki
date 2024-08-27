@@ -1,5 +1,27 @@
 # Learning Java for Automation Testing.
 
+> Selelinium
+  - Broken link
+  - List<WebElement> list = ?
+  - we can check empty, nil and more on testing.
+  - We can assingn url in variable (same like java programe)
+  - URL is null, empty, 
+  - broken link
+  - TestNG not required Main Methods.
+  - group test
+  - 
+
+> Selenium Topics Locators for 
+  - Basic Locators
+  - id 
+  - name
+  - class name
+  -  partial link Text
+  - tag name
+  - xpath
+  - css
+  - 
+
 > Maven is used for Selenium testing like central repository.
   -  Maven is already present in eclipse IDE to create project.
   - it is dependancy tools.
