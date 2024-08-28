@@ -1,7 +1,7 @@
 # Learning Java for Automation Testing.
 
 # Selenium Topics
-> 
+> [ToolsQA](https://www.toolsqa.com/selenium-webdriver/selenium-tutorial/)
 > We can create global driver for selenium
   - Webdriver can be global, in place of chrome and firefox driver.
   - preceding - sibling
