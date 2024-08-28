@@ -3,6 +3,9 @@
 > We can create global driver for selenium
   - Webdriver can be global, in place of chrome and firefox driver.
   - preceding - sibling
+  - extensions need to add chropath to inspect the chrome
+  - auto IT Script 
+  - cucumber and robotic(selenium python) framework.
   - 
 
 > Selelinium
