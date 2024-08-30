@@ -1,11 +1,51 @@
 # Learning Java for Automation Testing.
 
+# Katalon Studio 30.8.2024
+  - Installation.
+  - login with compay email id, not gmail.
+  - Learn UI action of Katalon tools menu. 
+
+# Missing Points of Selenium and Java.
+  - System.setProperty()
+  - DesiredCapabilities dc = DesiredCapabilities.chrome().
+  - WebDriverManager.chromeDriver.setup().
+  - WebElement we = WebElement();
+  - InterruptedException
+  - @Test
+  - @Test(priority = 1, groups = {"smoke", "Regression"})
+  -@TestBeforeClass, @TestBeforeMethod @AfterTest and more on this annotations.
+  - Thread.sleep()
+  - driver.manage().windown().maximize();
+  - @override
+  - InterruptexException
+  - driver.navigate().back();
+  - driver.manage().timeouts().implicitlyWait();
+  - ExpectedConditions.elementToBeSelected()
+  - List<WebElement>
+  - Iterator<WebElements>
+  - HttpURLConnection
+  - MalformedURLException() 
+  - ThreadDriver()
+  - WebDriverException, Exception, 
+  - RediffHomePage();
+  - sendKeys()
+  - @FindBy() WebElement web;
+  - File(), FileInputStream(), XSSFworkbook(), XSSFSheet().getRow().getCell().getStringCellValue(), 
+  - Alert alert = driver.switchTo().alert();
+  - Assert.assertEquals()
+  - PageFactory.initElements(drive, this), Actions, Logger, JavascriptExecutor, NavbarAfterLogin, Properties,
+  - prop.getProperty(), this is like usedefaults.
+  - ChromeOptions()
+  - 
+  - 
+
+
 # Adding Dependancy
   - WebDriverManager
   - Selenium-java
   - poi-ooxml-full
   - poi-scratchpad
-  - 
+
 # Selenium Topics
 > [ToolsQA](https://www.toolsqa.com/selenium-webdriver/selenium-tutorial/)
 
