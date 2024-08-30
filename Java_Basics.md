@@ -1,5 +1,11 @@
 # Learning Java for Automation Testing.
 
+# Adding Dependancy
+  - WebDriverManager
+  - Selenium-java
+  - poi-ooxml-full
+  - poi-scratchpad
+  - 
 # Selenium Topics
 > [ToolsQA](https://www.toolsqa.com/selenium-webdriver/selenium-tutorial/)
 
