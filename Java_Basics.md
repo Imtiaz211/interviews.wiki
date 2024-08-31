@@ -1,5 +1,9 @@
 # Learning Java for Automation Testing.
 
+# Katalon Studio 31.8.2024
+  - Test suite
+  - Test Suite Collection.
+   
 # Katalon Studio 30.8.2024
   - Installation.
   - login with compay email id, not gmail.
