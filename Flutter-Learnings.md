@@ -1,4 +1,8 @@
 **Learning Flutter**
+
+# Flutter and Dart Version
+  - Flutter 3.24
+  - Dart 3.5
 - Choose your development platform to get started
   - Windows
   - macOS
