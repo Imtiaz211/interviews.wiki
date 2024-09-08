@@ -1,5 +1,33 @@
 **Learning Flutter**
 
+> The flutter popular database package
+  - Firebase
+  - sqlite
+# What is mixin:-> Multiple inheritances are not supported in Dart. Hence, you would need mixins to use multiple inheritance in Flutter,
+
+# Flutter architecture
+  - Flutter framework layer
+  - Engine Layer
+  - Playform Layer
+# Constructor in Flutter
+  - Named Constructor
+  - Standard Constructor
+  - factory Constructor.
+    - Widgets listing
+      - ListView Widget
+      - Container Widget
+      - MediaQuery Widget
+      - SizedBox widget
+      - 
+    - Lifecycle of StatefullWidget.
+      - createState
+      - initState
+      - didChangeDependencies
+      - build
+      - didUpdateWidget
+      - setState
+      - deactivete
+      - dispose
 # Flutter and Dart Version
   - Flutter 3.24
   - Dart 3.5
