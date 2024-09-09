@@ -1,5 +1,19 @@
 **Learning Flutter**
 
+## State Management in Flutter
+   - Provider 
+   - Getx
+   - block
+     - These statemanagement can work on StatelessWidget without using statefullwidgets.
+> The provider package is a popular state management solution for Flutter applications. It offers a flexible and efficient way to manage and share state across your app's components.
+  - Provider
+  - ChangeNotifier
+  - ValueNotifier
+  - StreamProvider
+## API Call Methods in Dart
+   - HTTP
+   - Dio
+   - chopper
 > The flutter popular database package
   - Firebase
   - sqlite
@@ -49,7 +63,7 @@
 1. Lists
 2. Map
 3. Lambda Function
-4. mixins
+4. mixins =>  it offers similar functionality through extension and mixins in Dart.
 5. await and async
 
 ## Once you complete the basic dart concepts, feel free to explore Flutter.
