@@ -1,3 +1,6 @@
+# Thoughts
+  - [Thougts](https://github.com/Imtiaz211/interviews/wiki/Thoughts)
+
 Certificate
 >[iOS Certificate](https://github.com/imtiaz211/interviews/wiki/iOS-Certificate)
 
