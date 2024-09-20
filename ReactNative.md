@@ -1,3 +1,11 @@
+# 20.9.2024
+  - Introduction
+     - React Native
+     - why React Native
+     - React Native Alternative.
+
+
+
 > flatlist, selectionList, scrollview we can use to display large data on screen.
 
 > Saga and navigation 
