@@ -1,4 +1,13 @@
 **Learning Flutter**
+# 26.10.2024
+> Tag, Drag and enter text
+  - Widgert Tester Library
+    - enterText()
+    - tap()
+    - drag()
+  -  In the test environment, Flutter doesn't automatically rebuild widgets when the state changes.
+  - 
+
 
 ## State Management in Flutter
    - Provider 
