@@ -1,4 +1,15 @@
 **Learning Flutter**
+# 27.10.2024
+> Flutter approach set of state management.
+  - setState :- simple and inbuilt, great for small application or individual widgets.
+  - InheritedWidget:- allow data to be shared across widgets tree, good for medium complexity scanario.
+  - **Provider**:-Based on IntegratedWidget but more flexiable and powerful, popular and easy to integrate.
+  - **Riverpod**:-An improvement over Provider with better comopile-time safety, offers more granular control and less boilerplate code.
+  - **Bloc and Cubit**:- Stands for Business logic component, Separate Business logic from UI; Uses streams, High resuability and testability. 
+  - **Redux**:- Inspired by Redux from JavaScript, Centrilized state management, Predictable state management and time traveling(state history)
+  - **GetX**:- Simple syntax and less boilerplate, Offers state management, dependency injection and navigation.
+  - **Mobx**:- Reactive State Management, Easy to learn with clean predictable behaviour.
+  - **ScopedModel**:- Older approach, less popular now. based on IntegratedWidget for passing data down the widget tree.
 # 26.10.2024
 > Tag, Drag and enter text
   - Widgert Tester Library
