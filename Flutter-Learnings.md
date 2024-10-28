@@ -1,4 +1,8 @@
 **Learning Flutter**
+# 28.10.2024
+
+> Adding costum fonts in flutter app. 
+
 # 27.10.2024
 > Flutter approach set of state management.
   - setState :- simple and inbuilt, great for small application or individual widgets.
