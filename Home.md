@@ -50,3 +50,6 @@ Microsoft
 
 Java 
 > [Java Basics](https://github.com/Imtiaz211/interviews/wiki/Java_Basics)
+
+GenAI
+> [GenAI](https://github.com/Imtiaz211/interviews/wiki/GenAI)
