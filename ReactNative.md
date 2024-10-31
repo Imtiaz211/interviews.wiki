@@ -1,3 +1,26 @@
+# 31.10.2024
+> Concepts:
+  - Components
+  - JSX
+  - Virtual DOM
+  - Props
+  - State
+> Features
+  - Cross-Platform Development.
+  - Native Performance.
+  - Hot Reloading.
+  - Access Native Features.
+> Declarative Style
+  - Large Community
+  - Code Resuability.
+  - **Flexbox layout**:- A component can specify the layout of its children using the Flexbox algorithm. Flexbox is designed to provide a consistent 
+                         layout on different screen sizes.
+  - Third Party Support Liberary.
+  - Testing and Debuging.
+> Virtual DOM
+  - A lightweight representation of the actual DOM in memory. React Native uses it to efficiently update the UI by comparing the virtual DOM with the 
+    real DOM and only updating t## he necessary parts.
+
 # 20.9.2024
   - Introduction
      - React Native
