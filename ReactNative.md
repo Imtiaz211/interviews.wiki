@@ -1,5 +1,38 @@
+# 3.11.2024
+> React Native Components.
+  - Basic Components
+    - View
+    - Text
+    - Image
+    - TextInput
+    - ScrollView
+    - StyleSheet
+  - User Interface
+    - Button
+    - Switch 
+  - List View
+    - Flatlist
+    - SectionList
+  - Android Component and APIs
+    - BackHandler
+    - DrawerLayoutAndroid.
+    - PermissionAndroid.
+    - ToastAndroid.
+  - iOS Component and APIs
+    - ActionSheetIOS
+  - Others
+    - ActivityIndicator.
+    - Alert
+    - Animated.
+    - Dimentions.
+    - KeyboardAvoidingView
+    - Linking
+    - Modal
+    - PixelRation.
+    - RefreshControl
+    - StatusBar
+
 # 31.10.2024
-> 
 > Concepts:
   - Components
   - JSX
