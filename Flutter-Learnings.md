@@ -1,4 +1,8 @@
 **Learning Flutter**
+# 13.11.2024
+> Information Widget
+  - Calendar, Watch and Weather app are called Information Widget.
+  - 
 # 28.10.2024
 
 > Adding costum fonts in flutter app. 
