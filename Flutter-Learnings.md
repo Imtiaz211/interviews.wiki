@@ -2,7 +2,7 @@
 # 13.11.2024
 > Information Widget
   - Calendar, Watch and Weather app are called Information Widget.
-  - 
+  - Home_widget, 
 # 28.10.2024
 
 > Adding costum fonts in flutter app. 
