@@ -1,23 +1,28 @@
 # Excel By Imtiaz Ahmad
 # 15.11.2024
 
-> VLOOKUP
-> PIVOT TABLE
-> CHARTS
-> SUM
-> AVERAGE
-> concatenate 
-> Switch
-> Aggregate
-> Sumproduct
-> Indexmatch
-> Filter and Sort
-> Conditional Formatting
-> Insert and Delete Column and Row
-> CTL + + to add Row and Column
-> CTL + - to remove Row and Colum
-> Find and Remove duplicate
-> Condition Formatting -> Highlight Rule -> Duplicate Value
-> Data -> Remove Duplicate
-> Merge and Centre
-> 
+><br> VLOOKUP
+><br> PIVOT TABLE
+> <br> CHARTS
+> <br> SUM
+> <br> AVERAGE
+> <br> concatenate 
+> <br> Switch
+> <br> Aggregate
+> <br> Sumproduct
+> <br> Indexmatch
+> <br> Filter and Sort
+> <br> Conditional Formatting
+> <br> Insert and Delete Column and Row
+> <br> CTL + + to add Row and Column
+> <br> CTL + - to remove Row and Colum
+> <br> Find and Remove duplicate
+> <br> Condition Formatting -> Highlight Rule -> Duplicate Value
+> <br> Data -> Remove Duplicate
+> <br> Merge and Centre
+> <br> Wrap Text
+> <br> Round Up, Round Down, Round
+> <br> Autofill
+> <br> Slicer 
+> <br> Drop Down
+> <br> 
