@@ -1,4 +1,16 @@
 **Learning Flutter**
+#15.11.2024
+> StatelessWidget can't run multiple of times, it run only one time. SatefullWidget is const type, hence we need to work with State.
+
+> initState()
+
+> didChangeDependencies()
+
+> didUpdateWidget()
+
+> 
+
+ 
 # 13.11.2024
 > Information Widget
   - Calendar, Watch and Weather app are called Information Widget.
