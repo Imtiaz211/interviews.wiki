@@ -55,4 +55,4 @@ GenAI
 > [GenAI](https://github.com/Imtiaz211/interviews/wiki/GenAI)
 
 Excel
-> Excel
+> [Excel By Imtiaz Ahmad](https://github.com/Imtiaz211/interviews/wiki/Excel)
