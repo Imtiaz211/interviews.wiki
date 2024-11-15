@@ -53,3 +53,6 @@ Java
 
 GenAI
 > [GenAI](https://github.com/Imtiaz211/interviews/wiki/GenAI)
+
+Excel
+> Excel
