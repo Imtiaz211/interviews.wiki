@@ -1,4 +1,7 @@
 **Learning Flutter**
+
+# 16.11.2024
+> Placeholder Widget, 
 #15.11.2024
 > StatelessWidget can't run multiple of times, it run only one time. SatefullWidget is const type, hence we need to work with State.
 
