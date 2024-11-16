@@ -2,6 +2,12 @@
 
 # 16.11.2024
 > Placeholder Widget, 
+  - IconButton, InkWell, GestureDetector works like buttons.
+  - **Container** doesn't have elevation property
+  - BackdropFilter = 
+  - ClipRRect = 
+  - Align Widget for left, right alignment.
+  - 
 #15.11.2024
 > StatelessWidget can't run multiple of times, it run only one time. SatefullWidget is const type, hence we need to work with State.
 
