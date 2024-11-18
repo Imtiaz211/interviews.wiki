@@ -1,4 +1,7 @@
 **Learning Flutter**
+#18.11.2024
+> Chip Widget
+  - seedColor, primaryCOlor, inputDecorationTheme, "Theme.of", StateLessWidget, StatefullWidget, InheritedWidget,
 
 # 16.11.2024 [Widget Liberary](https://api.flutter.dev/flutter/widgets/Align-class.html)
 > Placeholder Widget, 
