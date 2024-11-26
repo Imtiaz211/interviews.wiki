@@ -53,7 +53,8 @@ Java
 > [Java Basics](https://github.com/Imtiaz211/interviews/wiki/Java_Basics)
 
 GenAI
-> [GenAI](https://github.com/Imtiaz211/interviews/wiki/GenAI)
+> [GenAI](https://github.com/Imtiaz211/interviews/wiki/GenAI)<br>
+> [ML-AI](https://github.com/Imtiaz211/interviews/wiki/ML_AI)
 
 Excel
 > [Excel By Imtiaz Ahmad](https://github.com/Imtiaz211/interviews/wiki/Excel)
