@@ -116,3 +116,33 @@ These broadcasts provide subscribers with information about upcoming events. Sub
 40. What’s the core of the Flutter layout mechanism?
 > The main core of the Flutter layout mechanism is the Widgets. The widgets are the building blocks of the user interface, and they are 
 arranged in a tree-like structure known as the widget tree. The image, text, icon, and even the layout of your application are all widgets.
+
+
+
+
+
+## Only questions.
+1.stateless vs stateful
+2. What are stateful widget lifecycle methods?
+3. Difference between final, const and static
+4. How do you validate a form in Flutter?
+5. State management.
+6. Any exp with HTTP requests? any package used? Or maybe a Firebase?
+7. What are keys?
+8. What is the extension method? Do you use them? Why they are great?
+9. What is isMounted property, why is it important, when to use it?
+10. What is a mixin? When to use it?
+11. How do you handle l10n in your apps?
+12. How do you theme your app?
+13. ThemeData, ColorScheme, or something else?
+14. How do you handle dark mode?
+15. What if you use MaterialApp but want to use the Cupertino widget?
+16. What is sound null safety? Why is it important? How to enable it?
+17. What is Navigator 2.0?
+18. How do constraints work in Flutter, general rule?
+19. How do you provide accessibility when developing Flutter apps
+20. Async model in Dart
+21. How do futures work? (Event loop)
+22. How does Flutter rendering work, I mean widget tree?
+23. Does dart have a reflection mechanism?
+24. 
